@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 13,
- "ran_at": "2026-11-29T03:46:28+00:00",
- "seconds": 100.7,
+ "ran_at": "2026-11-29T14:19:32+00:00",
+ "seconds": 149.3,
  "sources_attempted": 78,
- "sources_readable": 56,
- "candidates_discovered": 479,
- "substantive_items": 123,
- "duplicates_removed": 3,
- "deeply_analysed": 60,
- "deep_read_failed": 0,
- "corpus_size": 18337,
+ "sources_readable": 54,
+ "candidates_discovered": 604,
+ "substantive_items": 254,
+ "duplicates_removed": 25,
+ "deeply_analysed": 80,
+ "deep_read_failed": 10,
+ "corpus_size": 18415,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "56/78 sources returned 123 articles"
+    "54/78 sources returned 254 articles"
    ]
   },
   "blackout": {
@@ -43,8 +43,10 @@
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "FPL Captain: nothing published in the last 10 days",
   "FPL Central: nothing published in the last 10 days",
+  "FISO: nothing published in the last 10 days",
   "Premier Fantasy Tools: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 404 for https://fantasyfootballpundit.com/feed/",
+  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "Draft FC: nothing published in the last 10 days",
   "FPL Ranker: HTTP 402 for https://fplranker.com/sitemap.xml",
@@ -64,9 +66,9 @@
   "Raya": {
    "player": "Raya",
    "club": "ARS",
-   "evidence_count": 36,
+   "evidence_count": 37,
    "source_count": 13,
-   "latest_evidence": "2026-11-27T23:32:41+00:00",
+   "latest_evidence": "2026-11-29T10:44:37+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -204,7 +206,7 @@
   "De Cuyper": {
    "player": "De Cuyper",
    "club": "BHA",
-   "evidence_count": 11,
+   "evidence_count": 10,
    "source_count": 7,
    "latest_evidence": "2026-11-26T20:35:00+00:00",
    "official_source_found": true,
@@ -247,15 +249,6 @@
      "matched_on": "de cuyper",
      "kind": "team news",
      "excerpt": "Watch Belgium vs Italy for free from anywhere in the world as third and first meet in Group A1 of the Nations League . Read on as FourFourTwo brings you all the live stream details and TV channels wherever you are in the world. Belgium vs Italy: key information Kick-Off Time: 7:45pm GMT / 2:45pm ET / 6:45am AEDT (Mon) Free Stream: RTL Play (Belgium) / RaiPlay (Italy) TV Channels: Prime Video (UK) "
-    },
-    {
-     "title": "FPL notes: Gross on cusp of ban + Maresca on benching Cherki",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/10/31/fpl-notes-gross-on-cusp-of-ban-maresca-on-benching-cherki",
-     "source": "Fantasy Football Scout",
-     "published": "2026-10-31T23:55:00+00:00",
-     "matched_on": "de cuyper",
-     "kind": "team news",
-     "excerpt": "Maxim De Cuyper returns to the FPL summit as Brighton beat Man City The post FPL notes: Gross on cusp of ban + Maresca on benching Cherki appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
      "title": "PSG eye Brighton left-back Maxim De Cuyper as cover for Nuno Mendes",
@@ -971,9 +964,9 @@
   "Rogers": {
    "player": "Rogers",
    "club": "CHE",
-   "evidence_count": 42,
+   "evidence_count": 43,
    "source_count": 16,
-   "latest_evidence": "2026-11-28T18:01:55-05:00",
+   "latest_evidence": "2026-11-29T14:00:03+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1062,6 +1055,15 @@
      "excerpt": ""
     },
     {
+     "title": "Could Taylor Rogers Offer Astros Solution for Their Bullpen?",
+     "url": "https://www.si.com/mlb/astros/onsi/could-taylor-rogers-offer-astros-solution-for-their-bullpen?utm_source=RSS",
+     "source": "Sports Illustrated FPL",
+     "published": "2026-11-29T14:00:03+00:00",
+     "matched_on": "rogers",
+     "kind": "general",
+     "excerpt": "With Steven Okert on the market, the Houston Astros still have to figure out how to rebuild their group of left-handed relievers."
+    },
+    {
      "title": "Iowa St bowl eligible in Rogers’ 1st season after Aiden Flora runs for 208 in 38-20 win over K-State",
      "url": "https://www.nbcsports.com/college-football/news/iowa-st-bowl-eligible-in-rogers-1st-season-after-aiden-flora-runs-for-208-in-38-20-win-over-k-state",
      "source": "NBC Sports Rotoworld PL",
@@ -1096,15 +1098,6 @@
      "matched_on": "rogers",
      "kind": "general",
      "excerpt": "I set the 15 most-owned players that fit in £100m against the best squad the same money buys. The gap is in midfield and defence, and three transfers win back half of it. By Noel Morgan Rogers is owned by 54.0% of FPL managers. Pascal Groß, Riccardo Calafiori and Maxim De Cuyper are each close … Continue reading FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks "
-    },
-    {
-     "title": "Alysson Scout Report At Aston Villa 2026/2027: Unai Emery's Next Morgan Rogers? - Player Analysis",
-     "url": "https://tacticalfootballanalysis.com/alysson-scout-report-aston-villa-2026-2027-tactics-analysis/",
-     "source": "Tactical Football Analysis",
-     "published": "2026-11-16T08:10:06+00:00",
-     "matched_on": "rogers",
-     "kind": "general",
-     "excerpt": "Alysson is emerging as an exciting option for Aston Villa. This scout report analyses the Brazilian winger’s pace, movement, goalscoring threat, unusual dribbling style and defensive work under Unai Emery."
     }
    ]
   },
@@ -1188,7 +1181,7 @@
   "N.Jackson": {
    "player": "N.Jackson",
    "club": "AVL",
-   "evidence_count": 75,
+   "evidence_count": 74,
    "source_count": 20,
    "latest_evidence": "2026-11-28T18:36:04+00:00",
    "official_source_found": true,
