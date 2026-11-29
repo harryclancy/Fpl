@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 13,
- "ran_at": "2026-11-28T22:49:09+00:00",
- "seconds": 141.8,
+ "ran_at": "2026-11-29T03:46:28+00:00",
+ "seconds": 100.7,
  "sources_attempted": 78,
- "sources_readable": 57,
- "candidates_discovered": 611,
- "substantive_items": 243,
- "duplicates_removed": 20,
- "deeply_analysed": 80,
- "deep_read_failed": 10,
- "corpus_size": 18362,
+ "sources_readable": 56,
+ "candidates_discovered": 479,
+ "substantive_items": 123,
+ "duplicates_removed": 3,
+ "deeply_analysed": 60,
+ "deep_read_failed": 0,
+ "corpus_size": 18337,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "57/78 sources returned 243 articles"
+    "56/78 sources returned 123 articles"
    ]
   },
   "blackout": {
@@ -38,6 +38,7 @@
  },
  "failures": [
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
+  "Never Manage Alone: sitemap at https://nevermanagealone.com/sitemaps/google_news listed no pages",
   "FPL360: nothing published in the last 10 days",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "FPL Captain: nothing published in the last 10 days",
@@ -473,8 +474,8 @@
   "Van Hecke": {
    "player": "Van Hecke",
    "club": "TOT",
-   "evidence_count": 12,
-   "source_count": 8,
+   "evidence_count": 11,
+   "source_count": 7,
    "latest_evidence": "2026-11-26T15:32:15+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
@@ -598,15 +599,6 @@
      "matched_on": "van hecke",
      "kind": "general",
      "excerpt": ""
-    },
-    {
-     "title": "Sageâs verdict on defeat at Tottenham",
-     "url": "https://www.cpfc.co.uk/news/match-reaction/sages-verdict-on-defeat-at-tottenham/",
-     "source": "Crystal Palace",
-     "published": "2026-10-31T20:41:20+00:00",
-     "matched_on": "van hecke",
-     "kind": "general",
-     "excerpt": "Pierre Sage has given his verdict on Crystal Palaceâs defeat to Tottenham Hotspur, after his team suffered an early red card before going down to goals from Archie Gray and Jan Paul van Hecke."
     }
    ]
   },
@@ -839,8 +831,8 @@
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 55,
-   "source_count": 16,
+   "evidence_count": 52,
+   "source_count": 15,
    "latest_evidence": "2026-11-28T07:44:21+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
@@ -979,9 +971,9 @@
   "Rogers": {
    "player": "Rogers",
    "club": "CHE",
-   "evidence_count": 44,
+   "evidence_count": 42,
    "source_count": 16,
-   "latest_evidence": "2026-11-24T15:33:20+00:00",
+   "latest_evidence": "2026-11-28T18:01:55-05:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1070,6 +1062,15 @@
      "excerpt": ""
     },
     {
+     "title": "Iowa St bowl eligible in Rogers’ 1st season after Aiden Flora runs for 208 in 38-20 win over K-State",
+     "url": "https://www.nbcsports.com/college-football/news/iowa-st-bowl-eligible-in-rogers-1st-season-after-aiden-flora-runs-for-208-in-38-20-win-over-k-state",
+     "source": "NBC Sports Rotoworld PL",
+     "published": "2026-11-28T18:01:55-05:00",
+     "matched_on": "rogers",
+     "kind": "general",
+     "excerpt": ""
+    },
+    {
      "title": "Kennedi Rogers’ 30 Kills Send Tennessee Volleyball to SEC Tournament Semifinals",
      "url": "https://www.si.com/college/tennessee/volleyball/kennedi-rogers-30-kills-send-tennessee-volleyball-to-sec-tournament-semifinals-01m830hc3wy9?utm_source=RSS",
      "source": "Sports Illustrated FPL",
@@ -1104,15 +1105,6 @@
      "matched_on": "rogers",
      "kind": "general",
      "excerpt": "Alysson is emerging as an exciting option for Aston Villa. This scout report analyses the Brazilian winger’s pace, movement, goalscoring threat, unusual dribbling style and defensive work under Unai Emery."
-    },
-    {
-     "title": "Thomas Tuchel responds to Morgan Rogers' Cole Palmer defence",
-     "url": "https://www.sportsmole.co.uk/football/england/news/thomas-tuchel-responds-as-morgan-rogers-brands-cole-palmer-england-claims-a-lie_609074.html",
-     "source": "Sports Mole",
-     "published": "2026-11-13T19:44:43+00:00",
-     "matched_on": "rogers",
-     "kind": "general",
-     "excerpt": "Thomas Tuchel responds after Morgan Rogers calls claims about Cole Palmer's England commitment \"a lie\" following the Croatia victory."
     }
    ]
   },
@@ -1196,8 +1188,8 @@
   "N.Jackson": {
    "player": "N.Jackson",
    "club": "AVL",
-   "evidence_count": 79,
-   "source_count": 21,
+   "evidence_count": 75,
+   "source_count": 20,
    "latest_evidence": "2026-11-28T18:36:04+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
@@ -1770,8 +1762,8 @@
   "Barnes": {
    "player": "Barnes",
    "club": "NEW",
-   "evidence_count": 6,
-   "source_count": 5,
+   "evidence_count": 5,
+   "source_count": 4,
    "latest_evidence": "2026-11-15T04:55:52+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
@@ -1785,8 +1777,6 @@
     "fixtures",
     "injury",
     "match report",
-    "set pieces",
-    "statistics",
     "tactics",
     "team news",
     "transfer"
@@ -1839,15 +1829,6 @@
      "matched_on": "barnes",
      "kind": "general",
      "excerpt": "Today's Tip of the Day is predicting at least two goals between Newcastle and Everton tonight"
-    },
-    {
-     "title": "Two Lions Receive Unnecessary Roughness Fines Against Packers",
-     "url": "https://www.si.com/nfl/lions/onsi/two-lions-receive-unnecessary-roughness-fines-against-packers?utm_source=RSS",
-     "source": "Sports Illustrated FPL",
-     "published": "2026-10-31T20:05:58+00:00",
-     "matched_on": "barnes",
-     "kind": "general",
-     "excerpt": "Detroit Lions Brian Branch, Derrick Barnes fined for actions against Green Bay Packers."
     }
    ]
   }
