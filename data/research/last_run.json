@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 13,
- "ran_at": "2026-11-30T04:17:36+00:00",
- "seconds": 82.4,
+ "ran_at": "2026-11-30T17:00:07+00:00",
+ "seconds": 174.0,
  "sources_attempted": 78,
- "sources_readable": 54,
- "candidates_discovered": 494,
- "substantive_items": 141,
- "duplicates_removed": 3,
- "deeply_analysed": 60,
- "deep_read_failed": 0,
- "corpus_size": 18437,
+ "sources_readable": 57,
+ "candidates_discovered": 698,
+ "substantive_items": 338,
+ "duplicates_removed": 27,
+ "deeply_analysed": 69,
+ "deep_read_failed": 21,
+ "corpus_size": 18483,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "54/78 sources returned 141 articles"
+    "57/78 sources returned 338 articles"
    ]
   },
   "blackout": {
@@ -38,14 +38,11 @@
  },
  "failures": [
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
-  "Never Manage Alone: sitemap at https://nevermanagealone.com/sitemaps/google_news listed no pages",
   "FPL360: nothing published in the last 10 days",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "FPL Captain: nothing published in the last 10 days",
   "FPL Central: nothing published in the last 10 days",
   "FISO: nothing published in the last 10 days",
-  "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
-  "Premier Fantasy Tools: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 404 for https://fantasyfootballpundit.com/feed/",
   "FPL Strat: nothing published in the last 10 days",
   "Draft FC: nothing published in the last 10 days",
@@ -66,9 +63,9 @@
   "Raya": {
    "player": "Raya",
    "club": "ARS",
-   "evidence_count": 40,
+   "evidence_count": 41,
    "source_count": 13,
-   "latest_evidence": "2026-11-29T16:00:00+00:00",
+   "latest_evidence": "2026-11-30T11:10:00+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -93,6 +90,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Rice injury update, Arteta on Raya + why Cherki was left out",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-rice-injury-update-why-cherki-was-left-out",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-30T11:10:00+00:00",
+     "matched_on": "raya",
+     "kind": "team news",
+     "excerpt": "Erling Haaland ends his Premier League mini-drought as City and Arsenal draw 2-2 The post FPL notes: Rice injury update, Arteta on Raya + why Cherki was left out appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Arsenal v Man City team news: Raya starts, no Rice or Cherki",
      "url": "https://www.fantasyfootballscout.co.uk/2026/11/29/arsenal-v-man-city-team-news-raya-starts-no-rice-or-cherki",
@@ -191,15 +197,6 @@
      "matched_on": "raya",
      "kind": "team news",
      "excerpt": "Arsenal could lose a first-team defender who has fallen out of favour with manager Mikel Arteta. The Gunners boast arguably the best backline in Europe at the moment, having conceded the fewest goals in the Premier League this term (just seven), and goalkeeper David Raya has already kept seven clean sheets in 11 fixtures. Part of Arsenal's strength at the back is in their depth – but that could be"
-    },
-    {
-     "title": "FPL Gameweek 12 Guide 2026/27: In Form Teams, Injury News And Captaincy",
-     "url": "https://tacticalfootballanalysis.com/fpl-gameweek-12-guide-2026-27-in-form-teams-injury-news-and-captaincy/",
-     "source": "Tactical Football Analysis",
-     "published": "2026-11-26T09:34:04+00:00",
-     "matched_on": "raya",
-     "kind": "team news",
-     "excerpt": "Our FPL Gameweek 12 guide assesses the best Liverpool picks, whether to sell Erling Haaland for Alexander Isak or swap Cole Palmer for Bruno Fernandes, and the top DEFCON defenders. We also cover David Raya and João Pedro injury updates and the best captaincy options."
     }
    ]
   },
@@ -337,9 +334,9 @@
   "Calafiori": {
    "player": "Calafiori",
    "club": "ARS",
-   "evidence_count": 11,
+   "evidence_count": 12,
    "source_count": 5,
-   "latest_evidence": "2026-11-26T11:11:23+00:00",
+   "latest_evidence": "2026-11-30T16:45:00+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -364,6 +361,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Buy, Hold or Sell: FPL expert reveals GW13 transfers cheat sheet as Liverpool stars feature heavily",
+     "url": "https://www.fourfourtwo.com/competition/buy-hold-or-sell-fpl-expert-reveals-gw13-transfers-cheat-sheet-as-liverpool-stars-feature-heavily",
+     "source": "FourFourTwo FPL",
+     "published": "2026-11-30T16:45:00+00:00",
+     "matched_on": "calafiori",
+     "kind": "team news",
+     "excerpt": "This week's Tuesday deadline comes soon after the most recent round of matches and plenty of managers will be shuffling their squads. Coventry host Ipswich on Tuesday night so get your selections made nice and early, with a further eight games on Wednesday, before Spurs take on Fulham to round out the midweek fixture list on Thursday. Here is my verdict on the most talked about players in FPL this"
+    },
     {
      "title": "Manchester United in talks for 'the next Riccardo Calafiori' to be Mauricio Pochettino's first signing: report",
      "url": "https://www.fourfourtwo.com/transfer/manchester-united-in-talks-for-the-next-riccardo-calafiori-to-be-mauricio-pochettinos-first-signing-report",
@@ -590,9 +596,9 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 37,
-   "source_count": 10,
-   "latest_evidence": "2026-11-26T10:21:09+00:00",
+   "evidence_count": 39,
+   "source_count": 11,
+   "latest_evidence": "2026-11-30T16:03:40+01:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1096,9 +1102,9 @@
   "Tavernier": {
    "player": "Tavernier",
    "club": "BOU",
-   "evidence_count": 9,
+   "evidence_count": 11,
    "source_count": 5,
-   "latest_evidence": "2026-11-29T17:30:00+00:00",
+   "latest_evidence": "2026-11-30T15:44:31+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1123,6 +1129,24 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "AFC Bournemouth FPL Preview – Gameweek 13",
+     "url": "https://www.afcb.co.uk/news/2026/november/30/afc-bournemouth-fpl-preview---gameweek-13/",
+     "source": "AFC Bournemouth",
+     "published": "2026-11-30T15:44:31+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "AFC Bournemouth have teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026/27 Fantasy Premier League (FPL) season. Scout will be using their expertise to provide advice and gameweek tips which should prove useful in ensuring you win your mini-leagues. Best of the Cherries Marcus Tavernier (£6.8m) continued his fine form with his sixth league goal of the sea"
+    },
+    {
+     "title": "FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-tavernier-evanilson-again-kluivert-ban-kroupi-start",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-30T08:30:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "We pick out the biggest FPL talking points from Bournemouth’s 2-1 The post FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Match gallery: Pictures from win against Fulham",
      "url": "https://www.afcb.co.uk/news/2026/november/29/match-gallery--pictures-from-win-against-fulham/",
@@ -1209,8 +1233,8 @@
   "N.Jackson": {
    "player": "N.Jackson",
    "club": "AVL",
-   "evidence_count": 68,
-   "source_count": 19,
+   "evidence_count": 66,
+   "source_count": 18,
    "latest_evidence": "2026-11-30T02:30:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
@@ -1349,9 +1373,9 @@
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 90,
+   "evidence_count": 94,
    "source_count": 17,
-   "latest_evidence": "2026-11-29T22:05:59+00:00",
+   "latest_evidence": "2026-11-30T14:23:59+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1376,6 +1400,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Rice injury update, Arteta on Raya + why Cherki was left out",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-rice-injury-update-why-cherki-was-left-out",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-30T11:10:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Erling Haaland ends his Premier League mini-drought as City and Arsenal draw 2-2 The post FPL notes: Rice injury update, Arteta on Raya + why Cherki was left out appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Who is the top scorer of 2026? Injured Harry Kane now just five clear of Raphinha",
      "url": "https://www.football365.com/news/top-scorers-2026-mbappe-haaland-kane",
@@ -1474,15 +1507,6 @@
      "matched_on": "haaland",
      "kind": "team news",
      "excerpt": ""
-    },
-    {
-     "title": "How to watch Denmark vs Norway: Live Streams, TV Channels, Team News & Predictions for winner-takes-all Nations League clash",
-     "url": "https://www.fourfourtwo.com/competition/watch-denmark-vs-norway-nations-league-2026-27-free",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-17T16:45:00+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Watch Denmark vs Norway for free from anywhere, as two Scandinavian countries meet in Copenhagen with a Nations League quarter-final place up for grabs. FourFourTwo has all the live stream details and TV channels, wherever you are in the world. Denmark's eye-catching 4-1 win away to Portugal on Saturday put them in pole position for the second quarter-final place in Group A4, with the hosts needin"
     }
    ]
   },
