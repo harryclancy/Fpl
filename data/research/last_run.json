@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 13,
- "ran_at": "2026-11-29T23:10:31+00:00",
- "seconds": 131.4,
+ "ran_at": "2026-11-30T04:17:36+00:00",
+ "seconds": 82.4,
  "sources_attempted": 78,
- "sources_readable": 55,
- "candidates_discovered": 653,
- "substantive_items": 282,
- "duplicates_removed": 18,
- "deeply_analysed": 70,
- "deep_read_failed": 20,
- "corpus_size": 18418,
+ "sources_readable": 54,
+ "candidates_discovered": 494,
+ "substantive_items": 141,
+ "duplicates_removed": 3,
+ "deeply_analysed": 60,
+ "deep_read_failed": 0,
+ "corpus_size": 18437,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "55/78 sources returned 282 articles"
+    "54/78 sources returned 141 articles"
    ]
   },
   "blackout": {
@@ -44,6 +44,7 @@
   "FPL Captain: nothing published in the last 10 days",
   "FPL Central: nothing published in the last 10 days",
   "FISO: nothing published in the last 10 days",
+  "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
   "Premier Fantasy Tools: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 404 for https://fantasyfootballpundit.com/feed/",
   "FPL Strat: nothing published in the last 10 days",
@@ -89,7 +90,7 @@
     "transfer"
    ],
    "strength": "strong",
-   "priority": "high",
+   "priority": "low",
    "researched": true,
    "items": [
     {
@@ -205,9 +206,9 @@
   "De Cuyper": {
    "player": "De Cuyper",
    "club": "BHA",
-   "evidence_count": 10,
+   "evidence_count": 11,
    "source_count": 6,
-   "latest_evidence": "2026-11-29T16:15:00+00:00",
+   "latest_evidence": "2026-11-29T23:45:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -232,6 +233,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Vuskovic + Mitoma injury updates, Barnes on pens",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/29/fpl-notes-vuskovic-mitoma-injury-updates-barnes-on-pens",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-29T23:45:00+00:00",
+     "matched_on": "de cuyper",
+     "kind": "team news",
+     "excerpt": "Maxim De Cuyper and Pascal Gross go close but Brighton lose again The post FPL notes: Vuskovic + Mitoma injury updates, Barnes on pens appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Best midfielders, Konsa + is it too late to buy De Cuyper? FPL Q&A",
      "url": "https://www.fantasyfootballscout.co.uk/2026/11/19/best-midfielders-konsa-is-it-too-late-to-buy-de-cuyper-fpl-qa",
@@ -327,7 +337,7 @@
   "Calafiori": {
    "player": "Calafiori",
    "club": "ARS",
-   "evidence_count": 12,
+   "evidence_count": 11,
    "source_count": 5,
    "latest_evidence": "2026-11-26T11:11:23+00:00",
    "official_source_found": false,
@@ -409,15 +419,6 @@
      "excerpt": "William Saliba remains unused as Arsenal edge Slavia Prague The post FPL notes: Konsa injury update, Calafiori rest + Rice’s 90 mins appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
-     "title": "Liverpool v Arsenal team news: Calafiori + Tzolis start",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/01/liverpool-v-arsenal-team-news-calafiori-tzolis-start",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-01T15:30:00+00:00",
-     "matched_on": "calafiori",
-     "kind": "team news",
-     "excerpt": "Dominik Szoboszlai is back on the bench for Liverpool The post Liverpool v Arsenal team news: Calafiori + Tzolis start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
      "title": "Arsenal star Riccardo Calafiori linked with bombshell exit following enquiry: report",
      "url": "https://www.fourfourtwo.com/transfer/arsenal-star-riccardo-calafiori-linked-with-bombshell-exit-following-enquiry-report",
      "source": "FourFourTwo FPL",
@@ -467,7 +468,7 @@
   "Van Hecke": {
    "player": "Van Hecke",
    "club": "TOT",
-   "evidence_count": 11,
+   "evidence_count": 10,
    "source_count": 7,
    "latest_evidence": "2026-11-26T15:32:15+00:00",
    "official_source_found": true,
@@ -520,15 +521,6 @@
      "matched_on": "van hecke",
      "kind": "team news",
      "excerpt": "Five-time top 1k finisher Tom Freeman recommends who to buy, keep and sell The post Evanilson, van Hecke, Konsa, DCL: Buy, keep or sell in Gameweek 10? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "FPL notes: van Hecke haul + De Zerbi on Porro’s fitness",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/01/fpl-notes-van-hecke-haul-de-zerbi-on-porros-fitness",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-01T21:00:00+00:00",
-     "matched_on": "van hecke",
-     "kind": "team news",
-     "excerpt": "Plus, Mateta set to miss the next three Gameweeks The post FPL notes: van Hecke haul + De Zerbi on Porro’s fitness appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
      "title": "Tottenham Hotspur NEED to sign under-the-radar LaLiga forward hitting his stride this season",
@@ -740,7 +732,7 @@
    "club": "BHA",
    "evidence_count": 6,
    "source_count": 5,
-   "latest_evidence": "2026-11-29T12:50:00+00:00",
+   "latest_evidence": "2026-11-29T16:00:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -765,6 +757,15 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "Albion 0 Newcastle 1: Frustration at the Amex",
+     "url": "https://www.brightonandhovealbion.com/media-article/mft-match-report-pl-albion-x-newcastle-bhanew",
+     "source": "Brighton & Hove Albion",
+     "published": "2026-11-29T16:00:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Early penalty condemns Seagulls to first home defeat of the season."
+    },
     {
      "title": "Confirmed line-up: Three changes for Brighton clash",
      "url": "https://www.newcastleunited.com/en/news/confirmed-line-up-three-changes-for-brighton-clash",
@@ -800,15 +801,6 @@
      "matched_on": "BHA team news",
      "kind": "club team news",
      "excerpt": "Second-placed Brighton & Hove Albion host 13th-placed Newcastle United at the Amex on Sunday 29 November. We predict a 2-1 home win, with the interest in the player markets."
-    },
-    {
-     "title": "Brighton 4-0 Universitatea Craiova: Osman scores twice as Seagulls cruise past ten-man visitors",
-     "url": "https://www.101greatgoals.com/match-reports/brighton-4-0-universitatea-craiova-report-result-goals/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-11-26T19:50:10+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Catch up with all the action from Brighton vs Universitatea Craiova in the Europa Conference League."
     },
     {
      "title": "FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks",
@@ -1217,9 +1209,9 @@
   "N.Jackson": {
    "player": "N.Jackson",
    "club": "AVL",
-   "evidence_count": 73,
-   "source_count": 20,
-   "latest_evidence": "2026-11-28T18:36:04+00:00",
+   "evidence_count": 68,
+   "source_count": 19,
+   "latest_evidence": "2026-11-30T02:30:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1244,6 +1236,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Manzambi superb, McGinn unlucky + two iffy defences",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-manzambi-superb-mcginn-unlucky-two-iffy-defences",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-30T02:30:00+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "Nicolas Jackson blanks as Aston Villa draw with Ipswich The post FPL notes: Manzambi superb, McGinn unlucky + two iffy defences appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "TEAM NEWS | ASTON VILLA (H)",
      "url": "https://www.itfc.co.uk/news/2026/november/28/team-news---aston-villa--h-/",
@@ -1342,15 +1343,6 @@
      "matched_on": "jackson",
      "kind": "team news",
      "excerpt": ""
-    },
-    {
-     "title": "“We are playing against a fantastic team” – Hansi Flick",
-     "url": "https://avfc.co.uk/news/2026/november/02/prematch--we-are-playing-against-a-fantastic-team----hansi-flick/",
-     "source": "Aston Villa",
-     "published": "2026-11-02T14:25:00+00:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": "Fixtures Barcelona Vs. Aston Villa - Tue, Nov 03 2026, 20:00 Barcelona boss Hansi Flick and forward Anthony Gordon spoke positively of Aston Villa, ahead of the two sides’ meeting in the UEFA Champions League. Unai Emery takes his side to Camp Nou on Tuesday evening (ko 8pm GMT), with a perfect league phase record of three wins from three. And the German coach praised his opposite number, admittin"
     }
    ]
   },
@@ -1498,8 +1490,8 @@
    "player": "Dubravka",
    "club": "TOT",
    "evidence_count": 6,
-   "source_count": 5,
-   "latest_evidence": "2026-11-29T12:54:47+00:00",
+   "source_count": 4,
+   "latest_evidence": "2026-11-29T16:18:12+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1512,6 +1504,8 @@
     "fixtures",
     "fpl advice",
     "injury",
+    "match report",
+    "set pieces",
     "statistics",
     "tactics",
     "team news",
@@ -1529,6 +1523,24 @@
      "matched_on": "dubravka",
      "kind": "team news",
      "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
+    },
+    {
+     "title": "Sunderland suffer home defeat against Spurs",
+     "url": "https://www.safc.com/news/2026/november/29/sunderland-suffer-home-defeat-against-spurs/",
+     "source": "Sunderland",
+     "published": "2026-11-29T16:18:12+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Ten-man Sunderland suffered a 2-0 defeat to Tottenham Hotspur in the Premier League on Sunday afternoon. Thomas Meunier was shown a straight red card 10 minutes into the contest at the Stadium of Light following a VAR review, after a late challenge on Omar Marmoush. James Maddison gave the visitors the lead in the first half before doubling his and Spurs’ tally after the break, scoring directly fr"
+    },
+    {
+     "title": "Tottenham at risk of huge suspension blow for Arsenal clash after Sunderland incident",
+     "url": "https://www.sportsmole.co.uk/football/spurs/north-london-derby/news/why-van-de-ven-could-miss-north-london-derby-after-sunderland-incident_610134.html",
+     "source": "Sports Mole",
+     "published": "2026-11-29T15:00:42+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Tottenham Hotspur are at risk of a huge suspension blow for their North London derby with Arsenal following an incident in their game against Sunderland."
     },
     {
      "title": "Sunderland v Tottenham: Confirmed line-ups as Black Cats look to move out of bottom three",
@@ -1556,24 +1568,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Boston Celtics visit San Antonio Spurs on Sunday. Get form, injury news, key matchups, player props and our score prediction for this NBA clash."
-    },
-    {
-     "title": "Preview: Sunderland vs Spurs at the Stadium of Light",
-     "url": "https://www.safc.com/news/2026/november/28/preview--sunderland-vs-spurs-at-the-stadium-of-light/",
-     "source": "Sunderland",
-     "published": "2026-11-28T10:02:15+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Sunderland don’t have long to evaluate their recent Europa League tie before returning to Premier League action again with the visit of Tottenham to the Stadium of Light. Régis Le Bris’ side are now three games unbeaten in all competitions following draws with Jagiellonia and Aston Villa, as well as a hard-fought victory against Chelsea. There are still nine games in three different competitions b"
-    },
-    {
-     "title": "NBA roundup: Spurs produce epic comeback to advance in NBA Cup, 76ers also through",
-     "url": "https://www.flashscore.com/news/basketball-nba-cup-nba-roundup-76ers-advance-in-nba-cup-champion-knicks-eliminated-with-loss-to-heat/MqMRShkd/",
-     "source": "Flashscore",
-     "published": "2026-11-28T09:39:30+01:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": ""
     }
    ]
   },
@@ -1791,9 +1785,9 @@
   "Barnes": {
    "player": "Barnes",
    "club": "NEW",
-   "evidence_count": 6,
-   "source_count": 5,
-   "latest_evidence": "2026-11-29T17:06:00+00:00",
+   "evidence_count": 7,
+   "source_count": 6,
+   "latest_evidence": "2026-11-29T23:45:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1804,9 +1798,11 @@
    "fixtures_assessed": true,
    "dimensions_covered": [
     "fixtures",
+    "fpl advice",
     "injury",
     "match report",
     "set pieces",
+    "statistics",
     "tactics",
     "team news",
     "transfer"
@@ -1815,6 +1811,15 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Vuskovic + Mitoma injury updates, Barnes on pens",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/29/fpl-notes-vuskovic-mitoma-injury-updates-barnes-on-pens",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-29T23:45:00+00:00",
+     "matched_on": "barnes",
+     "kind": "team news",
+     "excerpt": "Maxim De Cuyper and Pascal Gross go close but Brighton lose again The post FPL notes: Vuskovic + Mitoma injury updates, Barnes on pens appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Scottie Barnes Headlines Today’s NBA Injury Report: Sunday, 11/15/26",
      "url": "https://dknetwork.draftkings.com/2026/11/14/austin-reaves-headlines-todays-nba-injury-report-sunday-11-15-26/",
