@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 13,
- "ran_at": "2026-12-01T07:45:29+00:00",
- "seconds": 148.9,
+ "ran_at": "2026-12-02T09:04:52+00:00",
+ "seconds": 147.3,
  "sources_attempted": 78,
- "sources_readable": 58,
- "candidates_discovered": 645,
- "substantive_items": 257,
- "duplicates_removed": 22,
- "deeply_analysed": 82,
- "deep_read_failed": 8,
- "corpus_size": 18467,
+ "sources_readable": 59,
+ "candidates_discovered": 772,
+ "substantive_items": 375,
+ "duplicates_removed": 35,
+ "deeply_analysed": 64,
+ "deep_read_failed": 26,
+ "corpus_size": 18294,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "58/78 sources returned 257 articles"
+    "59/78 sources returned 375 articles"
    ]
   },
   "blackout": {
@@ -41,7 +41,6 @@
   "FPL360: nothing published in the last 10 days",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "FPL Captain: nothing published in the last 10 days",
-  "FPL Central: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 404 for https://fantasyfootballpundit.com/feed/",
   "FPL Strat: nothing published in the last 10 days",
   "Draft FC: nothing published in the last 10 days",
@@ -50,7 +49,7 @@
   "FPL Stats: nothing published in the last 10 days",
   "Fantasy Football Reports: nothing published in the last 10 days",
   "Brentford: HTTP 404 for https://www.brentfordfc.com/en/sitemap.xml",
-  "Liverpool: timed out after 12s for https://www.liverpoolfc.com/sitemap.xml?page=1",
+  "Liverpool: sitemap at https://www.liverpoolfc.com/sitemap.xml?page=1 listed no pages",
   "Tottenham Hotspur: nothing published in the last 10 days",
   "Opta Analyst: HTTP 403 for https://theanalyst.com/feed/",
   "Premier Injuries: nothing published in the last 10 days",
@@ -466,7 +465,7 @@
    "club": "TOT",
    "evidence_count": 10,
    "source_count": 7,
-   "latest_evidence": "2026-11-30T18:20:00+00:00",
+   "latest_evidence": "2026-12-01T16:24:22+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -549,7 +548,7 @@
      "title": "Premier League signings of the season: Van Hecke one of seven centre-backs in top 10",
      "url": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
      "source": "Football365",
-     "published": "2026-11-24T15:41:22+00:00",
+     "published": "2026-12-01T16:24:22+00:00",
      "matched_on": "van hecke",
      "kind": "general",
      "excerpt": "Jan Paul van Hecke is among the top 10 Premier League signings of the season, with two Liverpool players in ahead of Elliot Anderson."
@@ -586,9 +585,9 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 38,
+   "evidence_count": 39,
    "source_count": 11,
-   "latest_evidence": "2026-11-30T16:03:40+01:00",
+   "latest_evidence": "2026-12-02T00:53:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -613,6 +612,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Arsenal defender Ezri Konsa welcomes \"healthy\" William Saliba competition as Mikel Arteta faces selection \"headache\"",
+     "url": "https://www.sportsmole.co.uk/football/arsenal/news/konsa-welcomes-healthy-saliba-competition-as-arteta-faces-selection-headache_610311.html",
+     "source": "Sports Mole",
+     "published": "2026-12-02T00:53:00+00:00",
+     "matched_on": "konsa",
+     "kind": "team news",
+     "excerpt": "Arsenal defender Ezri Konsa welcomes the \"healthy\" competition with William Saliba, who is waiting to make his first appearance since recovering from injury."
+    },
     {
      "title": "Arsenal defender linked with exit following talks, as minutes dry up: report",
      "url": "https://www.fourfourtwo.com/transfer/arsenal-defender-linked-with-exit-following-talks-as-minutes-dry-up-report",
@@ -711,15 +719,6 @@
      "matched_on": "konsa",
      "kind": "team news",
      "excerpt": "James Hill gets a maiden Three Lions call-up The post Konsa fitness update as defender ruled out of England v Croatia appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Arsenal v Hull + Fulham v Newcastle team news: Konsa starts",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/07/arsenal-v-hull-fulham-v-newcastle-team-news-konsa-starts",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-07T14:40:00+00:00",
-     "matched_on": "konsa",
-     "kind": "team news",
-     "excerpt": "Mikel Arteta explain William Saliba's absence ahead of kick-off The post Arsenal v Hull + Fulham v Newcastle team news: Konsa starts appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
@@ -727,10 +726,10 @@
    "player": "Groß",
    "club": "BHA",
    "evidence_count": 6,
-   "source_count": 5,
-   "latest_evidence": "2026-11-29T16:00:00+00:00",
+   "source_count": 4,
+   "latest_evidence": "2026-11-30T18:30:00+00:00",
    "official_source_found": true,
-   "fpl_source_found": true,
+   "fpl_source_found": false,
    "team_news_found": true,
    "starting_status_assessed": true,
    "injury_status_assessed": true,
@@ -753,6 +752,15 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "Bournemouth vs Brighton & Hove Albion - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/bournemouth/preview/bournemouth-vs-brighton-prediction-team-news-lineups_610179.html",
+     "source": "Sports Mole",
+     "published": "2026-11-30T18:30:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole previews Wednesday's Premier League clash between Bournemouth and Brighton & Hove Albion, including predictions, team news and possible lineups."
+    },
     {
      "title": "Albion 0 Newcastle 1: Frustration at the Amex",
      "url": "https://www.brightonandhovealbion.com/media-article/mft-match-report-pl-albion-x-newcastle-bhanew",
@@ -790,15 +798,6 @@
      "excerpt": ""
     },
     {
-     "title": "Brighton vs Newcastle Predictions, Team News and Betting Tips",
-     "url": "https://statz.ai/news/19722092-brighton-vs-newcastle-predictions-betting-tips",
-     "source": "Statz.ai FPL",
-     "published": "2026-11-27T07:03:17+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Second-placed Brighton & Hove Albion host 13th-placed Newcastle United at the Amex on Sunday 29 November. We predict a 2-1 home win, with the interest in the player markets."
-    },
-    {
      "title": "FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks",
      "url": "https://www.fiso.co.uk/fpls-template-is-32-points-short-over-the-next-five-gameweeks-heres-where-it-leaks/",
      "source": "FISO",
@@ -812,9 +811,9 @@
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 51,
+   "evidence_count": 52,
    "source_count": 15,
-   "latest_evidence": "2026-11-28T07:44:21+00:00",
+   "latest_evidence": "2026-12-01T10:30:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -839,6 +838,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Virgil or Jacquet? Give Palmer one more week? FPL Q&A",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/01/virgil-or-jacquet-give-palmer-one-more-week-fpl-qa",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-01T10:30:00+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "11-time top 25k finisher Milanista answers the burning questions The post Virgil or Jacquet? Give Palmer one more week? FPL Q&A appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "FPL Gameweek 12 Guide 2026/27: In Form Teams, Injury News And Captaincy",
      "url": "https://tacticalfootballanalysis.com/fpl-gameweek-12-guide-2026-27-in-form-teams-injury-news-and-captaincy/",
@@ -937,24 +945,15 @@
      "matched_on": "palmer",
      "kind": "general",
      "excerpt": "Chelsea legend Jimmy Floyd Hasselbaink has stated the side “can’t handle little setbacks” and he does not think Cole Palmer is the problem after feuding with Joao Pedro."
-    },
-    {
-     "title": "Flashscore sources: Cole Palmer's Chelsea relationship faces fresh scrutiny",
-     "url": "https://www.soccerway.com/news/soccer-premier-league-flashscore-sources-cole-palmer-s-chelsea-relationship-faces-fresh-scrutiny/YTfzdbKM/",
-     "source": "Soccerway",
-     "published": "2026-11-24T08:52:57+01:00",
-     "matched_on": "palmer",
-     "kind": "general",
-     "excerpt": ""
     }
    ]
   },
   "Rogers": {
    "player": "Rogers",
    "club": "CHE",
-   "evidence_count": 43,
+   "evidence_count": 44,
    "source_count": 16,
-   "latest_evidence": "2026-11-29T14:00:03+00:00",
+   "latest_evidence": "2026-12-01T16:24:22+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1043,6 +1042,15 @@
      "excerpt": ""
     },
     {
+     "title": "Premier League signings of the season: Van Hecke one of seven centre-backs in top 10",
+     "url": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
+     "source": "Football365",
+     "published": "2026-12-01T16:24:22+00:00",
+     "matched_on": "rogers",
+     "kind": "general",
+     "excerpt": "Jan Paul van Hecke is among the top 10 Premier League signings of the season, with two Liverpool players in ahead of Elliot Anderson."
+    },
+    {
      "title": "Could Taylor Rogers Offer Astros Solution for Their Bullpen?",
      "url": "https://www.si.com/mlb/astros/onsi/could-taylor-rogers-offer-astros-solution-for-their-bullpen?utm_source=RSS",
      "source": "Sports Illustrated FPL",
@@ -1077,15 +1085,6 @@
      "matched_on": "rogers",
      "kind": "general",
      "excerpt": "Sunderland return from the international window with a visit to Villa Park to take on Aston Villa in the Premier League. The likes of Trai Hume and Chris Rigg enjoyed successful outings with their nations, but now all attention turns back to the Black Cats as they look to build on their win against Chelsea. Villa are our next opponents, with their start to the season offering plenty to analyse so "
-    },
-    {
-     "title": "FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks",
-     "url": "https://www.fiso.co.uk/fpls-template-is-32-points-short-over-the-next-five-gameweeks-heres-where-it-leaks/",
-     "source": "FISO",
-     "published": "2026-11-19T07:21:53+00:00",
-     "matched_on": "rogers",
-     "kind": "general",
-     "excerpt": "I set the 15 most-owned players that fit in £100m against the best squad the same money buys. The gap is in midfield and defence, and three transfers win back half of it. By Noel Morgan Rogers is owned by 54.0% of FPL managers. Pascal Groß, Riccardo Calafiori and Maxim De Cuyper are each close … Continue reading FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks "
     }
    ]
   },
@@ -1224,8 +1223,8 @@
    "player": "N.Jackson",
    "club": "AVL",
    "evidence_count": 64,
-   "source_count": 18,
-   "latest_evidence": "2026-11-30T19:58:18-05:00",
+   "source_count": 19,
+   "latest_evidence": "2026-12-01T22:36:09+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1250,6 +1249,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Aston Villa vs Everton prediction: Jackson and Barry to score at Villa Park",
+     "url": "https://www.football365.com/match-preview/aston-villa-vs-everton-prediction-jackson-and-barry-to-score-at-villa-park",
+     "source": "Football365",
+     "published": "2026-12-01T22:36:09+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Aston Villa and Everton."
+    },
     {
      "title": "FPL notes: Manzambi superb, McGinn unlucky + two iffy defences",
      "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-manzambi-superb-mcginn-unlucky-two-iffy-defences",
@@ -1348,24 +1356,15 @@
      "matched_on": "jackson",
      "kind": "team news",
      "excerpt": ""
-    },
-    {
-     "title": "Lamar Jackson's latest injury raises obvious questions about his future in Baltimore",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lamar-jacksons-latest-injury-raises-obvious-questions-about-his-future-in-baltimore",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-11-05T06:42:15-05:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": ""
     }
    ]
   },
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 93,
+   "evidence_count": 94,
    "source_count": 17,
-   "latest_evidence": "2026-11-30T14:23:59+00:00",
+   "latest_evidence": "2026-12-01T19:39:39+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1504,8 +1503,8 @@
    "player": "Dubravka",
    "club": "TOT",
    "evidence_count": 6,
-   "source_count": 5,
-   "latest_evidence": "2026-11-30T06:00:00+00:00",
+   "source_count": 6,
+   "latest_evidence": "2026-12-01T07:00:52+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1537,6 +1536,15 @@
      "matched_on": "dubravka",
      "kind": "team news",
      "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
+    },
+    {
+     "title": "Tottenham Hotspur vs Fulham Predictions, Team News and Betting Tips",
+     "url": "https://statz.ai/news/19722074-spurs-vs-fulham-predictions-betting-tips",
+     "source": "Statz.ai FPL",
+     "published": "2026-12-01T07:00:52+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Tottenham Hotspur host Fulham at the Tottenham Hotspur Stadium on Thursday 3 December, kick-off 8pm UK, with the 8th-placed side facing one that sits 17th. Our model makes Spurs the likelier winners, with 1-1 the single most likely score."
     },
     {
      "title": "FPL notes: Le Fee injury latest, Maddison brace + solid Spurs",
@@ -1573,15 +1581,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Tottenham could move within touching distance of the top five."
-    },
-    {
-     "title": "Le Bris names Sunderland team to face Tottenham Hotspur",
-     "url": "https://www.safc.com/news/2026/november/29/le-bris-names-sunderland-team-to-face-tottenham-hotspur/",
-     "source": "Sunderland",
-     "published": "2026-11-29T12:48:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Fixtures Sunderland Vs. Tottenham Hotspur - Sun, Nov 29 2026, 14:05 Régis Le Bris has named an unchanged starting XI for today’s Premier League fixture against Tottenham Hotspur, kick-off 2.05pm GMT. Luke O’Nien captains the Black Cats and partners Nordi Mukiele at the heart of defence. Jules Ahoka and Noah Sadiki form the central midfield pairing, with Enzo Le Fée operating in the number 10 role."
     }
    ]
   },
@@ -1789,9 +1788,9 @@
   "Barnes": {
    "player": "Barnes",
    "club": "NEW",
-   "evidence_count": 7,
-   "source_count": 5,
-   "latest_evidence": "2026-11-30T18:20:00+00:00",
+   "evidence_count": 9,
+   "source_count": 7,
+   "latest_evidence": "2026-12-02T05:00:36+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1805,14 +1804,15 @@
     "fpl advice",
     "injury",
     "match report",
+    "press conference",
     "set pieces",
     "statistics",
     "tactics",
     "team news",
     "transfer"
    ],
-   "strength": "good",
-   "priority": "normal",
+   "strength": "strong",
+   "priority": "low",
    "researched": true,
    "items": [
     {
@@ -1850,6 +1850,24 @@
      "matched_on": "barnes",
      "kind": "team news",
      "excerpt": "Knicks vs Raptors preview for Sunday: team news, Scottie Barnes injury status, player props, head-to-head record, betting tips and our score prediction."
+    },
+    {
+     "title": "3 takeaways from the Rockets win over Scottie Barnes, Raptors",
+     "url": "https://www.si.com/nba/rockets/onsi/3-takeaways-from-the-rockets-win-over-scottie-barnes-raptors-01m8th4mah2x?utm_source=RSS",
+     "source": "Sports Illustrated FPL",
+     "published": "2026-12-02T05:00:36+00:00",
+     "matched_on": "barnes",
+     "kind": "general",
+     "excerpt": "Kevin Durant didn't stay quiet for too long as Houston continues its rise in the West"
+    },
+    {
+     "title": "FPL Gameweek 13 tips: Barnes eyes further joy before Christmas",
+     "url": "https://www.newcastleunited.com/en/news/fpl-gameweek-13-tips-barnes-eyes-further-joy-before-christmas",
+     "source": "Newcastle United",
+     "published": "2026-12-01T13:45:00+00:00",
+     "matched_on": "barnes",
+     "kind": "general",
+     "excerpt": ""
     },
     {
      "title": "Gallery: Albion narrowly beaten by Newcastle United",
