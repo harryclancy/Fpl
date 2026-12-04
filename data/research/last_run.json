@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 14,
- "ran_at": "2026-12-04T09:11:27+00:00",
- "seconds": 164.4,
+ "ran_at": "2026-12-04T19:44:41+00:00",
+ "seconds": 153.5,
  "sources_attempted": 78,
- "sources_readable": 57,
- "candidates_discovered": 694,
- "substantive_items": 327,
- "duplicates_removed": 27,
- "deeply_analysed": 62,
- "deep_read_failed": 28,
- "corpus_size": 17959,
+ "sources_readable": 60,
+ "candidates_discovered": 730,
+ "substantive_items": 352,
+ "duplicates_removed": 28,
+ "deeply_analysed": 63,
+ "deep_read_failed": 27,
+ "corpus_size": 18001,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "57/78 sources returned 327 articles"
+    "60/78 sources returned 352 articles"
    ]
   },
   "blackout": {
@@ -38,11 +38,8 @@
  },
  "failures": [
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
-  "Never Manage Alone: sitemap at https://nevermanagealone.com/sitemaps/google_news listed no pages",
-  "FPL360: nothing published in the last 10 days",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "FPL Captain: nothing published in the last 10 days",
-  "Onside Arena: timed out after 12s for https://onsidearena.com/sitemaps/predictions.xml",
   "Fantasy Football Pundit: HTTP 404 for https://fantasyfootballpundit.com/feed/",
   "FPL Strat: nothing published in the last 10 days",
   "Draft FC: nothing published in the last 10 days",
@@ -587,7 +584,7 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 38,
+   "evidence_count": 36,
    "source_count": 10,
    "latest_evidence": "2026-12-04T07:00:00+00:00",
    "official_source_found": true,
@@ -728,10 +725,10 @@
    "player": "Groß",
    "club": "BHA",
    "evidence_count": 6,
-   "source_count": 5,
-   "latest_evidence": "2026-12-02T19:00:00+00:00",
+   "source_count": 6,
+   "latest_evidence": "2026-12-03T21:45:00+00:00",
    "official_source_found": true,
-   "fpl_source_found": false,
+   "fpl_source_found": true,
    "team_news_found": true,
    "starting_status_assessed": true,
    "injury_status_assessed": true,
@@ -753,6 +750,24 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: McBurnie + Delap bans good for Bournemouth + Brighton?",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-mcburnie-delap-bans-good-for-bournemouth-brighton",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-03T21:45:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Notes from Hull 1-1 Forest and Villa 2-1 Everton The post FPL notes: McBurnie + Delap bans good for Bournemouth + Brighton? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "GLASNER TO DISCUSS VISIT OF BRIGHTON",
+     "url": "https://www.nottinghamforest.co.uk/news/2026/december/03/glasner-to-discuss-visit-of-brighton/",
+     "source": "Nottingham Forest",
+     "published": "2026-12-03T15:30:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Glasner to preview Seagulls fixture Forest host Brighton next in the Premier League Watch live on Forest TV Nottingham Forest welcome Brighton & Hove Albion to the City Ground on Saturday 5 December. Forest Head Coach Oliver Glasner will preview the fixture from the City Ground Media Suite at around 1.30pm GMT on Friday 4 December, live on Forest TV. Team news is likely to be a key topic for the b"
+    },
     {
      "title": "Team news: Adli and Scott start against Seagulls",
      "url": "https://www.afcb.co.uk/news/2026/december/02/team-news--adli-and-scott-start-against-seagulls/",
@@ -779,24 +794,6 @@
      "matched_on": "BHA team news",
      "kind": "club team news",
      "excerpt": "Early penalty condemns Seagulls to first home defeat of the season."
-    },
-    {
-     "title": "Confirmed line-up: Three changes for Brighton clash",
-     "url": "https://www.newcastleunited.com/en/news/confirmed-line-up-three-changes-for-brighton-clash",
-     "source": "Newcastle United",
-     "published": "2026-11-29T12:50:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": ""
-    },
-    {
-     "title": "Brighton & Hove Albion vs Newcastle United - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/preview/brighton-vs-newcastle-prediction-team-news-lineups_610048.html",
-     "source": "Sports Mole",
-     "published": "2026-11-27T22:17:45+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole previews Sunday's Premier League clash between Brighton & Hove Albion and Newcastle United, including predictions, team news and possible lineups."
     },
     {
      "title": "FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks",
@@ -1234,7 +1231,7 @@
    "club": "AVL",
    "evidence_count": 65,
    "source_count": 16,
-   "latest_evidence": "2026-12-04T00:26:14+01:00",
+   "latest_evidence": "2026-12-04T15:05:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1259,6 +1256,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Emery eyes Eagles encounter",
+     "url": "https://avfc.co.uk/news/2026/december/04/prematch-emery-eyes-eagles-encounter/",
+     "source": "Aston Villa",
+     "published": "2026-12-04T15:05:00+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "Fixtures Aston Villa Vs. Crystal Palace - Sat, Dec 05 2026, 15:00 Unai Emery met with the media on Friday afternoon to look ahead to Aston Villa’s meeting with Crystal Palace this weekend. The Villans clash with the Eagles at Villa Park on Saturday afternoon (ko 3pm), looking for a second home Premier League win in four days. And the Villa boss spoke with the local and national outlets at his side"
+    },
     {
      "title": "What to do with Calafiori/Konsa, Jackson’s mins + captaincy: FPL Q&A",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/what-to-do-with-calafiori-konsa-jacksons-mins-captaincy-fpl-qa",
@@ -1357,24 +1363,15 @@
      "matched_on": "jackson",
      "kind": "team news",
      "excerpt": ""
-    },
-    {
-     "title": "FPL notes: Jackson in demand + two poor defences",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/09/fpl-notes-jackson-in-demand-two-poor-defences",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-09T16:30:00+00:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": "Plus, McGinn on pens + Bruno returns for the first time since Gameweek 2 The post FPL notes: Jackson in demand + two poor defences appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 95,
-   "source_count": 18,
-   "latest_evidence": "2026-12-03T07:03:35+00:00",
+   "evidence_count": 97,
+   "source_count": 20,
+   "latest_evidence": "2026-12-04T17:50:36+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1399,6 +1396,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FF247 Site Team News GW14",
+     "url": "https://fantasyfootball247.co.uk/ff247-site-team-news-gw14-2/",
+     "source": "Fantasy Football 247",
+     "published": "2026-12-04T17:50:36+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "FF247 Site Team News GW14 Free Hit? Yes. Template? Not Quite Welcome to FF247 Site Team GW14. Well, GW13 wasn’t too bad in the end. We managed 59 points against an average of 43, giving us a respectable GW rank of 877k. After a couple of disappointing weeks we’ll certainly take that. Haaland did his […] The post FF247 Site Team News GW14 appeared first on Fantasy Football 247 - Premier League Tips"
+    },
     {
      "title": "Brentford vs Manchester City Predictions, Team News and Betting Tips",
      "url": "https://statz.ai/news/19722071-brentford-vs-man-city-predictions-betting-tips",
@@ -1497,15 +1503,6 @@
      "matched_on": "haaland",
      "kind": "team news",
      "excerpt": "Our ‘bus team’ for the upcoming Gameweek The post FPL Gameweek 12 early Scout Picks: Leeds triple-up, no Haaland appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Wirtz, Cherki, Haaland, Palmer: Buy, keep or sell in Gameweek 12?",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-23T16:30:00+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Five-time top 1k finisher Tom Freeman recommends who to buy, keep and sell The post Wirtz, Cherki, Haaland, Palmer: Buy, keep or sell in Gameweek 12? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
@@ -1514,26 +1511,21 @@
    "club": "TOT",
    "evidence_count": 6,
    "source_count": 5,
-   "latest_evidence": "2026-12-03T10:30:00+00:00",
+   "latest_evidence": "2026-12-04T07:01:31+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
    "starting_status_assessed": true,
    "injury_status_assessed": true,
-   "transfer_status_assessed": true,
+   "transfer_status_assessed": false,
    "role_assessed": true,
    "fixtures_assessed": true,
    "dimensions_covered": [
     "fixtures",
-    "fpl advice",
-    "injury",
     "match report",
-    "press conference",
     "set pieces",
     "statistics",
-    "tactics",
-    "team news",
-    "transfer"
+    "team news"
    ],
    "strength": "good",
    "priority": "low",
@@ -1547,6 +1539,33 @@
      "matched_on": "dubravka",
      "kind": "team news",
      "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
+    },
+    {
+     "title": "Tottenham Hotspur vs Arsenal Predictions, Team News and Betting Tips",
+     "url": "https://statz.ai/news/19722064-spurs-vs-arsenal-predictions-betting-tips",
+     "source": "Statz.ai FPL",
+     "published": "2026-12-04T07:01:31+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Premier League leaders Arsenal visit eighth-placed Tottenham Hotspur at the Tottenham Hotspur Stadium on Sunday 6 December, kick-off 16:30 UK. Our model predicts 1-1 and gives Arsenal the better chance of winning."
+    },
+    {
+     "title": "Post-Spurs Press Conference",
+     "url": "https://www.fulhamfc.com/news/2026/december/03/post-spurs-press-conference/",
+     "source": "Fulham",
+     "published": "2026-12-03T22:57:54+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Álvaro Arbeloa believes Fulham deserved more than a point from their 1-1 draw with Tottenham Hotspur, praising his players’ performance while admitting there were areas to improve in the second half. The Whites enjoyed an impressive opening 45 minutes, creating several good opportunities and taking the lead through Rodrigo Muniz, before Spurs levelled with an unfortunate deflected effort from Luca"
+    },
+    {
+     "title": "Tottenham v Fulham: Confirmed line-ups as Spurs aim to continue fine form",
+     "url": "https://www.101greatgoals.com/football/premier-league/tottenham-v-fulham-confirmed-line-ups-as-spurs-aim-to-continue-fine-form/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-12-03T18:46:46+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Tottenham can move closer to the European spots with a win."
     },
     {
      "title": "San Antonio Spurs vs. Dallas Mavericks: Player props, injury report and prediction | NBA Cup",
@@ -1565,33 +1584,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Sports Mole rounds up all of Arsenal's latest injury and suspension news ahead of Sunday's Premier League North London derby with Tottenham Hotspur."
-    },
-    {
-     "title": "Pre-Spurs Press Conference",
-     "url": "https://www.fulhamfc.com/news/2026/december/02/pre-spurs-press-conference/",
-     "source": "Fulham",
-     "published": "2026-12-02T11:22:28+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "After the disappointment of the Bournemouth defeat, Álvaro Arbeloa is keen to see his Fulham team revert to the performances that have seen them pick up some impressive results on the road this season. “We came from a game where we managed to press Manchester City really well,” he explained in his Spurs press conference. “They were a team who likes to play through combinations, and then we played "
-    },
-    {
-     "title": "Tottenham vs Fulham Prediction, Predicted Lineups & Team News",
-     "url": "https://www.rotowire.com/soccer/article/tottenham-vs-fulham-prediction-predicted-lineups-team-news-149584",
-     "source": "RotoWire Soccer",
-     "published": "2026-12-02T02:03:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": ""
-    },
-    {
-     "title": "FPL Gameweek 13 Scout Picks: Chelsea, Liverpool + Spurs doubles",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/01/fpl-gameweek-13-scout-picks-chelsea-liverpool-spurs-doubles",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-01T12:25:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Our final team ahead of Tuesday's deadline The post FPL Gameweek 13 Scout Picks: Chelsea, Liverpool + Spurs doubles appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
