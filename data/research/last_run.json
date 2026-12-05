@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 15,
- "ran_at": "2026-12-05T14:26:23+00:00",
- "seconds": 135.9,
+ "ran_at": "2026-12-05T23:16:28+00:00",
+ "seconds": 138.9,
  "sources_attempted": 78,
  "sources_readable": 60,
- "candidates_discovered": 624,
- "substantive_items": 261,
- "duplicates_removed": 18,
- "deeply_analysed": 83,
- "deep_read_failed": 7,
- "corpus_size": 18006,
+ "candidates_discovered": 634,
+ "substantive_items": 270,
+ "duplicates_removed": 24,
+ "deeply_analysed": 77,
+ "deep_read_failed": 13,
+ "corpus_size": 17976,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "60/78 sources returned 261 articles"
+    "60/78 sources returned 270 articles"
    ]
   },
   "blackout": {
@@ -43,7 +43,7 @@
   "Fantasy Football Pundit: HTTP 404 for https://fantasyfootballpundit.com/feed/",
   "FPL Strat: nothing published in the last 10 days",
   "Draft FC: nothing published in the last 10 days",
-  "FPL Ranker: HTTP 402 for https://fplranker.com/sitemap.xml",
+  "FPL Ranker: nothing published in the last 10 days",
   "FPL Rotation Planner: nothing published in the last 10 days",
   "FPL Stats: nothing published in the last 10 days",
   "Fantasy Football Reports: nothing published in the last 10 days",
@@ -197,152 +197,12 @@
     }
    ]
   },
-  "Muharemović": {
-   "player": "Muharemović",
-   "club": "LEE",
-   "evidence_count": 21,
-   "source_count": 2,
-   "latest_evidence": "2026-12-02T16:30:00+00:00",
-   "official_source_found": true,
-   "fpl_source_found": true,
-   "team_news_found": true,
-   "starting_status_assessed": true,
-   "injury_status_assessed": true,
-   "transfer_status_assessed": true,
-   "role_assessed": true,
-   "fixtures_assessed": true,
-   "dimensions_covered": [
-    "fixtures",
-    "fpl advice",
-    "injury",
-    "match report",
-    "press conference",
-    "set pieces",
-    "statistics",
-    "tactics",
-    "team news",
-    "transfer"
-   ],
-   "strength": "strong",
-   "priority": "low",
-   "researched": true,
-   "items": [
-    {
-     "title": "How to watch Manchester City vs Leeds United: Live streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-manchester-city-vs-leeds-united-premier-league-2026-27",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-02T16:30:00+00:00",
-     "matched_on": "muharemovic",
-     "kind": "team news",
-     "excerpt": "Watch Manchester City vs Leeds United from anywhere as Enzo Maresca's side attempt to end their five-match winless run in the Premier League against Daniel Farke's in-form Whites. City were fuming after their 2-2 draw at title rivals Arsenal on Sunday, when a late handball by Viktor Gyokeres in the penalty area went unpunished. They will need to stay cool against a Leeds side who would go above th"
-    },
-    {
-     "title": "Muharemovic captains bosnia and herzegovina to comeback victory over romania",
-     "url": "https://www.leedsunited.com/en/news/muharemovic-captains-bosnia-and-herzegovina-to-comeback-victory-over-romania",
-     "source": "Leeds United",
-     "published": "",
-     "matched_on": "muharemovic",
-     "kind": "team news",
-     "excerpt": ""
-    },
-    {
-     "title": "Leeds United star joins vaunted Arsenal and Liverpool men in Premier League's top bracket",
-     "url": "https://www.fourfourtwo.com/person/player/leeds-united-star-joins-vaunted-arsenal-and-liverpool-men-in-premier-leagues-top-bracket",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-17T14:46:33+00:00",
-     "matched_on": "muharemovic",
-     "kind": "general",
-     "excerpt": "Leeds United defender Tarik Muharemovic has emerged as one of the Premier League’s most complete centre-backs this season, ranking alongside Arsenal’s Gabriel and Ezri Konsa, and Liverpool’s Virgil van Dijk. Data published by football analytics platform Ballity Insight Lab evaluated 54 qualifying Premier League centre-backs across the opening 10 league games of 2026/27, plotting each player’s perc"
-    },
-    {
-     "title": "The future of children is not written tarik muharemovic backs global campaign",
-     "url": "https://www.leedsunited.com/en/news/the-future-of-children-is-not-written-tarik-muharemovic-backs-global-campaign",
-     "source": "Leeds United",
-     "published": "",
-     "matched_on": "muharemovic",
-     "kind": "general",
-     "excerpt": ""
-    },
-    {
-     "title": "Tarik muharemovic we will show even more of our qualities",
-     "url": "https://www.leedsunited.com/en/news/tarik-muharemovic-we-will-show-even-more-of-our-qualities",
-     "source": "Leeds United",
-     "published": "",
-     "matched_on": "muharemovic",
-     "kind": "general",
-     "excerpt": ""
-    },
-    {
-     "title": "Tarik muharemovic we have to be ready",
-     "url": "https://www.leedsunited.com/en/news/tarik-muharemovic-we-have-to-be-ready",
-     "source": "Leeds United",
-     "published": "",
-     "matched_on": "muharemovic",
-     "kind": "general",
-     "excerpt": ""
-    },
-    {
-     "title": "Tarik muharemovic reacts to second international goal and previews meeting with leeds united teammate",
-     "url": "https://www.leedsunited.com/en/news/tarik-muharemovic-reacts-to-second-international-goal-and-previews-meeting-with-leeds-united-teammate",
-     "source": "Leeds United",
-     "published": "",
-     "matched_on": "muharemovic",
-     "kind": "general",
-     "excerpt": ""
-    },
-    {
-     "title": "Tarik muharemovic believes something was missing in manchester city defeat",
-     "url": "https://www.leedsunited.com/en/news/tarik-muharemovic-believes-something-was-missing-in-manchester-city-defeat",
-     "source": "Leeds United",
-     "published": "",
-     "matched_on": "muharemovic",
-     "kind": "general",
-     "excerpt": ""
-    },
-    {
-     "title": "Speed and batty prank muharemovic wrestling and the leeds united photo tradition",
-     "url": "https://www.leedsunited.com/en/news/speed-and-batty-prank-muharemovic-wrestling-and-the-leeds-united-photo-tradition",
-     "source": "Leeds United",
-     "published": "",
-     "matched_on": "muharemovic",
-     "kind": "general",
-     "excerpt": ""
-    },
-    {
-     "title": "Proud to see my leeds shirt tarik muharemovic joins us on the latest podcast",
-     "url": "https://www.leedsunited.com/en/news/proud-to-see-my-leeds-shirt-tarik-muharemovic-joins-us-on-the-latest-podcast",
-     "source": "Leeds United",
-     "published": "",
-     "matched_on": "muharemovic",
-     "kind": "general",
-     "excerpt": ""
-    },
-    {
-     "title": "Muharemovic wins hisense player of the match with 34 of vote",
-     "url": "https://www.leedsunited.com/en/news/muharemovic-wins-hisense-player-of-the-match-with-34-of-vote",
-     "source": "Leeds United",
-     "published": "",
-     "matched_on": "muharemovic",
-     "kind": "general",
-     "excerpt": ""
-    },
-    {
-     "title": "Muharemovic scores as bosnia and herzegovina claim first nations league win",
-     "url": "https://www.leedsunited.com/en/news/muharemovic-scores-as-bosnia-and-herzegovina-claim-first-nations-league-win",
-     "source": "Leeds United",
-     "published": "",
-     "matched_on": "muharemovic",
-     "kind": "general",
-     "excerpt": ""
-    }
-   ]
-  },
   "De Cuyper": {
    "player": "De Cuyper",
    "club": "BHA",
-   "evidence_count": 13,
-   "source_count": 6,
-   "latest_evidence": "2026-12-03T01:55:00+00:00",
+   "evidence_count": 16,
+   "source_count": 7,
+   "latest_evidence": "2026-12-05T19:30:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -422,6 +282,33 @@
      "excerpt": "After the international break, this is a transfer-heavy gameweek with players being bought and sold in bulk. Whether you're planning on wildcarding or making wholesale changes and taking the hit, this is essential reading for all FPL managers getting back into the fantasy football groove. Here is my verdict on the most popular names. Buy, Hold or Sell? - Defenders England and Newcastle's Lewis Hal"
     },
     {
+     "title": "Post-match | Hurzeler & Vuskovic | Nottingham Forest v Brighton",
+     "url": "https://www.brightonandhovealbion.com/media-video/post-match-or-hurzeler-and-de-cuyper-or-nottingham-forest-v-brighton-december-2026",
+     "source": "Brighton & Hove Albion",
+     "published": "2026-12-05T19:30:00+00:00",
+     "matched_on": "de cuyper",
+     "kind": "general",
+     "excerpt": "🎬 Post-match | Hurzeler & Vuskovic | Nottingham Forest v Brighton"
+    },
+    {
+     "title": "Nottingham Forest 0 Albion 0: Stalemate at the City Ground",
+     "url": "https://www.brightonandhovealbion.com/media-article/nottingham-forest-0-albion-0-stalemate-at-the-city-ground",
+     "source": "Brighton & Hove Albion",
+     "published": "2026-12-05T19:25:00+00:00",
+     "matched_on": "de cuyper",
+     "kind": "general",
+     "excerpt": "De Cuyper hits the post in game of few chances as Albion climb to fourth with point."
+    },
+    {
+     "title": "FOREST BATTLE TO A POINT AGAINST BRIGHTON",
+     "url": "https://www.nottinghamforest.co.uk/news/2026/december/05/brighton-report/",
+     "source": "Nottingham Forest",
+     "published": "2026-12-05T19:20:00+00:00",
+     "matched_on": "de cuyper",
+     "kind": "general",
+     "excerpt": "Nottingham Forest made it three games unbeaten in total and on home soil after picking up a point against Brighton & Hove Albion at the City Ground. The Reds created chances against the Seagulls, with Morgan Gibbs-White and Dan Ndoye having our best chances of the game, only to be faced with a resilient Bart Verbruggen and a battling Brighton backline. At the other end of the pitch, Matz Sels rema"
+    },
+    {
      "title": "Post-match | Hurzeler & Verbruggen | AFC Bournemouth v Brighton",
      "url": "https://www.brightonandhovealbion.com/media-video/post-match-or-hurzeler-and-de-cuyper-or-bournemouth-v-brighton-december-2026",
      "source": "Brighton & Hove Albion",
@@ -447,1076 +334,6 @@
      "matched_on": "de cuyper",
      "kind": "general",
      "excerpt": "Dominant Albion swept aside Craiova in the UEFA Conference League tie at the Amex on Thursday evening. Ibrahim Osman scored a brace, Maxim De Cuyper and Babis Kostoulas also found the net as Albion scored four without reply."
-    },
-    {
-     "title": "FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks",
-     "url": "https://www.fiso.co.uk/fpls-template-is-32-points-short-over-the-next-five-gameweeks-heres-where-it-leaks/",
-     "source": "FISO",
-     "published": "2026-11-19T07:21:53+00:00",
-     "matched_on": "de cuyper",
-     "kind": "general",
-     "excerpt": "I set the 15 most-owned players that fit in £100m against the best squad the same money buys. The gap is in midfield and defence, and three transfers win back half of it. By Noel Morgan Rogers is owned by 54.0% of FPL managers. Pascal Groß, Riccardo Calafiori and Maxim De Cuyper are each close … Continue reading FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks "
-    },
-    {
-     "title": "International Albion: De Cuyper on target as Belgium progress in Nations League",
-     "url": "https://www.brightonandhovealbion.com/media-article/international-albion-de-cuyper-on-target-as-belgium-progress-in-nations-league",
-     "source": "Brighton & Hove Albion",
-     "published": "2026-11-16T08:00:00+00:00",
-     "matched_on": "de cuyper",
-     "kind": "general",
-     "excerpt": "Eighteen Albion players linked up with their countries during the current international break."
-    },
-    {
-     "title": "De Cuyper: Let's stay humble",
-     "url": "https://www.brightonandhovealbion.com/media-article/de-cuyper-lets-stay-humble",
-     "source": "Brighton & Hove Albion",
-     "published": "2026-11-10T06:00:00+00:00",
-     "matched_on": "de cuyper",
-     "kind": "general",
-     "excerpt": "Albion ace is aware of the noise around qualifying for the Champions League but insists it's business as usual for the squad."
-    }
-   ]
-  },
-  "Van Hecke": {
-   "player": "Van Hecke",
-   "club": "TOT",
-   "evidence_count": 8,
-   "source_count": 5,
-   "latest_evidence": "2026-12-01T16:24:22+00:00",
-   "official_source_found": true,
-   "fpl_source_found": true,
-   "team_news_found": true,
-   "starting_status_assessed": true,
-   "injury_status_assessed": true,
-   "transfer_status_assessed": true,
-   "role_assessed": true,
-   "fixtures_assessed": true,
-   "dimensions_covered": [
-    "fixtures",
-    "fpl advice",
-    "injury",
-    "match report",
-    "press conference",
-    "set pieces",
-    "statistics",
-    "tactics",
-    "team news",
-    "transfer"
-   ],
-   "strength": "strong",
-   "priority": "low",
-   "researched": true,
-   "items": [
-    {
-     "title": "MGW, van Hecke, Calafiori, Mbeumo: Buy, keep or sell in Gameweek 13?",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/gibbs-white-van-hecke-calafiori-barnes-buy-keep-or-sell-in-gameweek-13",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-30T18:20:00+00:00",
-     "matched_on": "van hecke",
-     "kind": "team news",
-     "excerpt": "Five-time top 1k finisher Tom Freeman recommends who to buy, keep and sell The post MGW, van Hecke, Calafiori, Mbeumo: Buy, keep or sell in Gameweek 13? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "TEAM NEWS | SPURS (A)",
-     "url": "https://www.itfc.co.uk/news/2026/november/21/Ipswich-Town-team-news-Tottenham-Hotspur-Premier-League/",
-     "source": "Ipswich Town",
-     "published": "2026-11-21T13:44:57+00:00",
-     "matched_on": "van hecke",
-     "kind": "team news",
-     "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
-    },
-    {
-     "title": "Watch Germany vs Netherlands: Free streams & TV channels",
-     "url": "https://www.fourfourtwo.com/competition/watch-germany-vs-netherlands-nations-league-2026-27-free",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-16T16:45:00+00:00",
-     "matched_on": "van hecke",
-     "kind": "team news",
-     "excerpt": "Watch Germany vs Netherlands for free from anywhere, as two old rivals look to book their place in the Nations League quarter-finals at Berlin's iconic Olympiastadion. FourFourTwo has all the live stream details and TV channels, wherever you are in the world. Die Mannschaft strengthened their bid for a last-eight spot with a 3-1 victory in Serbia on Friday and are guaranteed to progress if they wi"
-    },
-    {
-     "title": "Tottenham Hotspur NEED to sign under-the-radar LaLiga forward hitting his stride this season",
-     "url": "https://www.fourfourtwo.com/transfer/tottenham-hotspur-need-to-sign-under-the-radar-laliga-forward-hitting-his-stride-this-season",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-26T15:32:15+00:00",
-     "matched_on": "van hecke",
-     "kind": "transfer",
-     "excerpt": "Tottenham Hotspur’s resurgence under Roberto De Zerbi has breathed fresh life into the club after back-to-back 17th-placed finishes. There is one clear deficiency in their current make-up that threatens to limit what they can achieve in 2026/27, though - they can't finish. Despite sitting comfortably in the top half after 12 games, Spurs ’ underlying attacking numbers tell the story of a side crea"
-    },
-    {
-     "title": "Tottenham star's agent publicly pushes for January exit to Saudi Arabia",
-     "url": "https://www.fourfourtwo.com/transfer/tottenham-stars-agent-publicly-pushes-for-january-exit-to-saudi-arabia",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-25T11:11:26+00:00",
-     "matched_on": "van hecke",
-     "kind": "transfer",
-     "excerpt": "Tottenham Hotspur are resurgent in the Premier League – but that hasn't stopped one player's agent from linking his client with a move out of N17. FourFourTwo understands that Spurs don't expect to do very much business in the winter window, with the likes of Jan Paul van Hecke, Sandro Tonali, Mateus Fernandes, Savio and Omar Marmoush signed over the summer in a £400 million spree that saw Tottenh"
-    },
-    {
-     "title": "Buy, Hold or Sell: FPL expert reveals GW11 transfers cheat sheet amid controversial Chelsea verdict",
-     "url": "https://www.fourfourtwo.com/competition/buy-hold-or-sell-fpl-expert-reveals-gw11-transfers-cheat-sheet-amid-controversial-chelsea-verdict",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-20T07:00:00+00:00",
-     "matched_on": "van hecke",
-     "kind": "transfer",
-     "excerpt": "After the international break, this is a transfer-heavy gameweek with players being bought and sold in bulk. Whether you're planning on wildcarding or making wholesale changes and taking the hit, this is essential reading for all FPL managers getting back into the fantasy football groove. Here is my verdict on the most popular names. Buy, Hold or Sell? - Defenders England and Newcastle's Lewis Hal"
-    },
-    {
-     "title": "Premier League signings of the season: Van Hecke one of seven centre-backs in top 10",
-     "url": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
-     "source": "Football365",
-     "published": "2026-12-01T16:24:22+00:00",
-     "matched_on": "van hecke",
-     "kind": "general",
-     "excerpt": "Jan Paul van Hecke is among the top 10 Premier League signings of the season, with two Liverpool players in ahead of Elliot Anderson."
-    },
-    {
-     "title": "Van Hecke ‘ashamed’ as Netherlands ‘fold like a pack of cards’ on memorable night for Wirtz and Germany",
-     "url": "https://www.101greatgoals.com/football/internationals/jan-paul-van-hecke-ashamed-netherlands-fold-like-pack-of-cards-florian-wirtz-germany/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-11-17T10:07:27+00:00",
-     "matched_on": "van hecke",
-     "kind": "general",
-     "excerpt": "It was a sobering night for the Netherlands in Berlin and defender Jan Paul van Hecke says the players need to do much better"
-    }
-   ]
-  },
-  "Tavernier": {
-   "player": "Tavernier",
-   "club": "BOU",
-   "evidence_count": 14,
-   "source_count": 5,
-   "latest_evidence": "2026-12-05T13:45:00+00:00",
-   "official_source_found": true,
-   "fpl_source_found": true,
-   "team_news_found": true,
-   "starting_status_assessed": true,
-   "injury_status_assessed": true,
-   "transfer_status_assessed": true,
-   "role_assessed": true,
-   "fixtures_assessed": true,
-   "dimensions_covered": [
-    "fixtures",
-    "fpl advice",
-    "injury",
-    "match report",
-    "press conference",
-    "set pieces",
-    "statistics",
-    "tactics",
-    "team news",
-    "transfer"
-   ],
-   "strength": "strong",
-   "priority": "low",
-   "researched": true,
-   "items": [
-    {
-     "title": "Team news: Great Scott reports for century duty",
-     "url": "https://www.afcb.co.uk/news/2026/december/05/team-news--great-scott-reports-for-century-duty/",
-     "source": "AFC Bournemouth",
-     "published": "2026-12-05T13:45:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "Alex Scott is set to make his 100th appearance for AFC Bournemouth in today’s Premier League encounter with Hull City at Vitality Stadium (3pm kick-off). Scott has shaken off a dead leg and keeps his place in the Cherries starting line-up as they lock horns with the Tigers for the first time since 2021/22 in the Championship. The Guernsey-born midfielder has been a cornerstone of the Cherries’ suc"
-    },
-    {
-     "title": "FPL notes: De Cuyper nears ban + why Tavernier was benched",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-de-cuyper-nears-ban-why-tavernier-was-benched",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-03T01:55:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "The two south coast high fliers cancel each other out The post FPL notes: De Cuyper nears ban + why Tavernier was benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Weds team news: Isak + Vuskovic start, Konsa, Calafiori + Tavernier benched",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/02/weds-team-news-isak-vuskovic-start-konsa-calafiori-tavernier-benched",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-02T19:20:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "Eight Premier League matches take place tonight The post Weds team news: Isak + Vuskovic start, Konsa, Calafiori + Tavernier benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "AFC Bournemouth FPL Preview – Gameweek 13",
-     "url": "https://www.afcb.co.uk/news/2026/november/30/afc-bournemouth-fpl-preview---gameweek-13/",
-     "source": "AFC Bournemouth",
-     "published": "2026-11-30T15:44:31+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "AFC Bournemouth have teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026/27 Fantasy Premier League (FPL) season. Scout will be using their expertise to provide advice and gameweek tips which should prove useful in ensuring you win your mini-leagues. Best of the Cherries Marcus Tavernier (£6.8m) continued his fine form with his sixth league goal of the sea"
-    },
-    {
-     "title": "FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-tavernier-evanilson-again-kluivert-ban-kroupi-start",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-30T08:30:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "We pick out the biggest FPL talking points from Bournemouth’s 2-1 The post FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Match gallery: Pictures from win against Fulham",
-     "url": "https://www.afcb.co.uk/news/2026/november/29/match-gallery--pictures-from-win-against-fulham/",
-     "source": "AFC Bournemouth",
-     "published": "2026-11-29T17:30:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "Substitutes Alex Scott and Justin Kluivert combined to create a decisive goal which saw AFC Bournemouth extend to 11 games their club-record winning run on Sunday. Scott’s neat skills teed up Kluivert to convert the Cherries’ second-half winner in their 2-1 victory over Premier League counterparts Fulham on Sunday. Marcus Tavernier drew first blood when he netted his seventh goal of the season and"
-    },
-    {
-     "title": "Cherries subs combine to torpedo Fulham at Craven Cottage",
-     "url": "https://www.afcb.co.uk/news/2026/november/29/match-report-v-fulham/",
-     "source": "AFC Bournemouth",
-     "published": "2026-11-29T16:10:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "An inspired double substitution by Marco Rose paved the way for AFC Bournemouth to extend their club-record winning run to 11 games in all competitions thanks to a 2-1 victory over Fulham on Sunday. The Cherries head coach brought on Alex Scott and Justin Kluivert on the hour – the pair combining for the decisive goal just 107 seconds after replacing Ryan Christie and Junior Kroupi at Craven Cotta"
-    },
-    {
-     "title": "Fulham 1-2 Bournemouth",
-     "url": "https://www.fulhamfc.com/news/2026/november/29/fulham-1-2-bournemouth/",
-     "source": "Fulham",
-     "published": "2026-11-29T16:00:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "Fulham’s unbeaten run was ended by AFC Bournemouth in a difficult match at Craven Cottage on Sunday afternoon. Only Real Madrid can match the Cherries’ current winning run, and their confidence was on show when they ruthlessly capitalised on a mistake at the back to lead through Marcus Tavernier 20 minutes in. The home response was good and we drew level courtesy of a Rodrigo Muniz penalty which h"
-    },
-    {
-     "title": "Cherries on cloud nine after club-record win",
-     "url": "https://www.afcb.co.uk/news/2026/november/21/match-report-v-forest/",
-     "source": "AFC Bournemouth",
-     "published": "2026-11-21T16:53:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "Goals from Evanilson and Justin Kluivert earned AFC Bournemouth a 2-0 win over Nottingham Forest as Marco Rose’s team celebrated a club record ninth consecutive victory in all competitions. It followed top-flight triumphs over Sunderland, Manchester United, Leeds United and Ipswich Town, successes in the UEFA Europa League against Sturm Graz, AC Milan and Sparta Praha as well as a win over Aston V"
-    },
-    {
-     "title": "FPL notes: Silva + Tavernier near bans, Evanilson scores again",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/09/fpl-notes-silva-tavernier-near-bans-evanilson-scores-again",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-09T08:30:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "Notes from Ipswich 1-2 Bournemouth The post FPL notes: Silva + Tavernier near bans, Evanilson scores again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Scott returns for Portman Road encounter",
-     "url": "https://www.afcb.co.uk/news/2026/november/08/scott-returns-for-portman-road-encounter/",
-     "source": "AFC Bournemouth",
-     "published": "2026-11-08T12:45:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "Alex Scott makes a welcome return to the AFC Bournemouth squad for today’s Premier League encounter with Ipswich Town at Portman Road. The midfielder has missed the Cherries’ past eight games since suffering a thigh injury while on duty with England in the last international break. Scott is named on the bench by head coach Marco Rose as the Cherries go in search of a club-record equalling eighth s"
-    },
-    {
-     "title": "Follow the Tigers Around the World | AFC Bournemouth (A)",
-     "url": "https://www.wearehullcity.co.uk/news/2026/december/05/Follow-the-Tigers-Around-the-World-AFC-Bournemouth-A-26-27/",
-     "source": "Hull City",
-     "published": "2026-12-05T08:00:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "general",
-     "excerpt": "Fixtures AFC Bournemouth Vs. Hull City - Sat, Dec 05 2026, 15:00 The Tigers return to Premier League action tomorrow afternoon as Hull City travel to the Vitality Stadium to take on AFC Bournemouth, with Sergej Jakirović's side looking to continue their recent positive record against the Cherries and make it four league meetings unbeaten. City have enjoyed the better of recent encounters between t"
-    }
-   ]
-  },
-  "Rogers": {
-   "player": "Rogers",
-   "club": "CHE",
-   "evidence_count": 42,
-   "source_count": 15,
-   "latest_evidence": "2026-12-05T09:30:00+00:00",
-   "official_source_found": true,
-   "fpl_source_found": true,
-   "team_news_found": true,
-   "starting_status_assessed": true,
-   "injury_status_assessed": true,
-   "transfer_status_assessed": true,
-   "role_assessed": true,
-   "fixtures_assessed": true,
-   "dimensions_covered": [
-    "fixtures",
-    "fpl advice",
-    "injury",
-    "match report",
-    "press conference",
-    "set pieces",
-    "statistics",
-    "tactics",
-    "team news",
-    "transfer"
-   ],
-   "strength": "strong",
-   "priority": "low",
-   "researched": true,
-   "items": [
-    {
-     "title": "Watch Chelsea vs Liverpool: FREE streams and TV channels",
-     "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-liverpool-premier-league-2026-27-free",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-05T09:30:00+00:00",
-     "matched_on": "rogers",
-     "kind": "team news",
-     "excerpt": "Watch Chelsea vs Liverpool for free from anywhere, in a meeting of two clubs who left it late to beat Premier League strugglers in midweek. Blues manager Xabi Alonso was staring down the barrel of a fourth successive defeat on Wednesday night, only for Levi Colwill and Estevao to strike deep in stoppage time to snatch a 2-1 victory over rock-bottom Crystal Palace. Will it be a false dawn for the S"
-    },
-    {
-     "title": "Watch Chelsea vs Crystal Palace: Live streams and TV details",
-     "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-crystal-palace-premier-league-2026-27",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-02T17:00:00+00:00",
-     "matched_on": "rogers",
-     "kind": "team news",
-     "excerpt": "Watch Chelsea vs Crystal Palace from anywhere as two London clubs in terrible form meet in the Premier League at Stamford Bridge. The Blues have dropped into the bottom half after three successive defeats, the latest coming at Nottingham Forest last Friday night. New Palace manager Thomas Frank is yet to turn his side's form around, with the Eagles losing their last six Premier League games to lea"
-    },
-    {
-     "title": "How to watch Spain vs England for FREE: Live Streams, TV Channels, Team News & Predictions for HUGE Nations League Clash",
-     "url": "https://www.fourfourtwo.com/competition/watch-spain-vs-england-nations-league-2026-27-free",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-15T16:45:00+00:00",
-     "matched_on": "rogers",
-     "kind": "team news",
-     "excerpt": "Watch Spain vs England for free from anywhere in the world as Group A3 of the Nations League is decided. Read on as FourFourTwo brings you all the live stream details and TV channels wherever you are in the world. After Thursday night victories for both Spain and England, this clash will decide who finishes top and gets the better seeding for the Nations League quarter-finals in March. Lamine Yama"
-    },
-    {
-     "title": "Watch England vs Croatia: FREE streams and TV channels",
-     "url": "https://www.fourfourtwo.com/competition/watch-england-vs-croatia-nations-league-2026-27-free",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-12T15:00:00+00:00",
-     "matched_on": "rogers",
-     "kind": "team news",
-     "excerpt": "Watch England vs Croatia in the Nations League for FREE from anywhere as Harry Kane prepares to break the Three Lions' appearance record. FourFourTwo has all the live stream details and TV channels, wherever you are in the world. It is less than six weeks since Thomas Tuchel's men subjected Croatia to a humiliating 7-0 thrashing in Rijeka, but a point is all they need to seal their place in the qu"
-    },
-    {
-     "title": "How Brewers Can Counter After Cubs Sign Teruaki Sato, Trevor Rogers",
-     "url": "https://www.si.com/mlb/brewers/onsi/how-brewers-can-counter-after-cubs-sign-teruaki-sato-trevor-rogers-pat3?utm_source=RSS",
-     "source": "Sports Illustrated FPL",
-     "published": "2026-11-24T15:33:20+00:00",
-     "matched_on": "rogers",
-     "kind": "transfer",
-     "excerpt": "The Milwaukee Brewers are in a good spot, even with the Chicago Cubs adding."
-    },
-    {
-     "title": "Morgan rogers chelsea transfer fpl",
-     "url": "https://onefpl.com/blog/morgan-rogers-chelsea-transfer-fpl",
-     "source": "OneFPL",
-     "published": "",
-     "matched_on": "rogers",
-     "kind": "transfer",
-     "excerpt": ""
-    },
-    {
-     "title": "Fpl gw4 transfer targets alexander isak and morgan rogers analysis",
-     "url": "https://fplcaptain.com/news/fpl-gw4-transfer-targets-alexander-isak-and-morgan-rogers-analysis",
-     "source": "FPL Captain",
-     "published": "",
-     "matched_on": "rogers",
-     "kind": "transfer",
-     "excerpt": ""
-    },
-    {
-     "title": "Xabi Alonso was supposed to end Chelsea’s hire-and-fire culture but all he's proven is Stamford Bridge is an impossible job",
-     "url": "https://www.fourfourtwo.com/person/xabi-alonso-was-supposed-to-end-chelseas-hire-and-fire-culture-but-all-hes-proven-is-stamford-bridge-is-an-impossible-job",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-05T06:00:00+00:00",
-     "matched_on": "rogers",
-     "kind": "general",
-     "excerpt": "Xabi Alonso is not simply a case of the right man at the wrong time as Chelsea's manager. Stamford Bridge became the unlikely destination for Alonso 's foray into Premier League coaching last summer when an arguably more forgiving one lay some 220 miles northwest of the capital. It wasn't the first time that Chelsea had appointed a debonaire rising touchline star previously tipped to take the rein"
-    },
-    {
-     "title": "Chelsea hero ‘driven nuts’ by Cole Palmer, Morgan Rogers and Blues ‘ghost’ in Crystal Palace win",
-     "url": "https://www.football365.com/news/chelsea-druven-nuts-palmer-rogers-ghost-palace-win",
-     "source": "Football365",
-     "published": "2026-12-03T12:52:05+00:00",
-     "matched_on": "rogers",
-     "kind": "general",
-     "excerpt": "Former Chelsea centre-back Frank Leboeuf has been “driven nuts” by four Blues players failing to deliver, including Cole Palmer and a “ghost”."
-    },
-    {
-     "title": "Could Taylor Rogers Offer Astros Solution for Their Bullpen?",
-     "url": "https://www.si.com/mlb/astros/onsi/could-taylor-rogers-offer-astros-solution-for-their-bullpen?utm_source=RSS",
-     "source": "Sports Illustrated FPL",
-     "published": "2026-11-29T14:00:03+00:00",
-     "matched_on": "rogers",
-     "kind": "general",
-     "excerpt": "With Steven Okert on the market, the Houston Astros still have to figure out how to rebuild their group of left-handed relievers."
-    },
-    {
-     "title": "Iowa St bowl eligible in Rogers’ 1st season after Aiden Flora runs for 208 in 38-20 win over K-State",
-     "url": "https://www.nbcsports.com/college-football/news/iowa-st-bowl-eligible-in-rogers-1st-season-after-aiden-flora-runs-for-208-in-38-20-win-over-k-state",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-11-28T18:01:55-05:00",
-     "matched_on": "rogers",
-     "kind": "general",
-     "excerpt": ""
-    },
-    {
-     "title": "Kennedi Rogers’ 30 Kills Send Tennessee Volleyball to SEC Tournament Semifinals",
-     "url": "https://www.si.com/college/tennessee/volleyball/kennedi-rogers-30-kills-send-tennessee-volleyball-to-sec-tournament-semifinals-01m830hc3wy9?utm_source=RSS",
-     "source": "Sports Illustrated FPL",
-     "published": "2026-11-23T03:04:58+00:00",
-     "matched_on": "rogers",
-     "kind": "general",
-     "excerpt": "The Lady Vols rallied from two sets down to beat No. 15 Texas, adding a top-15 win to their NCAA tournament resume."
-    }
-   ]
-  },
-  "Palmer": {
-   "player": "Palmer",
-   "club": "CHE",
-   "evidence_count": 50,
-   "source_count": 13,
-   "latest_evidence": "2026-12-05T09:30:00+00:00",
-   "official_source_found": true,
-   "fpl_source_found": true,
-   "team_news_found": true,
-   "starting_status_assessed": true,
-   "injury_status_assessed": true,
-   "transfer_status_assessed": true,
-   "role_assessed": true,
-   "fixtures_assessed": true,
-   "dimensions_covered": [
-    "fixtures",
-    "fpl advice",
-    "injury",
-    "match report",
-    "press conference",
-    "set pieces",
-    "statistics",
-    "tactics",
-    "team news",
-    "transfer"
-   ],
-   "strength": "strong",
-   "priority": "low",
-   "researched": true,
-   "items": [
-    {
-     "title": "Watch Chelsea vs Liverpool: FREE streams and TV channels",
-     "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-liverpool-premier-league-2026-27-free",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-05T09:30:00+00:00",
-     "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "Watch Chelsea vs Liverpool for free from anywhere, in a meeting of two clubs who left it late to beat Premier League strugglers in midweek. Blues manager Xabi Alonso was staring down the barrel of a fourth successive defeat on Wednesday night, only for Levi Colwill and Estevao to strike deep in stoppage time to snatch a 2-1 victory over rock-bottom Crystal Palace. Will it be a false dawn for the S"
-    },
-    {
-     "title": "Eberechi Eze is running out of road at Arsenal with his England residency now on borrowed time",
-     "url": "https://www.fourfourtwo.com/person/player/eberechi-eze-is-running-out-of-road-at-arsenal-with-his-england-residency-now-on-borrowed-time",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-04T07:00:00+00:00",
-     "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "Thomas Tuchel sprung an upset or two when he announced his England squad for UEFA Nations League meetings with Croatia and Spain last month. Jobe Bellingham and Josh King were the new faces in the squad, the pair having caught the eye for Borussia Dortmund and Fulham, respectively, this season. Bournemouth’s James Hill was later added to the ranks to deputise for Ezri Konsa. The trio’s inclusions "
-    },
-    {
-     "title": "FPL notes: Palmer loses bonus + Chelsea paper over cracks",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-palmer-loses-bonus-chelsea-paper-over-cracks",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-03T19:30:00+00:00",
-     "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "Chris Richards also sets a DefCon record for unlucky Palace The post FPL notes: Palmer loses bonus + Chelsea paper over cracks appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Chelsea boss Xabi Alonso urged to ‘drop’ Cole Palmer vs Liverpool as ‘angry’ claim is made",
-     "url": "https://www.football365.com/news/chelsea-xabi-alonso-urged-drop-cole-palmer-liverpool-angry-claim",
-     "source": "Football365",
-     "published": "2026-12-03T16:27:25+00:00",
-     "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "Gabby Agbonlahor insists Chelsea boss Xabi Alonso should drop Cole Palmer in order to get Estevao into his starting XI."
-    },
-    {
-     "title": "Chelsea predicted lineup vs. Liverpool: Cole Palmer dropped as Estevao earns opportunity",
-     "url": "https://www.sportsmole.co.uk/football/chelsea/predicted-lineups/palmer-out-estevao-in-predicted-chelsea-xi-vs-liverpool_610405.html",
-     "source": "Sports Mole",
-     "published": "2026-12-03T10:51:00+00:00",
-     "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "Sports Mole takes an in-depth look at how Chelsea could line up for Saturday's Premier League clash with Liverpool."
-    },
-    {
-     "title": "Watch Chelsea vs Crystal Palace: Live streams and TV details",
-     "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-crystal-palace-premier-league-2026-27",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-02T17:00:00+00:00",
-     "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "Watch Chelsea vs Crystal Palace from anywhere as two London clubs in terrible form meet in the Premier League at Stamford Bridge. The Blues have dropped into the bottom half after three successive defeats, the latest coming at Nottingham Forest last Friday night. New Palace manager Thomas Frank is yet to turn his side's form around, with the Eagles losing their last six Premier League games to lea"
-    },
-    {
-     "title": "Virgil or Jacquet? Give Palmer one more week? FPL Q&A",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/01/virgil-or-jacquet-give-palmer-one-more-week-fpl-qa",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-01T10:30:00+00:00",
-     "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "11-time top 25k finisher Milanista answers the burning questions The post Virgil or Jacquet? Give Palmer one more week? FPL Q&A appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "FPL Gameweek 12 Guide 2026/27: In Form Teams, Injury News And Captaincy",
-     "url": "https://tacticalfootballanalysis.com/fpl-gameweek-12-guide-2026-27-in-form-teams-injury-news-and-captaincy/",
-     "source": "Tactical Football Analysis",
-     "published": "2026-11-26T09:34:04+00:00",
-     "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "Our FPL Gameweek 12 guide assesses the best Liverpool picks, whether to sell Erling Haaland for Alexander Isak or swap Cole Palmer for Bruno Fernandes, and the top DEFCON defenders. We also cover David Raya and João Pedro injury updates and the best captaincy options."
-    },
-    {
-     "title": "Wirtz, Cherki, Haaland, Palmer: Buy, keep or sell in Gameweek 12?",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-23T16:30:00+00:00",
-     "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "Five-time top 1k finisher Tom Freeman recommends who to buy, keep and sell The post Wirtz, Cherki, Haaland, Palmer: Buy, keep or sell in Gameweek 12? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "FPL notes: Chelsea collapse, Palmer poor + why no DCL bonus?",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-notes-chelsea-collapse-palmer-anonymous-no-dcl-bonus",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-23T12:45:00+00:00",
-     "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "FPL takeaways from Chelsea 1-4 Leeds The post FPL notes: Chelsea collapse, Palmer poor + why no DCL bonus? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Man Utd ‘enter’ Cole Palmer transfer talks after ‘massive d***head’ clashes with Chelsea team-mate",
-     "url": "https://www.football365.com/news/man-utd-cole-palmer-transfer-talks-morgan-pedro-reaction",
-     "source": "Football365",
-     "published": "2026-11-24T12:23:00+00:00",
-     "matched_on": "palmer",
-     "kind": "transfer",
-     "excerpt": "Man Utd has once again ‘entered the conversation’ as talk of a Chelsea exit for Cole Palmer surfaces after being called a “massive d***head”."
-    },
-    {
-     "title": "Man Utd fully-costed plan to sign entire USA squad plus Palmer, Kane and 11 defenders emerges",
-     "url": "https://www.football365.com/news/man-utd-usa-palmer-kane-transfer-plan-pochettino-mediawatch",
-     "source": "Football365",
-     "published": "2026-11-17T12:00:41+00:00",
-     "matched_on": "palmer",
-     "kind": "transfer",
-     "excerpt": "Mauricio Pochettino is going to sign all the USA lads as well as all his other former players for Manchester United in a very busy January."
-    }
-   ]
-  },
-  "Groß": {
-   "player": "Groß",
-   "club": "BHA",
-   "evidence_count": 6,
-   "source_count": 6,
-   "latest_evidence": "2026-12-04T17:30:00+00:00",
-   "official_source_found": true,
-   "fpl_source_found": true,
-   "team_news_found": true,
-   "starting_status_assessed": true,
-   "injury_status_assessed": true,
-   "transfer_status_assessed": true,
-   "role_assessed": true,
-   "fixtures_assessed": true,
-   "dimensions_covered": [
-    "fixtures",
-    "fpl advice",
-    "injury",
-    "set pieces",
-    "statistics",
-    "tactics",
-    "team news",
-    "transfer"
-   ],
-   "strength": "good",
-   "priority": "normal",
-   "researched": true,
-   "items": [
-    {
-     "title": "Nottingham Forest vs. Brighton & Hove Albion injury, suspension list, predicted XIs",
-     "url": "https://www.sportsmole.co.uk/football/nottingham-forest/injury-news/team-news/nottm-forest-vs-brighton-injury-suspension-list-predicted-xis_610434.html",
-     "source": "Sports Mole",
-     "published": "2026-12-04T17:30:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole rounds up all of the latest injury and suspension news ahead of Saturday's Premier League match between Nottingham Forest and Brighton & Hove Albion."
-    },
-    {
-     "title": "Nottingham Forest vs Brighton prediction: Seagulls to soar after Delap team news",
-     "url": "https://www.football365.com/match-preview/nottingham-forest-vs-brighton-prediction-seagulls-to-soar-after-delap-team-news",
-     "source": "Football365",
-     "published": "2026-12-04T12:21:17+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "All the team news and predictions ahead of the Premier League clash between Nottingham Forest and Brighton."
-    },
-    {
-     "title": "FPL notes: McBurnie + Delap bans good for Bournemouth + Brighton?",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-mcburnie-delap-bans-good-for-bournemouth-brighton",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-03T21:45:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Notes from Hull 1-1 Forest and Villa 2-1 Everton The post FPL notes: McBurnie + Delap bans good for Bournemouth + Brighton? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "GLASNER TO DISCUSS VISIT OF BRIGHTON",
-     "url": "https://www.nottinghamforest.co.uk/news/2026/december/03/glasner-to-discuss-visit-of-brighton/",
-     "source": "Nottingham Forest",
-     "published": "2026-12-03T15:30:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Glasner to preview Seagulls fixture Forest host Brighton next in the Premier League Watch live on Forest TV Nottingham Forest welcome Brighton & Hove Albion to the City Ground on Saturday 5 December. Forest Head Coach Oliver Glasner will preview the fixture from the City Ground Media Suite at around 1.30pm GMT on Friday 4 December, live on Forest TV. Team news is likely to be a key topic for the b"
-    },
-    {
-     "title": "Team news: Adli and Scott start against Seagulls",
-     "url": "https://www.afcb.co.uk/news/2026/december/02/team-news--adli-and-scott-start-against-seagulls/",
-     "source": "AFC Bournemouth",
-     "published": "2026-12-02T19:00:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Amine Adli is set to make his first Premier League start of the season as AFC Bournemouth lock horns with fellow high-fliers Brighton & Hove Albion at Vitality Stadium tonight (8.15pm kick-off). Morocco international Adli is one of two changes to the Cherries starting line-up with head coach Marco Rose also bringing in Alex Scott to face the Seagulls. Adli’s start to 2026/27 was delayed due to a c"
-    },
-    {
-     "title": "FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks",
-     "url": "https://www.fiso.co.uk/fpls-template-is-32-points-short-over-the-next-five-gameweeks-heres-where-it-leaks/",
-     "source": "FISO",
-     "published": "2026-11-19T07:21:53+00:00",
-     "matched_on": "gro",
-     "kind": "general",
-     "excerpt": "I set the 15 most-owned players that fit in £100m against the best squad the same money buys. The gap is in midfield and defence, and three transfers win back half of it. By Noel Morgan Rogers is owned by 54.0% of FPL managers. Pascal Groß, Riccardo Calafiori and Maxim De Cuyper are each close … Continue reading FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks "
-    }
-   ]
-  },
-  "Wissa": {
-   "player": "Wissa",
-   "club": "NEW",
-   "evidence_count": 5,
-   "source_count": 3,
-   "latest_evidence": "2026-12-02T17:15:00+00:00",
-   "official_source_found": false,
-   "fpl_source_found": true,
-   "team_news_found": true,
-   "starting_status_assessed": true,
-   "injury_status_assessed": true,
-   "transfer_status_assessed": true,
-   "role_assessed": true,
-   "fixtures_assessed": true,
-   "dimensions_covered": [
-    "fixtures",
-    "injury",
-    "match report",
-    "statistics",
-    "tactics",
-    "team news",
-    "transfer"
-   ],
-   "strength": "good",
-   "priority": "normal",
-   "researched": true,
-   "items": [
-    {
-     "title": "Watch Newcastle United vs Manchester United: Live streams and TV channels",
-     "url": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-manchester-united-free-premier-league-2026-27",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-02T17:15:00+00:00",
-     "matched_on": "wissa",
-     "kind": "team news",
-     "excerpt": "Watch Newcastle United vs Manchester United from anywhere as the Newcastle aim to follow victory at Brighton with a win at St James' Park. As a team whose every step is picked over in excruciating detail every single week, Man United's struggles are obviously box office. This cultural case study in grist to the mill continues on Tyneside, where one United meet another in the Premier League tonight"
-    },
-    {
-     "title": "Newcastle United desperately lack the cut-and-thrust in attack that’ll keep them out of relegation trouble",
-     "url": "https://www.fourfourtwo.com/person/player/newcastle-united-desperately-lack-the-cut-and-thrust-in-attack-thatll-keep-them-out-of-relegation-trouble",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-12T16:00:00+00:00",
-     "matched_on": "wissa",
-     "kind": "general",
-     "excerpt": "Sitting bottom of the Premier League’s Expected Points (xPTS) table is cause for concern at St James' Park this season. Newcastle United ’s high-risk tactical approach under new head coach Matthias Jaissle has left them exposed in transition, but their biggest structural weakness appears when they are forced onto the back foot. The team has largely relied on a single way of playing so far, with li"
-    },
-    {
-     "title": "Yoane wissa fpl newcastle striker battle 2026 27",
-     "url": "https://onefpl.com/blog/yoane-wissa-fpl-newcastle-striker-battle-2026-27",
-     "source": "OneFPL",
-     "published": "",
-     "matched_on": "wissa",
-     "kind": "general",
-     "excerpt": ""
-    },
-    {
-     "title": "Fpl price changes wissa rises as semenyo and rice values drop",
-     "url": "https://fplcaptain.com/news/fpl-price-changes-wissa-rises-as-semenyo-and-rice-values-drop",
-     "source": "FPL Captain",
-     "published": "",
-     "matched_on": "wissa",
-     "kind": "general",
-     "excerpt": ""
-    },
-    {
-     "title": "Fpl gw3 strategy using semenyo and wissa to enable premium assets",
-     "url": "https://fplcaptain.com/news/fpl-gw3-strategy-using-semenyo-and-wissa-to-enable-premium-assets",
-     "source": "FPL Captain",
-     "published": "",
-     "matched_on": "wissa",
-     "kind": "general",
-     "excerpt": ""
-    }
-   ]
-  },
-  "Haaland": {
-   "player": "Haaland",
-   "club": "MCI",
-   "evidence_count": 97,
-   "source_count": 20,
-   "latest_evidence": "2026-12-04T17:50:36+00:00",
-   "official_source_found": true,
-   "fpl_source_found": true,
-   "team_news_found": true,
-   "starting_status_assessed": true,
-   "injury_status_assessed": true,
-   "transfer_status_assessed": true,
-   "role_assessed": true,
-   "fixtures_assessed": true,
-   "dimensions_covered": [
-    "fixtures",
-    "fpl advice",
-    "injury",
-    "match report",
-    "press conference",
-    "set pieces",
-    "statistics",
-    "tactics",
-    "team news",
-    "transfer"
-   ],
-   "strength": "strong",
-   "priority": "low",
-   "researched": true,
-   "items": [
-    {
-     "title": "FF247 Site Team News GW14",
-     "url": "https://fantasyfootball247.co.uk/ff247-site-team-news-gw14-2/",
-     "source": "Fantasy Football 247",
-     "published": "2026-12-04T17:50:36+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "FF247 Site Team News GW14 Free Hit? Yes. Template? Not Quite Welcome to FF247 Site Team GW14. Well, GW13 wasn’t too bad in the end. We managed 59 points against an average of 43, giving us a respectable GW rank of 877k. After a couple of disappointing weeks we’ll certainly take that. Haaland did his […] The post FF247 Site Team News GW14 appeared first on Fantasy Football 247 - Premier League Tips"
-    },
-    {
-     "title": "Brentford vs Manchester City Predictions, Team News and Betting Tips",
-     "url": "https://statz.ai/news/19722071-brentford-vs-man-city-predictions-betting-tips",
-     "source": "Statz.ai FPL",
-     "published": "2026-12-03T07:03:35+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Brentford host Manchester City in the Premier League on Saturday 5 December, with the 6th-placed side facing the 2nd-placed one. We predict a 1-1 draw, though City are the likelier winner, and Erling Haaland's shooting run is the player story."
-    },
-    {
-     "title": "Manchester City 2-0 Leeds: Haaland makes history as Maresca’s men return to winning ways",
-     "url": "https://www.101greatgoals.com/match-reports/manchester-city-2-0-leeds-report-result-goals/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-02T21:30:33+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Catch up with all the action from Manchester City vs Leeds in the Premier League."
-    },
-    {
-     "title": "How to watch Manchester City vs Leeds United: Live streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-manchester-city-vs-leeds-united-premier-league-2026-27",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-02T16:30:00+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Watch Manchester City vs Leeds United from anywhere as Enzo Maresca's side attempt to end their five-match winless run in the Premier League against Daniel Farke's in-form Whites. City were fuming after their 2-2 draw at title rivals Arsenal on Sunday, when a late handball by Viktor Gyokeres in the penalty area went unpunished. They will need to stay cool against a Leeds side who would go above th"
-    },
-    {
-     "title": "Haaland hits triple milestone as City back to winning ways against Leeds",
-     "url": "https://www.mancity.com/news/mens/manchester-city-leeds-united-202627-match-report-63931835",
-     "source": "Manchester City",
-     "published": "2026-12-02T09:22:00+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": ""
-    },
-    {
-     "title": "FPL notes: Rice injury update, Arteta on Raya + why Cherki was left out",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-rice-injury-update-why-cherki-was-left-out",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-30T11:10:00+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Erling Haaland ends his Premier League mini-drought as City and Arsenal draw 2-2 The post FPL notes: Rice injury update, Arteta on Raya + why Cherki was left out appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Who is the top scorer of 2026? Injured Harry Kane now just five clear of Raphinha",
-     "url": "https://www.football365.com/news/top-scorers-2026-mbappe-haaland-kane",
-     "source": "Football365",
-     "published": "2026-11-29T22:05:59+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Harry Kane is miles clear as the leading scorer in 2026 among players from Europe’s top leagues, scoring his Bayern Munich goals at a daft rate."
-    },
-    {
-     "title": "Buy Bruno? Sell Raya? Bench Haaland? Best Free Hit XI? FPL Q&A",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/26/buy-bruno-sell-raya-bench-haaland-best-free-hit-xi-fpl-qa",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-26T16:55:00+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Five-time top 1k finisher Tom Freeman answers your questions The post Buy Bruno? Sell Raya? Bench Haaland? Best Free Hit XI? FPL Q&A appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Arsenal vs Manchester City prediction: Havertz and Haaland to hit net",
-     "url": "https://www.football365.com/match-preview/arsenal-manchester-city-prediction",
-     "source": "Football365",
-     "published": "2026-11-26T16:10:25+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Team news, stats and predictions as Arsenal face Manchester City at the Emirates."
-    },
-    {
-     "title": "FPL Gameweek 12 Guide 2026/27: In Form Teams, Injury News And Captaincy",
-     "url": "https://tacticalfootballanalysis.com/fpl-gameweek-12-guide-2026-27-in-form-teams-injury-news-and-captaincy/",
-     "source": "Tactical Football Analysis",
-     "published": "2026-11-26T09:34:04+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Our FPL Gameweek 12 guide assesses the best Liverpool picks, whether to sell Erling Haaland for Alexander Isak or swap Cole Palmer for Bruno Fernandes, and the top DEFCON defenders. We also cover David Raya and João Pedro injury updates and the best captaincy options."
-    },
-    {
-     "title": "FPL notes: Haaland + Jackson quiet, Cherki 90, City defence poor again",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/25/fpl-notes-haaland-jackson-quiet-cherki-90-city-defence-poor-again",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-25T20:00:00+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "The Champions League action of Man City and Aston Villa The post FPL notes: Haaland + Jackson quiet, Cherki 90, City defence poor again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "FPL Gameweek 12 early Scout Picks: Leeds triple-up, no Haaland",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-23T22:15:00+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Our ‘bus team’ for the upcoming Gameweek The post FPL Gameweek 12 early Scout Picks: Leeds triple-up, no Haaland appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    }
-   ]
-  },
-  "N.Jackson": {
-   "player": "N.Jackson",
-   "club": "AVL",
-   "evidence_count": 63,
-   "source_count": 16,
-   "latest_evidence": "2026-12-05T04:17:56+00:00",
-   "official_source_found": true,
-   "fpl_source_found": true,
-   "team_news_found": true,
-   "starting_status_assessed": true,
-   "injury_status_assessed": true,
-   "transfer_status_assessed": true,
-   "role_assessed": true,
-   "fixtures_assessed": true,
-   "dimensions_covered": [
-    "fixtures",
-    "fpl advice",
-    "injury",
-    "match report",
-    "press conference",
-    "set pieces",
-    "statistics",
-    "tactics",
-    "team news",
-    "transfer"
-   ],
-   "strength": "strong",
-   "priority": "low",
-   "researched": true,
-   "items": [
-    {
-     "title": "Emery eyes Eagles encounter",
-     "url": "https://avfc.co.uk/news/2026/december/04/prematch-emery-eyes-eagles-encounter/",
-     "source": "Aston Villa",
-     "published": "2026-12-04T15:05:00+00:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": "Fixtures Aston Villa Vs. Crystal Palace - Sat, Dec 05 2026, 15:00 Unai Emery met with the media on Friday afternoon to look ahead to Aston Villa’s meeting with Crystal Palace this weekend. The Villans clash with the Eagles at Villa Park on Saturday afternoon (ko 3pm), looking for a second home Premier League win in four days. And the Villa boss spoke with the local and national outlets at his side"
-    },
-    {
-     "title": "What to do with Calafiori/Konsa, Jackson’s mins + captaincy: FPL Q&A",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/what-to-do-with-calafiori-konsa-jacksons-mins-captaincy-fpl-qa",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-03T21:55:00+00:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": "Five-time top 1k finisher Tom Freeman answers your questions The post What to do with Calafiori/Konsa, Jackson’s mins + captaincy: FPL Q&A appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Emery delighted with comeback victory",
-     "url": "https://avfc.co.uk/news/2026/december/02/postmatch-emery-delighted-with-comeback-victory/",
-     "source": "Aston Villa",
-     "published": "2026-12-02T23:08:44+00:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": "Fixtures Aston Villa Vs. Everton - Wed, Dec 02 2026, 20:15 Unai Emery was proud of Aston Villa’s come-from-behind victory at home to Everton in the Premier League on Wednesday night. The Toffees were 1-0 up as the hour mark approached, with João Gomes drilling the equaliser as the home side upped the ante. And moments after coming on, Brian Madjo backheeled the winner with 15 minutes remaining to "
-    },
-    {
-     "title": "Aston Villa vs Everton prediction: Jackson and Barry to score at Villa Park",
-     "url": "https://www.football365.com/match-preview/aston-villa-vs-everton-prediction-jackson-and-barry-to-score-at-villa-park",
-     "source": "Football365",
-     "published": "2026-12-01T22:36:09+00:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": "All the team news and predictions ahead of the Premier League clash between Aston Villa and Everton."
-    },
-    {
-     "title": "FPL notes: Manzambi superb, McGinn unlucky + two iffy defences",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-manzambi-superb-mcginn-unlucky-two-iffy-defences",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-30T02:30:00+00:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": "Nicolas Jackson blanks as Aston Villa draw with Ipswich The post FPL notes: Manzambi superb, McGinn unlucky + two iffy defences appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "TEAM NEWS | ASTON VILLA (H)",
-     "url": "https://www.itfc.co.uk/news/2026/november/28/team-news---aston-villa--h-/",
-     "source": "Ipswich Town",
-     "published": "2026-11-28T14:18:59+00:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": "Fixtures Ipswich Town Vs. Aston Villa - Sat, Nov 28th 2026, 17:30 Team news for Town’s Premier League fixture against Aston Villa can now be confirmed. Gary O’Neil has made three changes from the side that started against Tottenham Hotspur last weekend. Abdul Fatawu, Jack Clarke and Emersonn come in to the starting lineup in place of Darnell Furlong, Daizen Maeda and Zian Flemming. Christian Walto"
-    },
-    {
-     "title": "FPL notes: Haaland + Jackson quiet, Cherki 90, City defence poor again",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/25/fpl-notes-haaland-jackson-quiet-cherki-90-city-defence-poor-again",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-25T20:00:00+00:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": "The Champions League action of Man City and Aston Villa The post FPL notes: Haaland + Jackson quiet, Cherki 90, City defence poor again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "McGinn returns for Galatasaray clash",
-     "url": "https://avfc.co.uk/news/2026/november/24/prematch-mcginn-returns-for-galatasaray-clash/",
-     "source": "Aston Villa",
-     "published": "2026-11-24T16:30:00+00:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": "Fixtures Galatasaray Vs. Aston Villa - Tue, Nov 24 2026, 20:45 Unai Emery has named four changes to his starting 11 ahead of Aston Villa’s UEFA Champions League meeting with Galatasaray this evening. The Villans return to Istanbul for the first time since May’s Europa League triumph for Champions League Matchday Five action at Ali Sami Yen Spor Kompleksi, action getting underway at 5.45pm GMT (8.4"
-    },
-    {
-     "title": "CB Mike Jackson says he's ready to return to Panthers lineup",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cb-mike-jackson-says-hes-ready-to-return-to-panthers-lineup",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-11-19T08:11:44-05:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": ""
-    },
-    {
-     "title": "Jackson and Madjo on target",
-     "url": "https://avfc.co.uk/news/2026/november/16/internationals-jackson-and-madjo-on-target/",
-     "source": "Aston Villa",
-     "published": "2026-11-16T22:35:46+00:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": "Aston Villa strikers Nicolas Jackson and Brian Madjo each found the net for their respective nations on Monday. Jackson converted from close range via Ibrahim Mbaye ’s corner to open the scoring after just four minutes as Senegal recorded a 4-2 victory over Sudan. The in-form frontman, who also scored against Sudan in last Thursday’s reverse fixture , enjoyed 77 minutes, while Villa team-mate and "
-    },
-    {
-     "title": "Jackson, Barry, Mbeumo, Hall: Buy, keep or sell in Gameweek 11?",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/16/jackson-barry-mbeumo-hall-buy-keep-or-sell-in-gameweek-11",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-16T18:00:00+00:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": "Five-time top 1k finisher Tom Freeman recommends who to buy, keep and sell The post Jackson, Barry, Mbeumo, Hall: Buy, keep or sell in Gameweek 11? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Jesse Minter does not address Lamar Jackson's injury, says he'll keep conversations with QB private",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jesse-minter-does-not-address-lamar-jacksons-injury-says-hell-keep-conversations-with-qb-private",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-11-09T15:51:09-05:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": ""
-    }
-   ]
-  },
-  "Dubravka": {
-   "player": "Dubravka",
-   "club": "TOT",
-   "evidence_count": 6,
-   "source_count": 5,
-   "latest_evidence": "2026-12-04T18:58:44+00:00",
-   "official_source_found": true,
-   "fpl_source_found": true,
-   "team_news_found": true,
-   "starting_status_assessed": true,
-   "injury_status_assessed": true,
-   "transfer_status_assessed": false,
-   "role_assessed": true,
-   "fixtures_assessed": true,
-   "dimensions_covered": [
-    "fixtures",
-    "match report",
-    "set pieces",
-    "statistics",
-    "team news"
-   ],
-   "strength": "good",
-   "priority": "low",
-   "researched": true,
-   "items": [
-    {
-     "title": "TEAM NEWS | SPURS (A)",
-     "url": "https://www.itfc.co.uk/news/2026/november/21/Ipswich-Town-team-news-Tottenham-Hotspur-Premier-League/",
-     "source": "Ipswich Town",
-     "published": "2026-11-21T13:44:57+00:00",
-     "matched_on": "dubravka",
-     "kind": "team news",
-     "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
-    },
-    {
-     "title": "Arsenal predicted lineup vs. Tottenham Hotspur: Will the Gunners make any changes?",
-     "url": "https://www.sportsmole.co.uk/football/arsenal/predicted-lineups/any-changes-for-the-gunners-predicted-arsenal-xi-vs-tottenham-hotspur_610551.html",
-     "source": "Sports Mole",
-     "published": "2026-12-04T18:58:44+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole takes an in-depth look at how Arsenal could line up for Sunday's Premier League clash with Tottenham Hotspur."
-    },
-    {
-     "title": "Tottenham Hotspur predicted lineup vs. Arsenal: Maddison to come back into the side?",
-     "url": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/maddison-to-come-back-in-predicted-tottenahm-xi-vs-arsenal_610549.html",
-     "source": "Sports Mole",
-     "published": "2026-12-04T18:39:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole previews Sunday's Premier League clash between Tottenham Hotspur and Arsenal, including predictions, team news and possible lineups."
-    },
-    {
-     "title": "Tottenham Hotspur vs Arsenal Predictions, Team News and Betting Tips",
-     "url": "https://statz.ai/news/19722064-spurs-vs-arsenal-predictions-betting-tips",
-     "source": "Statz.ai FPL",
-     "published": "2026-12-04T07:01:31+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Premier League leaders Arsenal visit eighth-placed Tottenham Hotspur at the Tottenham Hotspur Stadium on Sunday 6 December, kick-off 16:30 UK. Our model predicts 1-1 and gives Arsenal the better chance of winning."
-    },
-    {
-     "title": "Post-Spurs Press Conference",
-     "url": "https://www.fulhamfc.com/news/2026/december/03/post-spurs-press-conference/",
-     "source": "Fulham",
-     "published": "2026-12-03T22:57:54+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Álvaro Arbeloa believes Fulham deserved more than a point from their 1-1 draw with Tottenham Hotspur, praising his players’ performance while admitting there were areas to improve in the second half. The Whites enjoyed an impressive opening 45 minutes, creating several good opportunities and taking the lead through Rodrigo Muniz, before Spurs levelled with an unfortunate deflected effort from Luca"
-    },
-    {
-     "title": "Tottenham v Fulham: Confirmed line-ups as Spurs aim to continue fine form",
-     "url": "https://www.101greatgoals.com/football/premier-league/tottenham-v-fulham-confirmed-line-ups-as-spurs-aim-to-continue-fine-form/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-03T18:46:46+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Tottenham can move closer to the European spots with a win."
     }
    ]
   },
@@ -1660,6 +477,110 @@
     }
    ]
   },
+  "Van Hecke": {
+   "player": "Van Hecke",
+   "club": "TOT",
+   "evidence_count": 8,
+   "source_count": 5,
+   "latest_evidence": "2026-12-01T16:24:22+00:00",
+   "official_source_found": true,
+   "fpl_source_found": true,
+   "team_news_found": true,
+   "starting_status_assessed": true,
+   "injury_status_assessed": true,
+   "transfer_status_assessed": true,
+   "role_assessed": true,
+   "fixtures_assessed": true,
+   "dimensions_covered": [
+    "fixtures",
+    "fpl advice",
+    "injury",
+    "match report",
+    "press conference",
+    "set pieces",
+    "statistics",
+    "tactics",
+    "team news",
+    "transfer"
+   ],
+   "strength": "strong",
+   "priority": "low",
+   "researched": true,
+   "items": [
+    {
+     "title": "MGW, van Hecke, Calafiori, Mbeumo: Buy, keep or sell in Gameweek 13?",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/gibbs-white-van-hecke-calafiori-barnes-buy-keep-or-sell-in-gameweek-13",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-30T18:20:00+00:00",
+     "matched_on": "van hecke",
+     "kind": "team news",
+     "excerpt": "Five-time top 1k finisher Tom Freeman recommends who to buy, keep and sell The post MGW, van Hecke, Calafiori, Mbeumo: Buy, keep or sell in Gameweek 13? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "TEAM NEWS | SPURS (A)",
+     "url": "https://www.itfc.co.uk/news/2026/november/21/Ipswich-Town-team-news-Tottenham-Hotspur-Premier-League/",
+     "source": "Ipswich Town",
+     "published": "2026-11-21T13:44:57+00:00",
+     "matched_on": "van hecke",
+     "kind": "team news",
+     "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
+    },
+    {
+     "title": "Watch Germany vs Netherlands: Free streams & TV channels",
+     "url": "https://www.fourfourtwo.com/competition/watch-germany-vs-netherlands-nations-league-2026-27-free",
+     "source": "FourFourTwo FPL",
+     "published": "2026-11-16T16:45:00+00:00",
+     "matched_on": "van hecke",
+     "kind": "team news",
+     "excerpt": "Watch Germany vs Netherlands for free from anywhere, as two old rivals look to book their place in the Nations League quarter-finals at Berlin's iconic Olympiastadion. FourFourTwo has all the live stream details and TV channels, wherever you are in the world. Die Mannschaft strengthened their bid for a last-eight spot with a 3-1 victory in Serbia on Friday and are guaranteed to progress if they wi"
+    },
+    {
+     "title": "Tottenham Hotspur NEED to sign under-the-radar LaLiga forward hitting his stride this season",
+     "url": "https://www.fourfourtwo.com/transfer/tottenham-hotspur-need-to-sign-under-the-radar-laliga-forward-hitting-his-stride-this-season",
+     "source": "FourFourTwo FPL",
+     "published": "2026-11-26T15:32:15+00:00",
+     "matched_on": "van hecke",
+     "kind": "transfer",
+     "excerpt": "Tottenham Hotspur’s resurgence under Roberto De Zerbi has breathed fresh life into the club after back-to-back 17th-placed finishes. There is one clear deficiency in their current make-up that threatens to limit what they can achieve in 2026/27, though - they can't finish. Despite sitting comfortably in the top half after 12 games, Spurs ’ underlying attacking numbers tell the story of a side crea"
+    },
+    {
+     "title": "Tottenham star's agent publicly pushes for January exit to Saudi Arabia",
+     "url": "https://www.fourfourtwo.com/transfer/tottenham-stars-agent-publicly-pushes-for-january-exit-to-saudi-arabia",
+     "source": "FourFourTwo FPL",
+     "published": "2026-11-25T11:11:26+00:00",
+     "matched_on": "van hecke",
+     "kind": "transfer",
+     "excerpt": "Tottenham Hotspur are resurgent in the Premier League – but that hasn't stopped one player's agent from linking his client with a move out of N17. FourFourTwo understands that Spurs don't expect to do very much business in the winter window, with the likes of Jan Paul van Hecke, Sandro Tonali, Mateus Fernandes, Savio and Omar Marmoush signed over the summer in a £400 million spree that saw Tottenh"
+    },
+    {
+     "title": "Buy, Hold or Sell: FPL expert reveals GW11 transfers cheat sheet amid controversial Chelsea verdict",
+     "url": "https://www.fourfourtwo.com/competition/buy-hold-or-sell-fpl-expert-reveals-gw11-transfers-cheat-sheet-amid-controversial-chelsea-verdict",
+     "source": "FourFourTwo FPL",
+     "published": "2026-11-20T07:00:00+00:00",
+     "matched_on": "van hecke",
+     "kind": "transfer",
+     "excerpt": "After the international break, this is a transfer-heavy gameweek with players being bought and sold in bulk. Whether you're planning on wildcarding or making wholesale changes and taking the hit, this is essential reading for all FPL managers getting back into the fantasy football groove. Here is my verdict on the most popular names. Buy, Hold or Sell? - Defenders England and Newcastle's Lewis Hal"
+    },
+    {
+     "title": "Premier League signings of the season: Van Hecke one of seven centre-backs in top 10",
+     "url": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
+     "source": "Football365",
+     "published": "2026-12-01T16:24:22+00:00",
+     "matched_on": "van hecke",
+     "kind": "general",
+     "excerpt": "Jan Paul van Hecke is among the top 10 Premier League signings of the season, with two Liverpool players in ahead of Elliot Anderson."
+    },
+    {
+     "title": "Van Hecke ‘ashamed’ as Netherlands ‘fold like a pack of cards’ on memorable night for Wirtz and Germany",
+     "url": "https://www.101greatgoals.com/football/internationals/jan-paul-van-hecke-ashamed-netherlands-fold-like-pack-of-cards-florian-wirtz-germany/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-11-17T10:07:27+00:00",
+     "matched_on": "van hecke",
+     "kind": "general",
+     "excerpt": "It was a sobering night for the Netherlands in Berlin and defender Jan Paul van Hecke says the players need to do much better"
+    }
+   ]
+  },
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
@@ -1796,6 +717,1085 @@
      "published": "2026-11-18T00:00:00+00:00",
      "matched_on": "konsa",
      "kind": "team news",
+     "excerpt": ""
+    }
+   ]
+  },
+  "Groß": {
+   "player": "Groß",
+   "club": "BHA",
+   "evidence_count": 6,
+   "source_count": 6,
+   "latest_evidence": "2026-12-04T17:30:00+00:00",
+   "official_source_found": true,
+   "fpl_source_found": true,
+   "team_news_found": true,
+   "starting_status_assessed": true,
+   "injury_status_assessed": true,
+   "transfer_status_assessed": true,
+   "role_assessed": true,
+   "fixtures_assessed": true,
+   "dimensions_covered": [
+    "fixtures",
+    "fpl advice",
+    "injury",
+    "set pieces",
+    "statistics",
+    "tactics",
+    "team news",
+    "transfer"
+   ],
+   "strength": "good",
+   "priority": "normal",
+   "researched": true,
+   "items": [
+    {
+     "title": "Nottingham Forest vs. Brighton & Hove Albion injury, suspension list, predicted XIs",
+     "url": "https://www.sportsmole.co.uk/football/nottingham-forest/injury-news/team-news/nottm-forest-vs-brighton-injury-suspension-list-predicted-xis_610434.html",
+     "source": "Sports Mole",
+     "published": "2026-12-04T17:30:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole rounds up all of the latest injury and suspension news ahead of Saturday's Premier League match between Nottingham Forest and Brighton & Hove Albion."
+    },
+    {
+     "title": "Nottingham Forest vs Brighton prediction: Seagulls to soar after Delap team news",
+     "url": "https://www.football365.com/match-preview/nottingham-forest-vs-brighton-prediction-seagulls-to-soar-after-delap-team-news",
+     "source": "Football365",
+     "published": "2026-12-04T12:21:17+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Nottingham Forest and Brighton."
+    },
+    {
+     "title": "FPL notes: McBurnie + Delap bans good for Bournemouth + Brighton?",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-mcburnie-delap-bans-good-for-bournemouth-brighton",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-03T21:45:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Notes from Hull 1-1 Forest and Villa 2-1 Everton The post FPL notes: McBurnie + Delap bans good for Bournemouth + Brighton? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "GLASNER TO DISCUSS VISIT OF BRIGHTON",
+     "url": "https://www.nottinghamforest.co.uk/news/2026/december/03/glasner-to-discuss-visit-of-brighton/",
+     "source": "Nottingham Forest",
+     "published": "2026-12-03T15:30:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Glasner to preview Seagulls fixture Forest host Brighton next in the Premier League Watch live on Forest TV Nottingham Forest welcome Brighton & Hove Albion to the City Ground on Saturday 5 December. Forest Head Coach Oliver Glasner will preview the fixture from the City Ground Media Suite at around 1.30pm GMT on Friday 4 December, live on Forest TV. Team news is likely to be a key topic for the b"
+    },
+    {
+     "title": "Team news: Adli and Scott start against Seagulls",
+     "url": "https://www.afcb.co.uk/news/2026/december/02/team-news--adli-and-scott-start-against-seagulls/",
+     "source": "AFC Bournemouth",
+     "published": "2026-12-02T19:00:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Amine Adli is set to make his first Premier League start of the season as AFC Bournemouth lock horns with fellow high-fliers Brighton & Hove Albion at Vitality Stadium tonight (8.15pm kick-off). Morocco international Adli is one of two changes to the Cherries starting line-up with head coach Marco Rose also bringing in Alex Scott to face the Seagulls. Adli’s start to 2026/27 was delayed due to a c"
+    },
+    {
+     "title": "FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks",
+     "url": "https://www.fiso.co.uk/fpls-template-is-32-points-short-over-the-next-five-gameweeks-heres-where-it-leaks/",
+     "source": "FISO",
+     "published": "2026-11-19T07:21:53+00:00",
+     "matched_on": "gro",
+     "kind": "general",
+     "excerpt": "I set the 15 most-owned players that fit in £100m against the best squad the same money buys. The gap is in midfield and defence, and three transfers win back half of it. By Noel Morgan Rogers is owned by 54.0% of FPL managers. Pascal Groß, Riccardo Calafiori and Maxim De Cuyper are each close … Continue reading FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks "
+    }
+   ]
+  },
+  "Palmer": {
+   "player": "Palmer",
+   "club": "CHE",
+   "evidence_count": 51,
+   "source_count": 13,
+   "latest_evidence": "2026-12-05T19:41:20+00:00",
+   "official_source_found": true,
+   "fpl_source_found": true,
+   "team_news_found": true,
+   "starting_status_assessed": true,
+   "injury_status_assessed": true,
+   "transfer_status_assessed": true,
+   "role_assessed": true,
+   "fixtures_assessed": true,
+   "dimensions_covered": [
+    "fixtures",
+    "fpl advice",
+    "injury",
+    "match report",
+    "press conference",
+    "set pieces",
+    "statistics",
+    "tactics",
+    "team news",
+    "transfer"
+   ],
+   "strength": "strong",
+   "priority": "low",
+   "researched": true,
+   "items": [
+    {
+     "title": "Watch Chelsea vs Liverpool: FREE streams and TV channels",
+     "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-liverpool-premier-league-2026-27-free",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-05T09:30:00+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "Watch Chelsea vs Liverpool for free from anywhere, in a meeting of two clubs who left it late to beat Premier League strugglers in midweek. Blues manager Xabi Alonso was staring down the barrel of a fourth successive defeat on Wednesday night, only for Levi Colwill and Estevao to strike deep in stoppage time to snatch a 2-1 victory over rock-bottom Crystal Palace. Will it be a false dawn for the S"
+    },
+    {
+     "title": "Eberechi Eze is running out of road at Arsenal with his England residency now on borrowed time",
+     "url": "https://www.fourfourtwo.com/person/player/eberechi-eze-is-running-out-of-road-at-arsenal-with-his-england-residency-now-on-borrowed-time",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-04T07:00:00+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "Thomas Tuchel sprung an upset or two when he announced his England squad for UEFA Nations League meetings with Croatia and Spain last month. Jobe Bellingham and Josh King were the new faces in the squad, the pair having caught the eye for Borussia Dortmund and Fulham, respectively, this season. Bournemouth’s James Hill was later added to the ranks to deputise for Ezri Konsa. The trio’s inclusions "
+    },
+    {
+     "title": "FPL notes: Palmer loses bonus + Chelsea paper over cracks",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-palmer-loses-bonus-chelsea-paper-over-cracks",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-03T19:30:00+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "Chris Richards also sets a DefCon record for unlucky Palace The post FPL notes: Palmer loses bonus + Chelsea paper over cracks appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Chelsea boss Xabi Alonso urged to ‘drop’ Cole Palmer vs Liverpool as ‘angry’ claim is made",
+     "url": "https://www.football365.com/news/chelsea-xabi-alonso-urged-drop-cole-palmer-liverpool-angry-claim",
+     "source": "Football365",
+     "published": "2026-12-03T16:27:25+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "Gabby Agbonlahor insists Chelsea boss Xabi Alonso should drop Cole Palmer in order to get Estevao into his starting XI."
+    },
+    {
+     "title": "Chelsea predicted lineup vs. Liverpool: Cole Palmer dropped as Estevao earns opportunity",
+     "url": "https://www.sportsmole.co.uk/football/chelsea/predicted-lineups/palmer-out-estevao-in-predicted-chelsea-xi-vs-liverpool_610405.html",
+     "source": "Sports Mole",
+     "published": "2026-12-03T10:51:00+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "Sports Mole takes an in-depth look at how Chelsea could line up for Saturday's Premier League clash with Liverpool."
+    },
+    {
+     "title": "Watch Chelsea vs Crystal Palace: Live streams and TV details",
+     "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-crystal-palace-premier-league-2026-27",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-02T17:00:00+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "Watch Chelsea vs Crystal Palace from anywhere as two London clubs in terrible form meet in the Premier League at Stamford Bridge. The Blues have dropped into the bottom half after three successive defeats, the latest coming at Nottingham Forest last Friday night. New Palace manager Thomas Frank is yet to turn his side's form around, with the Eagles losing their last six Premier League games to lea"
+    },
+    {
+     "title": "Virgil or Jacquet? Give Palmer one more week? FPL Q&A",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/01/virgil-or-jacquet-give-palmer-one-more-week-fpl-qa",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-01T10:30:00+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "11-time top 25k finisher Milanista answers the burning questions The post Virgil or Jacquet? Give Palmer one more week? FPL Q&A appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "FPL Gameweek 12 Guide 2026/27: In Form Teams, Injury News And Captaincy",
+     "url": "https://tacticalfootballanalysis.com/fpl-gameweek-12-guide-2026-27-in-form-teams-injury-news-and-captaincy/",
+     "source": "Tactical Football Analysis",
+     "published": "2026-11-26T09:34:04+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "Our FPL Gameweek 12 guide assesses the best Liverpool picks, whether to sell Erling Haaland for Alexander Isak or swap Cole Palmer for Bruno Fernandes, and the top DEFCON defenders. We also cover David Raya and João Pedro injury updates and the best captaincy options."
+    },
+    {
+     "title": "Wirtz, Cherki, Haaland, Palmer: Buy, keep or sell in Gameweek 12?",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-23T16:30:00+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "Five-time top 1k finisher Tom Freeman recommends who to buy, keep and sell The post Wirtz, Cherki, Haaland, Palmer: Buy, keep or sell in Gameweek 12? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "FPL notes: Chelsea collapse, Palmer poor + why no DCL bonus?",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-notes-chelsea-collapse-palmer-anonymous-no-dcl-bonus",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-23T12:45:00+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "FPL takeaways from Chelsea 1-4 Leeds The post FPL notes: Chelsea collapse, Palmer poor + why no DCL bonus? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Man Utd ‘enter’ Cole Palmer transfer talks after ‘massive d***head’ clashes with Chelsea team-mate",
+     "url": "https://www.football365.com/news/man-utd-cole-palmer-transfer-talks-morgan-pedro-reaction",
+     "source": "Football365",
+     "published": "2026-11-24T12:23:00+00:00",
+     "matched_on": "palmer",
+     "kind": "transfer",
+     "excerpt": "Man Utd has once again ‘entered the conversation’ as talk of a Chelsea exit for Cole Palmer surfaces after being called a “massive d***head”."
+    },
+    {
+     "title": "Man Utd fully-costed plan to sign entire USA squad plus Palmer, Kane and 11 defenders emerges",
+     "url": "https://www.football365.com/news/man-utd-usa-palmer-kane-transfer-plan-pochettino-mediawatch",
+     "source": "Football365",
+     "published": "2026-11-17T12:00:41+00:00",
+     "matched_on": "palmer",
+     "kind": "transfer",
+     "excerpt": "Mauricio Pochettino is going to sign all the USA lads as well as all his other former players for Manchester United in a very busy January."
+    }
+   ]
+  },
+  "Rogers": {
+   "player": "Rogers",
+   "club": "CHE",
+   "evidence_count": 41,
+   "source_count": 15,
+   "latest_evidence": "2026-12-05T09:30:00+00:00",
+   "official_source_found": true,
+   "fpl_source_found": true,
+   "team_news_found": true,
+   "starting_status_assessed": true,
+   "injury_status_assessed": true,
+   "transfer_status_assessed": true,
+   "role_assessed": true,
+   "fixtures_assessed": true,
+   "dimensions_covered": [
+    "fixtures",
+    "fpl advice",
+    "injury",
+    "match report",
+    "press conference",
+    "set pieces",
+    "statistics",
+    "tactics",
+    "team news",
+    "transfer"
+   ],
+   "strength": "strong",
+   "priority": "low",
+   "researched": true,
+   "items": [
+    {
+     "title": "Watch Chelsea vs Liverpool: FREE streams and TV channels",
+     "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-liverpool-premier-league-2026-27-free",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-05T09:30:00+00:00",
+     "matched_on": "rogers",
+     "kind": "team news",
+     "excerpt": "Watch Chelsea vs Liverpool for free from anywhere, in a meeting of two clubs who left it late to beat Premier League strugglers in midweek. Blues manager Xabi Alonso was staring down the barrel of a fourth successive defeat on Wednesday night, only for Levi Colwill and Estevao to strike deep in stoppage time to snatch a 2-1 victory over rock-bottom Crystal Palace. Will it be a false dawn for the S"
+    },
+    {
+     "title": "Watch Chelsea vs Crystal Palace: Live streams and TV details",
+     "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-crystal-palace-premier-league-2026-27",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-02T17:00:00+00:00",
+     "matched_on": "rogers",
+     "kind": "team news",
+     "excerpt": "Watch Chelsea vs Crystal Palace from anywhere as two London clubs in terrible form meet in the Premier League at Stamford Bridge. The Blues have dropped into the bottom half after three successive defeats, the latest coming at Nottingham Forest last Friday night. New Palace manager Thomas Frank is yet to turn his side's form around, with the Eagles losing their last six Premier League games to lea"
+    },
+    {
+     "title": "How to watch Spain vs England for FREE: Live Streams, TV Channels, Team News & Predictions for HUGE Nations League Clash",
+     "url": "https://www.fourfourtwo.com/competition/watch-spain-vs-england-nations-league-2026-27-free",
+     "source": "FourFourTwo FPL",
+     "published": "2026-11-15T16:45:00+00:00",
+     "matched_on": "rogers",
+     "kind": "team news",
+     "excerpt": "Watch Spain vs England for free from anywhere in the world as Group A3 of the Nations League is decided. Read on as FourFourTwo brings you all the live stream details and TV channels wherever you are in the world. After Thursday night victories for both Spain and England, this clash will decide who finishes top and gets the better seeding for the Nations League quarter-finals in March. Lamine Yama"
+    },
+    {
+     "title": "Watch England vs Croatia: FREE streams and TV channels",
+     "url": "https://www.fourfourtwo.com/competition/watch-england-vs-croatia-nations-league-2026-27-free",
+     "source": "FourFourTwo FPL",
+     "published": "2026-11-12T15:00:00+00:00",
+     "matched_on": "rogers",
+     "kind": "team news",
+     "excerpt": "Watch England vs Croatia in the Nations League for FREE from anywhere as Harry Kane prepares to break the Three Lions' appearance record. FourFourTwo has all the live stream details and TV channels, wherever you are in the world. It is less than six weeks since Thomas Tuchel's men subjected Croatia to a humiliating 7-0 thrashing in Rijeka, but a point is all they need to seal their place in the qu"
+    },
+    {
+     "title": "How Brewers Can Counter After Cubs Sign Teruaki Sato, Trevor Rogers",
+     "url": "https://www.si.com/mlb/brewers/onsi/how-brewers-can-counter-after-cubs-sign-teruaki-sato-trevor-rogers-pat3?utm_source=RSS",
+     "source": "Sports Illustrated FPL",
+     "published": "2026-11-24T15:33:20+00:00",
+     "matched_on": "rogers",
+     "kind": "transfer",
+     "excerpt": "The Milwaukee Brewers are in a good spot, even with the Chicago Cubs adding."
+    },
+    {
+     "title": "Morgan rogers chelsea transfer fpl",
+     "url": "https://onefpl.com/blog/morgan-rogers-chelsea-transfer-fpl",
+     "source": "OneFPL",
+     "published": "",
+     "matched_on": "rogers",
+     "kind": "transfer",
+     "excerpt": ""
+    },
+    {
+     "title": "Fpl gw4 transfer targets alexander isak and morgan rogers analysis",
+     "url": "https://fplcaptain.com/news/fpl-gw4-transfer-targets-alexander-isak-and-morgan-rogers-analysis",
+     "source": "FPL Captain",
+     "published": "",
+     "matched_on": "rogers",
+     "kind": "transfer",
+     "excerpt": ""
+    },
+    {
+     "title": "Xabi Alonso was supposed to end Chelsea’s hire-and-fire culture but all he's proven is Stamford Bridge is an impossible job",
+     "url": "https://www.fourfourtwo.com/person/xabi-alonso-was-supposed-to-end-chelseas-hire-and-fire-culture-but-all-hes-proven-is-stamford-bridge-is-an-impossible-job",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-05T06:00:00+00:00",
+     "matched_on": "rogers",
+     "kind": "general",
+     "excerpt": "Xabi Alonso is not simply a case of the right man at the wrong time as Chelsea's manager. Stamford Bridge became the unlikely destination for Alonso 's foray into Premier League coaching last summer when an arguably more forgiving one lay some 220 miles northwest of the capital. It wasn't the first time that Chelsea had appointed a debonaire rising touchline star previously tipped to take the rein"
+    },
+    {
+     "title": "Chelsea hero ‘driven nuts’ by Cole Palmer, Morgan Rogers and Blues ‘ghost’ in Crystal Palace win",
+     "url": "https://www.football365.com/news/chelsea-druven-nuts-palmer-rogers-ghost-palace-win",
+     "source": "Football365",
+     "published": "2026-12-03T12:52:05+00:00",
+     "matched_on": "rogers",
+     "kind": "general",
+     "excerpt": "Former Chelsea centre-back Frank Leboeuf has been “driven nuts” by four Blues players failing to deliver, including Cole Palmer and a “ghost”."
+    },
+    {
+     "title": "Could Taylor Rogers Offer Astros Solution for Their Bullpen?",
+     "url": "https://www.si.com/mlb/astros/onsi/could-taylor-rogers-offer-astros-solution-for-their-bullpen?utm_source=RSS",
+     "source": "Sports Illustrated FPL",
+     "published": "2026-11-29T14:00:03+00:00",
+     "matched_on": "rogers",
+     "kind": "general",
+     "excerpt": "With Steven Okert on the market, the Houston Astros still have to figure out how to rebuild their group of left-handed relievers."
+    },
+    {
+     "title": "Iowa St bowl eligible in Rogers’ 1st season after Aiden Flora runs for 208 in 38-20 win over K-State",
+     "url": "https://www.nbcsports.com/college-football/news/iowa-st-bowl-eligible-in-rogers-1st-season-after-aiden-flora-runs-for-208-in-38-20-win-over-k-state",
+     "source": "NBC Sports Rotoworld PL",
+     "published": "2026-11-28T18:01:55-05:00",
+     "matched_on": "rogers",
+     "kind": "general",
+     "excerpt": ""
+    },
+    {
+     "title": "Kennedi Rogers’ 30 Kills Send Tennessee Volleyball to SEC Tournament Semifinals",
+     "url": "https://www.si.com/college/tennessee/volleyball/kennedi-rogers-30-kills-send-tennessee-volleyball-to-sec-tournament-semifinals-01m830hc3wy9?utm_source=RSS",
+     "source": "Sports Illustrated FPL",
+     "published": "2026-11-23T03:04:58+00:00",
+     "matched_on": "rogers",
+     "kind": "general",
+     "excerpt": "The Lady Vols rallied from two sets down to beat No. 15 Texas, adding a top-15 win to their NCAA tournament resume."
+    }
+   ]
+  },
+  "Tavernier": {
+   "player": "Tavernier",
+   "club": "BOU",
+   "evidence_count": 16,
+   "source_count": 5,
+   "latest_evidence": "2026-12-05T16:55:00+00:00",
+   "official_source_found": true,
+   "fpl_source_found": true,
+   "team_news_found": true,
+   "starting_status_assessed": true,
+   "injury_status_assessed": true,
+   "transfer_status_assessed": true,
+   "role_assessed": true,
+   "fixtures_assessed": true,
+   "dimensions_covered": [
+    "fixtures",
+    "fpl advice",
+    "injury",
+    "match report",
+    "press conference",
+    "set pieces",
+    "statistics",
+    "tactics",
+    "team news",
+    "transfer"
+   ],
+   "strength": "strong",
+   "priority": "low",
+   "researched": true,
+   "items": [
+    {
+     "title": "Tigers end Cherries' record-breaking unbeaten run",
+     "url": "https://www.afcb.co.uk/news/2026/december/05/match-report-v-hull-city/",
+     "source": "AFC Bournemouth",
+     "published": "2026-12-05T16:55:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "AFC Bournemouth’s record-breaking 12-match unbeaten run came to an end when they suffered a 2-0 defeat at the hands of Premier League newcomers Hull City on Saturday. The Tigers, promoted after winning the Championship play-off last season, triumphed thanks to goals in either half from Lucas Gourna-Douath and substitute Mohamed Belloumi. Marco Rose’s team were thwarted by a string of fine saves fr"
+    },
+    {
+     "title": "3pm team news: Jackson + Tavernier start, Man Utd game delayed",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/05/3pm-team-news-jackson-starts-man-utd-game-delayed",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-05T14:30:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "There were four 3pm matches scheduled today - but one is in doubt The post 3pm team news: Jackson + Tavernier start, Man Utd game delayed appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Team news: Great Scott reports for century duty",
+     "url": "https://www.afcb.co.uk/news/2026/december/05/team-news--great-scott-reports-for-century-duty/",
+     "source": "AFC Bournemouth",
+     "published": "2026-12-05T13:45:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "Alex Scott is set to make his 100th appearance for AFC Bournemouth in today’s Premier League encounter with Hull City at Vitality Stadium (3pm kick-off). Scott has shaken off a dead leg and keeps his place in the Cherries starting line-up as they lock horns with the Tigers for the first time since 2021/22 in the Championship. The Guernsey-born midfielder has been a cornerstone of the Cherries’ suc"
+    },
+    {
+     "title": "FPL notes: De Cuyper nears ban + why Tavernier was benched",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-de-cuyper-nears-ban-why-tavernier-was-benched",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-03T01:55:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "The two south coast high fliers cancel each other out The post FPL notes: De Cuyper nears ban + why Tavernier was benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Weds team news: Isak + Vuskovic start, Konsa, Calafiori + Tavernier benched",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/02/weds-team-news-isak-vuskovic-start-konsa-calafiori-tavernier-benched",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-02T19:20:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "Eight Premier League matches take place tonight The post Weds team news: Isak + Vuskovic start, Konsa, Calafiori + Tavernier benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "AFC Bournemouth FPL Preview – Gameweek 13",
+     "url": "https://www.afcb.co.uk/news/2026/november/30/afc-bournemouth-fpl-preview---gameweek-13/",
+     "source": "AFC Bournemouth",
+     "published": "2026-11-30T15:44:31+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "AFC Bournemouth have teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026/27 Fantasy Premier League (FPL) season. Scout will be using their expertise to provide advice and gameweek tips which should prove useful in ensuring you win your mini-leagues. Best of the Cherries Marcus Tavernier (£6.8m) continued his fine form with his sixth league goal of the sea"
+    },
+    {
+     "title": "FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-tavernier-evanilson-again-kluivert-ban-kroupi-start",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-30T08:30:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "We pick out the biggest FPL talking points from Bournemouth’s 2-1 The post FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Match gallery: Pictures from win against Fulham",
+     "url": "https://www.afcb.co.uk/news/2026/november/29/match-gallery--pictures-from-win-against-fulham/",
+     "source": "AFC Bournemouth",
+     "published": "2026-11-29T17:30:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "Substitutes Alex Scott and Justin Kluivert combined to create a decisive goal which saw AFC Bournemouth extend to 11 games their club-record winning run on Sunday. Scott’s neat skills teed up Kluivert to convert the Cherries’ second-half winner in their 2-1 victory over Premier League counterparts Fulham on Sunday. Marcus Tavernier drew first blood when he netted his seventh goal of the season and"
+    },
+    {
+     "title": "Cherries subs combine to torpedo Fulham at Craven Cottage",
+     "url": "https://www.afcb.co.uk/news/2026/november/29/match-report-v-fulham/",
+     "source": "AFC Bournemouth",
+     "published": "2026-11-29T16:10:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "An inspired double substitution by Marco Rose paved the way for AFC Bournemouth to extend their club-record winning run to 11 games in all competitions thanks to a 2-1 victory over Fulham on Sunday. The Cherries head coach brought on Alex Scott and Justin Kluivert on the hour – the pair combining for the decisive goal just 107 seconds after replacing Ryan Christie and Junior Kroupi at Craven Cotta"
+    },
+    {
+     "title": "Fulham 1-2 Bournemouth",
+     "url": "https://www.fulhamfc.com/news/2026/november/29/fulham-1-2-bournemouth/",
+     "source": "Fulham",
+     "published": "2026-11-29T16:00:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "Fulham’s unbeaten run was ended by AFC Bournemouth in a difficult match at Craven Cottage on Sunday afternoon. Only Real Madrid can match the Cherries’ current winning run, and their confidence was on show when they ruthlessly capitalised on a mistake at the back to lead through Marcus Tavernier 20 minutes in. The home response was good and we drew level courtesy of a Rodrigo Muniz penalty which h"
+    },
+    {
+     "title": "Cherries on cloud nine after club-record win",
+     "url": "https://www.afcb.co.uk/news/2026/november/21/match-report-v-forest/",
+     "source": "AFC Bournemouth",
+     "published": "2026-11-21T16:53:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "Goals from Evanilson and Justin Kluivert earned AFC Bournemouth a 2-0 win over Nottingham Forest as Marco Rose’s team celebrated a club record ninth consecutive victory in all competitions. It followed top-flight triumphs over Sunderland, Manchester United, Leeds United and Ipswich Town, successes in the UEFA Europa League against Sturm Graz, AC Milan and Sparta Praha as well as a win over Aston V"
+    },
+    {
+     "title": "FPL notes: Silva + Tavernier near bans, Evanilson scores again",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/09/fpl-notes-silva-tavernier-near-bans-evanilson-scores-again",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-09T08:30:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "Notes from Ipswich 1-2 Bournemouth The post FPL notes: Silva + Tavernier near bans, Evanilson scores again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    }
+   ]
+  },
+  "N.Jackson": {
+   "player": "N.Jackson",
+   "club": "AVL",
+   "evidence_count": 64,
+   "source_count": 16,
+   "latest_evidence": "2026-12-05T14:30:00+00:00",
+   "official_source_found": true,
+   "fpl_source_found": true,
+   "team_news_found": true,
+   "starting_status_assessed": true,
+   "injury_status_assessed": true,
+   "transfer_status_assessed": true,
+   "role_assessed": true,
+   "fixtures_assessed": true,
+   "dimensions_covered": [
+    "fixtures",
+    "fpl advice",
+    "injury",
+    "match report",
+    "press conference",
+    "set pieces",
+    "statistics",
+    "tactics",
+    "team news",
+    "transfer"
+   ],
+   "strength": "strong",
+   "priority": "low",
+   "researched": true,
+   "items": [
+    {
+     "title": "3pm team news: Jackson + Tavernier start, Man Utd game delayed",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/05/3pm-team-news-jackson-starts-man-utd-game-delayed",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-05T14:30:00+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "There were four 3pm matches scheduled today - but one is in doubt The post 3pm team news: Jackson + Tavernier start, Man Utd game delayed appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Emery eyes Eagles encounter",
+     "url": "https://avfc.co.uk/news/2026/december/04/prematch-emery-eyes-eagles-encounter/",
+     "source": "Aston Villa",
+     "published": "2026-12-04T15:05:00+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "Fixtures Aston Villa Vs. Crystal Palace - Sat, Dec 05 2026, 15:00 Unai Emery met with the media on Friday afternoon to look ahead to Aston Villa’s meeting with Crystal Palace this weekend. The Villans clash with the Eagles at Villa Park on Saturday afternoon (ko 3pm), looking for a second home Premier League win in four days. And the Villa boss spoke with the local and national outlets at his side"
+    },
+    {
+     "title": "What to do with Calafiori/Konsa, Jackson’s mins + captaincy: FPL Q&A",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/what-to-do-with-calafiori-konsa-jacksons-mins-captaincy-fpl-qa",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-03T21:55:00+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "Five-time top 1k finisher Tom Freeman answers your questions The post What to do with Calafiori/Konsa, Jackson’s mins + captaincy: FPL Q&A appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Emery delighted with comeback victory",
+     "url": "https://avfc.co.uk/news/2026/december/02/postmatch-emery-delighted-with-comeback-victory/",
+     "source": "Aston Villa",
+     "published": "2026-12-02T23:08:44+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "Fixtures Aston Villa Vs. Everton - Wed, Dec 02 2026, 20:15 Unai Emery was proud of Aston Villa’s come-from-behind victory at home to Everton in the Premier League on Wednesday night. The Toffees were 1-0 up as the hour mark approached, with João Gomes drilling the equaliser as the home side upped the ante. And moments after coming on, Brian Madjo backheeled the winner with 15 minutes remaining to "
+    },
+    {
+     "title": "Aston Villa vs Everton prediction: Jackson and Barry to score at Villa Park",
+     "url": "https://www.football365.com/match-preview/aston-villa-vs-everton-prediction-jackson-and-barry-to-score-at-villa-park",
+     "source": "Football365",
+     "published": "2026-12-01T22:36:09+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Aston Villa and Everton."
+    },
+    {
+     "title": "FPL notes: Manzambi superb, McGinn unlucky + two iffy defences",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-manzambi-superb-mcginn-unlucky-two-iffy-defences",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-30T02:30:00+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "Nicolas Jackson blanks as Aston Villa draw with Ipswich The post FPL notes: Manzambi superb, McGinn unlucky + two iffy defences appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "TEAM NEWS | ASTON VILLA (H)",
+     "url": "https://www.itfc.co.uk/news/2026/november/28/team-news---aston-villa--h-/",
+     "source": "Ipswich Town",
+     "published": "2026-11-28T14:18:59+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "Fixtures Ipswich Town Vs. Aston Villa - Sat, Nov 28th 2026, 17:30 Team news for Town’s Premier League fixture against Aston Villa can now be confirmed. Gary O’Neil has made three changes from the side that started against Tottenham Hotspur last weekend. Abdul Fatawu, Jack Clarke and Emersonn come in to the starting lineup in place of Darnell Furlong, Daizen Maeda and Zian Flemming. Christian Walto"
+    },
+    {
+     "title": "FPL notes: Haaland + Jackson quiet, Cherki 90, City defence poor again",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/25/fpl-notes-haaland-jackson-quiet-cherki-90-city-defence-poor-again",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-25T20:00:00+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "The Champions League action of Man City and Aston Villa The post FPL notes: Haaland + Jackson quiet, Cherki 90, City defence poor again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "McGinn returns for Galatasaray clash",
+     "url": "https://avfc.co.uk/news/2026/november/24/prematch-mcginn-returns-for-galatasaray-clash/",
+     "source": "Aston Villa",
+     "published": "2026-11-24T16:30:00+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "Fixtures Galatasaray Vs. Aston Villa - Tue, Nov 24 2026, 20:45 Unai Emery has named four changes to his starting 11 ahead of Aston Villa’s UEFA Champions League meeting with Galatasaray this evening. The Villans return to Istanbul for the first time since May’s Europa League triumph for Champions League Matchday Five action at Ali Sami Yen Spor Kompleksi, action getting underway at 5.45pm GMT (8.4"
+    },
+    {
+     "title": "CB Mike Jackson says he's ready to return to Panthers lineup",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cb-mike-jackson-says-hes-ready-to-return-to-panthers-lineup",
+     "source": "NBC Sports Rotoworld PL",
+     "published": "2026-11-19T08:11:44-05:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": ""
+    },
+    {
+     "title": "Jackson and Madjo on target",
+     "url": "https://avfc.co.uk/news/2026/november/16/internationals-jackson-and-madjo-on-target/",
+     "source": "Aston Villa",
+     "published": "2026-11-16T22:35:46+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "Aston Villa strikers Nicolas Jackson and Brian Madjo each found the net for their respective nations on Monday. Jackson converted from close range via Ibrahim Mbaye ’s corner to open the scoring after just four minutes as Senegal recorded a 4-2 victory over Sudan. The in-form frontman, who also scored against Sudan in last Thursday’s reverse fixture , enjoyed 77 minutes, while Villa team-mate and "
+    },
+    {
+     "title": "Jackson, Barry, Mbeumo, Hall: Buy, keep or sell in Gameweek 11?",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/16/jackson-barry-mbeumo-hall-buy-keep-or-sell-in-gameweek-11",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-16T18:00:00+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "Five-time top 1k finisher Tom Freeman recommends who to buy, keep and sell The post Jackson, Barry, Mbeumo, Hall: Buy, keep or sell in Gameweek 11? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    }
+   ]
+  },
+  "Haaland": {
+   "player": "Haaland",
+   "club": "MCI",
+   "evidence_count": 97,
+   "source_count": 20,
+   "latest_evidence": "2026-12-05T21:04:55+00:00",
+   "official_source_found": true,
+   "fpl_source_found": true,
+   "team_news_found": true,
+   "starting_status_assessed": true,
+   "injury_status_assessed": true,
+   "transfer_status_assessed": true,
+   "role_assessed": true,
+   "fixtures_assessed": true,
+   "dimensions_covered": [
+    "fixtures",
+    "fpl advice",
+    "injury",
+    "match report",
+    "press conference",
+    "set pieces",
+    "statistics",
+    "tactics",
+    "team news",
+    "transfer"
+   ],
+   "strength": "strong",
+   "priority": "low",
+   "researched": true,
+   "items": [
+    {
+     "title": "FF247 Site Team News GW14",
+     "url": "https://fantasyfootball247.co.uk/ff247-site-team-news-gw14-2/",
+     "source": "Fantasy Football 247",
+     "published": "2026-12-04T17:50:36+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "FF247 Site Team News GW14 Free Hit? Yes. Template? Not Quite Welcome to FF247 Site Team GW14. Well, GW13 wasn’t too bad in the end. We managed 59 points against an average of 43, giving us a respectable GW rank of 877k. After a couple of disappointing weeks we’ll certainly take that. Haaland did his […] The post FF247 Site Team News GW14 appeared first on Fantasy Football 247 - Premier League Tips"
+    },
+    {
+     "title": "Brentford vs Manchester City Predictions, Team News and Betting Tips",
+     "url": "https://statz.ai/news/19722071-brentford-vs-man-city-predictions-betting-tips",
+     "source": "Statz.ai FPL",
+     "published": "2026-12-03T07:03:35+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Brentford host Manchester City in the Premier League on Saturday 5 December, with the 6th-placed side facing the 2nd-placed one. We predict a 1-1 draw, though City are the likelier winner, and Erling Haaland's shooting run is the player story."
+    },
+    {
+     "title": "Manchester City 2-0 Leeds: Haaland makes history as Maresca’s men return to winning ways",
+     "url": "https://www.101greatgoals.com/match-reports/manchester-city-2-0-leeds-report-result-goals/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-12-02T21:30:33+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Catch up with all the action from Manchester City vs Leeds in the Premier League."
+    },
+    {
+     "title": "How to watch Manchester City vs Leeds United: Live streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-manchester-city-vs-leeds-united-premier-league-2026-27",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-02T16:30:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Watch Manchester City vs Leeds United from anywhere as Enzo Maresca's side attempt to end their five-match winless run in the Premier League against Daniel Farke's in-form Whites. City were fuming after their 2-2 draw at title rivals Arsenal on Sunday, when a late handball by Viktor Gyokeres in the penalty area went unpunished. They will need to stay cool against a Leeds side who would go above th"
+    },
+    {
+     "title": "Haaland hits triple milestone as City back to winning ways against Leeds",
+     "url": "https://www.mancity.com/news/mens/manchester-city-leeds-united-202627-match-report-63931835",
+     "source": "Manchester City",
+     "published": "2026-12-02T09:22:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": ""
+    },
+    {
+     "title": "FPL notes: Rice injury update, Arteta on Raya + why Cherki was left out",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-rice-injury-update-why-cherki-was-left-out",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-30T11:10:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Erling Haaland ends his Premier League mini-drought as City and Arsenal draw 2-2 The post FPL notes: Rice injury update, Arteta on Raya + why Cherki was left out appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Who is the top scorer of 2026? Injured Harry Kane now just five clear of Raphinha",
+     "url": "https://www.football365.com/news/top-scorers-2026-mbappe-haaland-kane",
+     "source": "Football365",
+     "published": "2026-11-29T22:05:59+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Harry Kane is miles clear as the leading scorer in 2026 among players from Europe’s top leagues, scoring his Bayern Munich goals at a daft rate."
+    },
+    {
+     "title": "Buy Bruno? Sell Raya? Bench Haaland? Best Free Hit XI? FPL Q&A",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/26/buy-bruno-sell-raya-bench-haaland-best-free-hit-xi-fpl-qa",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-26T16:55:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Five-time top 1k finisher Tom Freeman answers your questions The post Buy Bruno? Sell Raya? Bench Haaland? Best Free Hit XI? FPL Q&A appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Arsenal vs Manchester City prediction: Havertz and Haaland to hit net",
+     "url": "https://www.football365.com/match-preview/arsenal-manchester-city-prediction",
+     "source": "Football365",
+     "published": "2026-11-26T16:10:25+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Team news, stats and predictions as Arsenal face Manchester City at the Emirates."
+    },
+    {
+     "title": "FPL Gameweek 12 Guide 2026/27: In Form Teams, Injury News And Captaincy",
+     "url": "https://tacticalfootballanalysis.com/fpl-gameweek-12-guide-2026-27-in-form-teams-injury-news-and-captaincy/",
+     "source": "Tactical Football Analysis",
+     "published": "2026-11-26T09:34:04+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Our FPL Gameweek 12 guide assesses the best Liverpool picks, whether to sell Erling Haaland for Alexander Isak or swap Cole Palmer for Bruno Fernandes, and the top DEFCON defenders. We also cover David Raya and João Pedro injury updates and the best captaincy options."
+    },
+    {
+     "title": "FPL notes: Haaland + Jackson quiet, Cherki 90, City defence poor again",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/25/fpl-notes-haaland-jackson-quiet-cherki-90-city-defence-poor-again",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-25T20:00:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "The Champions League action of Man City and Aston Villa The post FPL notes: Haaland + Jackson quiet, Cherki 90, City defence poor again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "FPL Gameweek 12 early Scout Picks: Leeds triple-up, no Haaland",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-23T22:15:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Our ‘bus team’ for the upcoming Gameweek The post FPL Gameweek 12 early Scout Picks: Leeds triple-up, no Haaland appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    }
+   ]
+  },
+  "Dubravka": {
+   "player": "Dubravka",
+   "club": "TOT",
+   "evidence_count": 6,
+   "source_count": 5,
+   "latest_evidence": "2026-12-04T18:58:44+00:00",
+   "official_source_found": true,
+   "fpl_source_found": true,
+   "team_news_found": true,
+   "starting_status_assessed": true,
+   "injury_status_assessed": true,
+   "transfer_status_assessed": false,
+   "role_assessed": true,
+   "fixtures_assessed": true,
+   "dimensions_covered": [
+    "fixtures",
+    "match report",
+    "set pieces",
+    "statistics",
+    "team news"
+   ],
+   "strength": "good",
+   "priority": "low",
+   "researched": true,
+   "items": [
+    {
+     "title": "TEAM NEWS | SPURS (A)",
+     "url": "https://www.itfc.co.uk/news/2026/november/21/Ipswich-Town-team-news-Tottenham-Hotspur-Premier-League/",
+     "source": "Ipswich Town",
+     "published": "2026-11-21T13:44:57+00:00",
+     "matched_on": "dubravka",
+     "kind": "team news",
+     "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
+    },
+    {
+     "title": "Arsenal predicted lineup vs. Tottenham Hotspur: Will the Gunners make any changes?",
+     "url": "https://www.sportsmole.co.uk/football/arsenal/predicted-lineups/any-changes-for-the-gunners-predicted-arsenal-xi-vs-tottenham-hotspur_610551.html",
+     "source": "Sports Mole",
+     "published": "2026-12-04T18:58:44+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole takes an in-depth look at how Arsenal could line up for Sunday's Premier League clash with Tottenham Hotspur."
+    },
+    {
+     "title": "Tottenham Hotspur predicted lineup vs. Arsenal: Maddison to come back into the side?",
+     "url": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/maddison-to-come-back-in-predicted-tottenahm-xi-vs-arsenal_610549.html",
+     "source": "Sports Mole",
+     "published": "2026-12-04T18:39:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole previews Sunday's Premier League clash between Tottenham Hotspur and Arsenal, including predictions, team news and possible lineups."
+    },
+    {
+     "title": "Tottenham Hotspur vs Arsenal Predictions, Team News and Betting Tips",
+     "url": "https://statz.ai/news/19722064-spurs-vs-arsenal-predictions-betting-tips",
+     "source": "Statz.ai FPL",
+     "published": "2026-12-04T07:01:31+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Premier League leaders Arsenal visit eighth-placed Tottenham Hotspur at the Tottenham Hotspur Stadium on Sunday 6 December, kick-off 16:30 UK. Our model predicts 1-1 and gives Arsenal the better chance of winning."
+    },
+    {
+     "title": "Post-Spurs Press Conference",
+     "url": "https://www.fulhamfc.com/news/2026/december/03/post-spurs-press-conference/",
+     "source": "Fulham",
+     "published": "2026-12-03T22:57:54+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Álvaro Arbeloa believes Fulham deserved more than a point from their 1-1 draw with Tottenham Hotspur, praising his players’ performance while admitting there were areas to improve in the second half. The Whites enjoyed an impressive opening 45 minutes, creating several good opportunities and taking the lead through Rodrigo Muniz, before Spurs levelled with an unfortunate deflected effort from Luca"
+    },
+    {
+     "title": "Tottenham v Fulham: Confirmed line-ups as Spurs aim to continue fine form",
+     "url": "https://www.101greatgoals.com/football/premier-league/tottenham-v-fulham-confirmed-line-ups-as-spurs-aim-to-continue-fine-form/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-12-03T18:46:46+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Tottenham can move closer to the European spots with a win."
+    }
+   ]
+  },
+  "Muharemović": {
+   "player": "Muharemović",
+   "club": "LEE",
+   "evidence_count": 21,
+   "source_count": 2,
+   "latest_evidence": "2026-12-02T16:30:00+00:00",
+   "official_source_found": true,
+   "fpl_source_found": true,
+   "team_news_found": true,
+   "starting_status_assessed": true,
+   "injury_status_assessed": true,
+   "transfer_status_assessed": true,
+   "role_assessed": true,
+   "fixtures_assessed": true,
+   "dimensions_covered": [
+    "fixtures",
+    "fpl advice",
+    "injury",
+    "match report",
+    "press conference",
+    "set pieces",
+    "statistics",
+    "tactics",
+    "team news",
+    "transfer"
+   ],
+   "strength": "strong",
+   "priority": "low",
+   "researched": true,
+   "items": [
+    {
+     "title": "How to watch Manchester City vs Leeds United: Live streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-manchester-city-vs-leeds-united-premier-league-2026-27",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-02T16:30:00+00:00",
+     "matched_on": "muharemovic",
+     "kind": "team news",
+     "excerpt": "Watch Manchester City vs Leeds United from anywhere as Enzo Maresca's side attempt to end their five-match winless run in the Premier League against Daniel Farke's in-form Whites. City were fuming after their 2-2 draw at title rivals Arsenal on Sunday, when a late handball by Viktor Gyokeres in the penalty area went unpunished. They will need to stay cool against a Leeds side who would go above th"
+    },
+    {
+     "title": "Muharemovic captains bosnia and herzegovina to comeback victory over romania",
+     "url": "https://www.leedsunited.com/en/news/muharemovic-captains-bosnia-and-herzegovina-to-comeback-victory-over-romania",
+     "source": "Leeds United",
+     "published": "",
+     "matched_on": "muharemovic",
+     "kind": "team news",
+     "excerpt": ""
+    },
+    {
+     "title": "Leeds United star joins vaunted Arsenal and Liverpool men in Premier League's top bracket",
+     "url": "https://www.fourfourtwo.com/person/player/leeds-united-star-joins-vaunted-arsenal-and-liverpool-men-in-premier-leagues-top-bracket",
+     "source": "FourFourTwo FPL",
+     "published": "2026-11-17T14:46:33+00:00",
+     "matched_on": "muharemovic",
+     "kind": "general",
+     "excerpt": "Leeds United defender Tarik Muharemovic has emerged as one of the Premier League’s most complete centre-backs this season, ranking alongside Arsenal’s Gabriel and Ezri Konsa, and Liverpool’s Virgil van Dijk. Data published by football analytics platform Ballity Insight Lab evaluated 54 qualifying Premier League centre-backs across the opening 10 league games of 2026/27, plotting each player’s perc"
+    },
+    {
+     "title": "The future of children is not written tarik muharemovic backs global campaign",
+     "url": "https://www.leedsunited.com/en/news/the-future-of-children-is-not-written-tarik-muharemovic-backs-global-campaign",
+     "source": "Leeds United",
+     "published": "",
+     "matched_on": "muharemovic",
+     "kind": "general",
+     "excerpt": ""
+    },
+    {
+     "title": "Tarik muharemovic we will show even more of our qualities",
+     "url": "https://www.leedsunited.com/en/news/tarik-muharemovic-we-will-show-even-more-of-our-qualities",
+     "source": "Leeds United",
+     "published": "",
+     "matched_on": "muharemovic",
+     "kind": "general",
+     "excerpt": ""
+    },
+    {
+     "title": "Tarik muharemovic we have to be ready",
+     "url": "https://www.leedsunited.com/en/news/tarik-muharemovic-we-have-to-be-ready",
+     "source": "Leeds United",
+     "published": "",
+     "matched_on": "muharemovic",
+     "kind": "general",
+     "excerpt": ""
+    },
+    {
+     "title": "Tarik muharemovic reacts to second international goal and previews meeting with leeds united teammate",
+     "url": "https://www.leedsunited.com/en/news/tarik-muharemovic-reacts-to-second-international-goal-and-previews-meeting-with-leeds-united-teammate",
+     "source": "Leeds United",
+     "published": "",
+     "matched_on": "muharemovic",
+     "kind": "general",
+     "excerpt": ""
+    },
+    {
+     "title": "Tarik muharemovic believes something was missing in manchester city defeat",
+     "url": "https://www.leedsunited.com/en/news/tarik-muharemovic-believes-something-was-missing-in-manchester-city-defeat",
+     "source": "Leeds United",
+     "published": "",
+     "matched_on": "muharemovic",
+     "kind": "general",
+     "excerpt": ""
+    },
+    {
+     "title": "Speed and batty prank muharemovic wrestling and the leeds united photo tradition",
+     "url": "https://www.leedsunited.com/en/news/speed-and-batty-prank-muharemovic-wrestling-and-the-leeds-united-photo-tradition",
+     "source": "Leeds United",
+     "published": "",
+     "matched_on": "muharemovic",
+     "kind": "general",
+     "excerpt": ""
+    },
+    {
+     "title": "Proud to see my leeds shirt tarik muharemovic joins us on the latest podcast",
+     "url": "https://www.leedsunited.com/en/news/proud-to-see-my-leeds-shirt-tarik-muharemovic-joins-us-on-the-latest-podcast",
+     "source": "Leeds United",
+     "published": "",
+     "matched_on": "muharemovic",
+     "kind": "general",
+     "excerpt": ""
+    },
+    {
+     "title": "Muharemovic wins hisense player of the match with 34 of vote",
+     "url": "https://www.leedsunited.com/en/news/muharemovic-wins-hisense-player-of-the-match-with-34-of-vote",
+     "source": "Leeds United",
+     "published": "",
+     "matched_on": "muharemovic",
+     "kind": "general",
+     "excerpt": ""
+    },
+    {
+     "title": "Muharemovic scores as bosnia and herzegovina claim first nations league win",
+     "url": "https://www.leedsunited.com/en/news/muharemovic-scores-as-bosnia-and-herzegovina-claim-first-nations-league-win",
+     "source": "Leeds United",
+     "published": "",
+     "matched_on": "muharemovic",
+     "kind": "general",
+     "excerpt": ""
+    }
+   ]
+  },
+  "Wissa": {
+   "player": "Wissa",
+   "club": "NEW",
+   "evidence_count": 5,
+   "source_count": 3,
+   "latest_evidence": "2026-12-02T17:15:00+00:00",
+   "official_source_found": false,
+   "fpl_source_found": true,
+   "team_news_found": true,
+   "starting_status_assessed": true,
+   "injury_status_assessed": true,
+   "transfer_status_assessed": true,
+   "role_assessed": true,
+   "fixtures_assessed": true,
+   "dimensions_covered": [
+    "fixtures",
+    "injury",
+    "match report",
+    "statistics",
+    "tactics",
+    "team news",
+    "transfer"
+   ],
+   "strength": "good",
+   "priority": "normal",
+   "researched": true,
+   "items": [
+    {
+     "title": "Watch Newcastle United vs Manchester United: Live streams and TV channels",
+     "url": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-manchester-united-free-premier-league-2026-27",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-02T17:15:00+00:00",
+     "matched_on": "wissa",
+     "kind": "team news",
+     "excerpt": "Watch Newcastle United vs Manchester United from anywhere as the Newcastle aim to follow victory at Brighton with a win at St James' Park. As a team whose every step is picked over in excruciating detail every single week, Man United's struggles are obviously box office. This cultural case study in grist to the mill continues on Tyneside, where one United meet another in the Premier League tonight"
+    },
+    {
+     "title": "Newcastle United desperately lack the cut-and-thrust in attack that’ll keep them out of relegation trouble",
+     "url": "https://www.fourfourtwo.com/person/player/newcastle-united-desperately-lack-the-cut-and-thrust-in-attack-thatll-keep-them-out-of-relegation-trouble",
+     "source": "FourFourTwo FPL",
+     "published": "2026-11-12T16:00:00+00:00",
+     "matched_on": "wissa",
+     "kind": "general",
+     "excerpt": "Sitting bottom of the Premier League’s Expected Points (xPTS) table is cause for concern at St James' Park this season. Newcastle United ’s high-risk tactical approach under new head coach Matthias Jaissle has left them exposed in transition, but their biggest structural weakness appears when they are forced onto the back foot. The team has largely relied on a single way of playing so far, with li"
+    },
+    {
+     "title": "Yoane wissa fpl newcastle striker battle 2026 27",
+     "url": "https://onefpl.com/blog/yoane-wissa-fpl-newcastle-striker-battle-2026-27",
+     "source": "OneFPL",
+     "published": "",
+     "matched_on": "wissa",
+     "kind": "general",
+     "excerpt": ""
+    },
+    {
+     "title": "Fpl price changes wissa rises as semenyo and rice values drop",
+     "url": "https://fplcaptain.com/news/fpl-price-changes-wissa-rises-as-semenyo-and-rice-values-drop",
+     "source": "FPL Captain",
+     "published": "",
+     "matched_on": "wissa",
+     "kind": "general",
+     "excerpt": ""
+    },
+    {
+     "title": "Fpl gw3 strategy using semenyo and wissa to enable premium assets",
+     "url": "https://fplcaptain.com/news/fpl-gw3-strategy-using-semenyo-and-wissa-to-enable-premium-assets",
+     "source": "FPL Captain",
+     "published": "",
+     "matched_on": "wissa",
+     "kind": "general",
      "excerpt": ""
     }
    ]
