@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 15,
- "ran_at": "2026-12-06T04:00:15+00:00",
- "seconds": 123.8,
+ "ran_at": "2026-12-06T14:28:40+00:00",
+ "seconds": 155.1,
  "sources_attempted": 78,
  "sources_readable": 60,
- "candidates_discovered": 487,
- "substantive_items": 144,
- "duplicates_removed": 6,
- "deeply_analysed": 85,
- "deep_read_failed": 5,
- "corpus_size": 17990,
+ "candidates_discovered": 595,
+ "substantive_items": 235,
+ "duplicates_removed": 22,
+ "deeply_analysed": 84,
+ "deep_read_failed": 6,
+ "corpus_size": 18016,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "60/78 sources returned 144 articles"
+    "60/78 sources returned 235 articles"
    ]
   },
   "blackout": {
@@ -1229,7 +1229,7 @@
   "N.Jackson": {
    "player": "N.Jackson",
    "club": "AVL",
-   "evidence_count": 63,
+   "evidence_count": 62,
    "source_count": 16,
    "latest_evidence": "2026-12-05T14:30:00+00:00",
    "official_source_found": true,
@@ -1510,8 +1510,8 @@
    "player": "Dubravka",
    "club": "TOT",
    "evidence_count": 6,
-   "source_count": 4,
-   "latest_evidence": "2026-12-05T16:30:00+00:00",
+   "source_count": 3,
+   "latest_evidence": "2026-12-06T01:52:16+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1526,6 +1526,7 @@
     "match report",
     "set pieces",
     "statistics",
+    "tactics",
     "team news"
    ],
    "strength": "good",
@@ -1540,6 +1541,15 @@
      "matched_on": "dubravka",
      "kind": "team news",
      "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
+    },
+    {
+     "title": "Tottenham injury news: Roberto De Zerbi star back in 'full' training next week but will miss North London derby vs. Arsenal",
+     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/news/good-news-spurs-star-in-full-training-next-week-but-set-to-miss-gunners-clash_610612.html",
+     "source": "Sports Mole",
+     "published": "2026-12-06T01:52:16+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Tottenham Hotspur will reportedly welcome back a key star next week, though they will miss the side's clash with Arsenal in the Premier League on Sunday."
     },
     {
      "title": "Tottenham Hotspur vs. Arsenal injury, suspension list, predicted XIs",
@@ -1576,15 +1586,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Premier League leaders Arsenal visit eighth-placed Tottenham Hotspur at the Tottenham Hotspur Stadium on Sunday 6 December, kick-off 16:30 UK. Our model predicts 1-1 and gives Arsenal the better chance of winning."
-    },
-    {
-     "title": "Post-Spurs Press Conference",
-     "url": "https://www.fulhamfc.com/news/2026/december/03/post-spurs-press-conference/",
-     "source": "Fulham",
-     "published": "2026-12-03T22:57:54+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Álvaro Arbeloa believes Fulham deserved more than a point from their 1-1 draw with Tottenham Hotspur, praising his players’ performance while admitting there were areas to improve in the second half. The Whites enjoyed an impressive opening 45 minutes, creating several good opportunities and taking the lead through Rodrigo Muniz, before Spurs levelled with an unfortunate deflected effort from Luca"
     }
    ]
   },
