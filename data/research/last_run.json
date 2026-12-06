@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 15,
- "ran_at": "2026-12-05T23:16:28+00:00",
- "seconds": 138.9,
+ "ran_at": "2026-12-06T04:00:15+00:00",
+ "seconds": 123.8,
  "sources_attempted": 78,
  "sources_readable": 60,
- "candidates_discovered": 634,
- "substantive_items": 270,
- "duplicates_removed": 24,
- "deeply_analysed": 77,
- "deep_read_failed": 13,
- "corpus_size": 17976,
+ "candidates_discovered": 487,
+ "substantive_items": 144,
+ "duplicates_removed": 6,
+ "deeply_analysed": 85,
+ "deep_read_failed": 5,
+ "corpus_size": 17990,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "60/78 sources returned 270 articles"
+    "60/78 sources returned 144 articles"
    ]
   },
   "blackout": {
@@ -40,7 +40,7 @@
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "FPL Captain: nothing published in the last 10 days",
-  "Fantasy Football Pundit: HTTP 404 for https://fantasyfootballpundit.com/feed/",
+  "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
   "FPL Strat: nothing published in the last 10 days",
   "Draft FC: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
@@ -584,7 +584,7 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 29,
+   "evidence_count": 28,
    "source_count": 9,
    "latest_evidence": "2026-12-04T07:00:00+00:00",
    "official_source_found": true,
@@ -725,8 +725,8 @@
    "player": "Groß",
    "club": "BHA",
    "evidence_count": 6,
-   "source_count": 6,
-   "latest_evidence": "2026-12-04T17:30:00+00:00",
+   "source_count": 4,
+   "latest_evidence": "2026-12-05T21:32:56+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -739,6 +739,7 @@
     "fixtures",
     "fpl advice",
     "injury",
+    "match report",
     "set pieces",
     "statistics",
     "tactics",
@@ -750,49 +751,49 @@
    "researched": true,
    "items": [
     {
-     "title": "Nottingham Forest vs. Brighton & Hove Albion injury, suspension list, predicted XIs",
-     "url": "https://www.sportsmole.co.uk/football/nottingham-forest/injury-news/team-news/nottm-forest-vs-brighton-injury-suspension-list-predicted-xis_610434.html",
-     "source": "Sports Mole",
-     "published": "2026-12-04T17:30:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole rounds up all of the latest injury and suspension news ahead of Saturday's Premier League match between Nottingham Forest and Brighton & Hove Albion."
-    },
-    {
-     "title": "Nottingham Forest vs Brighton prediction: Seagulls to soar after Delap team news",
-     "url": "https://www.football365.com/match-preview/nottingham-forest-vs-brighton-prediction-seagulls-to-soar-after-delap-team-news",
-     "source": "Football365",
-     "published": "2026-12-04T12:21:17+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "All the team news and predictions ahead of the Premier League clash between Nottingham Forest and Brighton."
-    },
-    {
-     "title": "FPL notes: McBurnie + Delap bans good for Bournemouth + Brighton?",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-mcburnie-delap-bans-good-for-bournemouth-brighton",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-03T21:45:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Notes from Hull 1-1 Forest and Villa 2-1 Everton The post FPL notes: McBurnie + Delap bans good for Bournemouth + Brighton? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "GLASNER TO DISCUSS VISIT OF BRIGHTON",
-     "url": "https://www.nottinghamforest.co.uk/news/2026/december/03/glasner-to-discuss-visit-of-brighton/",
+     "title": "GLASNER PRAISES DEFENCE AFTER DRAW WITH BRIGHTON",
+     "url": "https://www.nottinghamforest.co.uk/news/2026/december/05/glasner-praises-defence-after-draw-with-brighton/",
      "source": "Nottingham Forest",
-     "published": "2026-12-03T15:30:00+00:00",
+     "published": "2026-12-05T21:32:56+00:00",
      "matched_on": "BHA team news",
      "kind": "club team news",
-     "excerpt": "Glasner to preview Seagulls fixture Forest host Brighton next in the Premier League Watch live on Forest TV Nottingham Forest welcome Brighton & Hove Albion to the City Ground on Saturday 5 December. Forest Head Coach Oliver Glasner will preview the fixture from the City Ground Media Suite at around 1.30pm GMT on Friday 4 December, live on Forest TV. Team news is likely to be a key topic for the b"
+     "excerpt": "Boss assesses Brighton result Forest pick up point against Seagulls Glasner singles defence out for praise Oliver Glasner believed one goal would have been enough to separate Nottingham Forest and Brighton & Hove Albion after the goalless draw between the pair at the City Ground. Both sides created chances to take the three points on an afternoon when the tactics were played out to full effect on "
     },
     {
-     "title": "Team news: Adli and Scott start against Seagulls",
-     "url": "https://www.afcb.co.uk/news/2026/december/02/team-news--adli-and-scott-start-against-seagulls/",
-     "source": "AFC Bournemouth",
-     "published": "2026-12-02T19:00:00+00:00",
+     "title": "Nottingham Forest 0-0 Brighton: Seagulls goalless run goes on",
+     "url": "https://www.101greatgoals.com/match-reports/nottingham-forest-0-0-brighton-seagulls-goalless-run-goes-on/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-12-05T19:26:57+00:00",
      "matched_on": "BHA team news",
      "kind": "club team news",
-     "excerpt": "Amine Adli is set to make his first Premier League start of the season as AFC Bournemouth lock horns with fellow high-fliers Brighton & Hove Albion at Vitality Stadium tonight (8.15pm kick-off). Morocco international Adli is one of two changes to the Cherries starting line-up with head coach Marco Rose also bringing in Alex Scott to face the Seagulls. Adli’s start to 2026/27 was delayed due to a c"
+     "excerpt": "Brighton's barren run continued at the City Ground."
+    },
+    {
+     "title": "Nottm Forest v Brighton team news: Kostoulas benched",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/05/nottm-forest-v-brighton-team-news-kostoulas-benched",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-05T17:15:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Two changes for Brighton, one for Forest The post Nottm Forest v Brighton team news: Kostoulas benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Nottingham Forest v Brighton: Confirmed team news as visitors eye third spot",
+     "url": "https://www.101greatgoals.com/football/premier-league/nottingham-forest-v-brighton-confirmed-team-news-starting-lineups/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-12-05T16:21:22+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Get all the team news ahead of the game at the City Ground..."
+    },
+    {
+     "title": "TEAM NEWS | NDOYE COMES INTO THE SIDE AGAINST BRIGHTON",
+     "url": "https://www.nottinghamforest.co.uk/news/2026/december/05/team-news---ndoye-comes-into-the-side-against-brighton/",
+     "source": "Nottingham Forest",
+     "published": "2026-12-05T16:15:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Forest team confirmed One change from side that started against Hull Milenković returns to the squad The Nottingham Forest line-up shows one change for the visit of Brighton & Hove Albion, with Dan Ndoye taking the place of the suspended Liam Delap. Ryan Yates continues in the middle of the park after opening the scoring against Hull City in midweek, when the Forest skipper replaced James McAtee a"
     },
     {
      "title": "FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks",
@@ -808,9 +809,9 @@
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 51,
+   "evidence_count": 52,
    "source_count": 13,
-   "latest_evidence": "2026-12-05T19:41:20+00:00",
+   "latest_evidence": "2026-12-06T00:20:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -835,6 +836,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Palmer more of a threat, two bans + Liverpool “tired”",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/06/fpl-notes-palmer-more-of-a-threat-two-bans-liverpool-tired",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-06T00:20:00+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "A season-best display from Chelsea - and maybe the worst from Liverpool The post FPL notes: Palmer more of a threat, two bans + Liverpool “tired” appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Watch Chelsea vs Liverpool: FREE streams and TV channels",
      "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-liverpool-premier-league-2026-27-free",
@@ -933,15 +943,6 @@
      "matched_on": "palmer",
      "kind": "transfer",
      "excerpt": "Man Utd has once again ‘entered the conversation’ as talk of a Chelsea exit for Cole Palmer surfaces after being called a “massive d***head”."
-    },
-    {
-     "title": "Man Utd fully-costed plan to sign entire USA squad plus Palmer, Kane and 11 defenders emerges",
-     "url": "https://www.football365.com/news/man-utd-usa-palmer-kane-transfer-plan-pochettino-mediawatch",
-     "source": "Football365",
-     "published": "2026-11-17T12:00:41+00:00",
-     "matched_on": "palmer",
-     "kind": "transfer",
-     "excerpt": "Mauricio Pochettino is going to sign all the USA lads as well as all his other former players for Manchester United in a very busy January."
     }
    ]
   },
@@ -1228,7 +1229,7 @@
   "N.Jackson": {
    "player": "N.Jackson",
    "club": "AVL",
-   "evidence_count": 64,
+   "evidence_count": 63,
    "source_count": 16,
    "latest_evidence": "2026-12-05T14:30:00+00:00",
    "official_source_found": true,
@@ -1509,8 +1510,8 @@
    "player": "Dubravka",
    "club": "TOT",
    "evidence_count": 6,
-   "source_count": 5,
-   "latest_evidence": "2026-12-04T18:58:44+00:00",
+   "source_count": 4,
+   "latest_evidence": "2026-12-05T16:30:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1521,6 +1522,7 @@
    "fixtures_assessed": true,
    "dimensions_covered": [
     "fixtures",
+    "injury",
     "match report",
     "set pieces",
     "statistics",
@@ -1538,6 +1540,15 @@
      "matched_on": "dubravka",
      "kind": "team news",
      "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
+    },
+    {
+     "title": "Tottenham Hotspur vs. Arsenal injury, suspension list, predicted XIs",
+     "url": "https://www.sportsmole.co.uk/football/arsenal/north-london-derby/team-news/tottenham-vs-arsenal-injury-suspension-list-predicted-xis_610547.html",
+     "source": "Sports Mole",
+     "published": "2026-12-05T16:30:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole rounds up all the latest team news ahead of Sunday’s Premier League clash between Tottenham Hotspur and Arsenal."
     },
     {
      "title": "Arsenal predicted lineup vs. Tottenham Hotspur: Will the Gunners make any changes?",
@@ -1574,15 +1585,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Álvaro Arbeloa believes Fulham deserved more than a point from their 1-1 draw with Tottenham Hotspur, praising his players’ performance while admitting there were areas to improve in the second half. The Whites enjoyed an impressive opening 45 minutes, creating several good opportunities and taking the lead through Rodrigo Muniz, before Spurs levelled with an unfortunate deflected effort from Luca"
-    },
-    {
-     "title": "Tottenham v Fulham: Confirmed line-ups as Spurs aim to continue fine form",
-     "url": "https://www.101greatgoals.com/football/premier-league/tottenham-v-fulham-confirmed-line-ups-as-spurs-aim-to-continue-fine-form/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-03T18:46:46+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Tottenham can move closer to the European spots with a win."
     }
    ]
   },
