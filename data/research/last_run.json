@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 15,
- "ran_at": "2026-12-06T14:28:40+00:00",
- "seconds": 155.1,
+ "ran_at": "2026-12-06T23:25:05+00:00",
+ "seconds": 148.8,
  "sources_attempted": 78,
- "sources_readable": 60,
- "candidates_discovered": 595,
- "substantive_items": 235,
- "duplicates_removed": 22,
- "deeply_analysed": 84,
- "deep_read_failed": 6,
- "corpus_size": 18016,
+ "sources_readable": 58,
+ "candidates_discovered": 609,
+ "substantive_items": 277,
+ "duplicates_removed": 23,
+ "deeply_analysed": 74,
+ "deep_read_failed": 16,
+ "corpus_size": 17982,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "60/78 sources returned 235 articles"
+    "58/78 sources returned 277 articles"
    ]
   },
   "blackout": {
@@ -40,7 +40,9 @@
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "FPL Captain: nothing published in the last 10 days",
+  "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
+  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "Draft FC: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
@@ -340,9 +342,9 @@
   "Calafiori": {
    "player": "Calafiori",
    "club": "ARS",
-   "evidence_count": 13,
+   "evidence_count": 14,
    "source_count": 5,
-   "latest_evidence": "2026-12-03T21:55:00+00:00",
+   "latest_evidence": "2026-12-06T16:15:00+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -367,6 +369,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Spurs v Arsenal team news: Konsa, Calafiori + Rice start",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/06/spurs-v-arsenal-team-news-konsa-calafiori-rice-start",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-06T16:15:00+00:00",
+     "matched_on": "calafiori",
+     "kind": "team news",
+     "excerpt": "The north London derby gets underway at 4.30pm GMT The post Spurs v Arsenal team news: Konsa, Calafiori + Rice start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "What to do with Calafiori/Konsa, Jackson’s mins + captaincy: FPL Q&A",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/what-to-do-with-calafiori-konsa-jacksons-mins-captaincy-fpl-qa",
@@ -465,15 +476,6 @@
      "matched_on": "calafiori",
      "kind": "general",
      "excerpt": "I set the 15 most-owned players that fit in £100m against the best squad the same money buys. The gap is in midfield and defence, and three transfers win back half of it. By Noel Morgan Rogers is owned by 54.0% of FPL managers. Pascal Groß, Riccardo Calafiori and Maxim De Cuyper are each close … Continue reading FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks "
-    },
-    {
-     "title": "Arsenal star slammed for ‘nightmare’ display vs Belgium star who ‘does what he wants’ against him",
-     "url": "https://www.football365.com/news/arsenal-star-nightmare-display-belgium",
-     "source": "Football365",
-     "published": "2026-11-16T19:10:53+00:00",
-     "matched_on": "calafiori",
-     "kind": "general",
-     "excerpt": "Riccardo Calafiori had a game to forget for Italy vs Belgium as his opposite number ‘does what he wants’ against him in the 4-1 defeat."
     }
    ]
   },
@@ -584,9 +586,9 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 28,
+   "evidence_count": 29,
    "source_count": 9,
-   "latest_evidence": "2026-12-04T07:00:00+00:00",
+   "latest_evidence": "2026-12-06T16:15:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -611,6 +613,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Spurs v Arsenal team news: Konsa, Calafiori + Rice start",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/06/spurs-v-arsenal-team-news-konsa-calafiori-rice-start",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-06T16:15:00+00:00",
+     "matched_on": "konsa",
+     "kind": "team news",
+     "excerpt": "The north London derby gets underway at 4.30pm GMT The post Spurs v Arsenal team news: Konsa, Calafiori + Rice start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Eberechi Eze is running out of road at Arsenal with his England residency now on borrowed time",
      "url": "https://www.fourfourtwo.com/person/player/eberechi-eze-is-running-out-of-road-at-arsenal-with-his-england-residency-now-on-borrowed-time",
@@ -709,15 +720,6 @@
      "matched_on": "konsa",
      "kind": "team news",
      "excerpt": "Sports Mole takes an in-depth look at how Arsenal could line up for Saturday's Premier League clash with Newcastle United."
-    },
-    {
-     "title": "William Saliba or Ezri Konsa? Mikel Arteta has tough Arsenal selection dilemma when French defender returns to full fitness",
-     "url": "https://www.skysports.com/football/news/11095/13610324/william-saliba-or-ezri-konsa-mikel-arteta-has-tough-arsenal-selection-dilemma-when-french-defender-returns-to-full-fitness",
-     "source": "Sky Sports Premier League",
-     "published": "2026-11-18T00:00:00+00:00",
-     "matched_on": "konsa",
-     "kind": "team news",
-     "excerpt": ""
     }
    ]
   },
@@ -1089,7 +1091,7 @@
   "Tavernier": {
    "player": "Tavernier",
    "club": "BOU",
-   "evidence_count": 16,
+   "evidence_count": 15,
    "source_count": 5,
    "latest_evidence": "2026-12-05T16:55:00+00:00",
    "official_source_found": true,
@@ -1369,7 +1371,7 @@
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 97,
+   "evidence_count": 95,
    "source_count": 20,
    "latest_evidence": "2026-12-05T21:04:55+00:00",
    "official_source_found": true,
@@ -1510,14 +1512,14 @@
    "player": "Dubravka",
    "club": "TOT",
    "evidence_count": 6,
-   "source_count": 3,
-   "latest_evidence": "2026-12-06T01:52:16+00:00",
+   "source_count": 4,
+   "latest_evidence": "2026-12-06T12:17:43+00:00",
    "official_source_found": true,
-   "fpl_source_found": true,
+   "fpl_source_found": false,
    "team_news_found": true,
    "starting_status_assessed": true,
    "injury_status_assessed": true,
-   "transfer_status_assessed": false,
+   "transfer_status_assessed": true,
    "role_assessed": true,
    "fixtures_assessed": true,
    "dimensions_covered": [
@@ -1527,7 +1529,8 @@
     "set pieces",
     "statistics",
     "tactics",
-    "team news"
+    "team news",
+    "transfer"
    ],
    "strength": "good",
    "priority": "low",
@@ -1541,6 +1544,24 @@
      "matched_on": "dubravka",
      "kind": "team news",
      "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
+    },
+    {
+     "title": "How to watch Tottenham Hotspur vs Arsenal live: Stream, TV, team news, prediction",
+     "url": "https://www.nbcsports.com/soccer/news/how-to-watch-tottenham-hotspur-vs-arsenal-live-stream-tv-team-news-prediction",
+     "source": "NBC Sports Rotoworld PL",
+     "published": "2026-12-06T09:13:00-05:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": ""
+    },
+    {
+     "title": "Tottenham vs Arsenal prediction: Gunners to set a new record with another derby win",
+     "url": "https://www.football365.com/match-preview/tottenham-vs-arsenal-prediction-gunners-to-set-a-new-record-with-another-derby-win",
+     "source": "Football365",
+     "published": "2026-12-06T12:17:43+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Tottenham and Arsenal."
     },
     {
      "title": "Tottenham injury news: Roberto De Zerbi star back in 'full' training next week but will miss North London derby vs. Arsenal",
@@ -1568,24 +1589,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Sports Mole takes an in-depth look at how Arsenal could line up for Sunday's Premier League clash with Tottenham Hotspur."
-    },
-    {
-     "title": "Tottenham Hotspur predicted lineup vs. Arsenal: Maddison to come back into the side?",
-     "url": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/maddison-to-come-back-in-predicted-tottenahm-xi-vs-arsenal_610549.html",
-     "source": "Sports Mole",
-     "published": "2026-12-04T18:39:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole previews Sunday's Premier League clash between Tottenham Hotspur and Arsenal, including predictions, team news and possible lineups."
-    },
-    {
-     "title": "Tottenham Hotspur vs Arsenal Predictions, Team News and Betting Tips",
-     "url": "https://statz.ai/news/19722064-spurs-vs-arsenal-predictions-betting-tips",
-     "source": "Statz.ai FPL",
-     "published": "2026-12-04T07:01:31+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Premier League leaders Arsenal visit eighth-placed Tottenham Hotspur at the Tottenham Hotspur Stadium on Sunday 6 December, kick-off 16:30 UK. Our model predicts 1-1 and gives Arsenal the better chance of winning."
     }
    ]
   },
@@ -1806,8 +1809,8 @@
   "Barnes": {
    "player": "Barnes",
    "club": "NEW",
-   "evidence_count": 17,
-   "source_count": 11,
+   "evidence_count": 15,
+   "source_count": 10,
    "latest_evidence": "2026-12-05T12:00:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
