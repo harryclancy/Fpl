@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 15,
- "ran_at": "2026-12-06T23:25:05+00:00",
- "seconds": 148.8,
+ "ran_at": "2026-12-07T17:07:38+00:00",
+ "seconds": 181.7,
  "sources_attempted": 78,
- "sources_readable": 58,
- "candidates_discovered": 609,
- "substantive_items": 277,
- "duplicates_removed": 23,
- "deeply_analysed": 74,
- "deep_read_failed": 16,
- "corpus_size": 17982,
+ "sources_readable": 56,
+ "candidates_discovered": 723,
+ "substantive_items": 359,
+ "duplicates_removed": 37,
+ "deeply_analysed": 82,
+ "deep_read_failed": 8,
+ "corpus_size": 17956,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "58/78 sources returned 277 articles"
+    "56/78 sources returned 359 articles"
    ]
   },
   "blackout": {
@@ -38,18 +38,20 @@
  },
  "failures": [
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
+  "Never Manage Alone: sitemap at https://nevermanagealone.com/sitemaps/google_news listed no pages",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "FPL Captain: nothing published in the last 10 days",
   "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
-  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
-  "FPL Strat: nothing published in the last 10 days",
+  "FPL Oracle: timed out after 12s for https://fploracle.team/sitemap.xml",
+  "FPL Strat: timed out after 12s for https://fplstrat.app/sitemap.xml",
   "Draft FC: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
   "FPL Rotation Planner: nothing published in the last 10 days",
   "FPL Stats: nothing published in the last 10 days",
   "Fantasy Football Reports: nothing published in the last 10 days",
   "Brentford: HTTP 404 for https://www.brentfordfc.com/en/sitemap.xml",
+  "Ipswich Town: feed at https://itfc.co.uk/rss.xml parsed to zero entries",
   "Liverpool: sitemap at https://www.liverpoolfc.com/sitemap.xml?page=1 listed no pages",
   "Tottenham Hotspur: nothing published in the last 10 days",
   "Opta Analyst: HTTP 403 for https://theanalyst.com/feed/",
@@ -62,9 +64,9 @@
   "Raya": {
    "player": "Raya",
    "club": "ARS",
-   "evidence_count": 41,
+   "evidence_count": 42,
    "source_count": 13,
-   "latest_evidence": "2026-11-30T11:10:00+00:00",
+   "latest_evidence": "2026-12-07T10:40:00-05:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -586,9 +588,9 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 29,
+   "evidence_count": 30,
    "source_count": 9,
-   "latest_evidence": "2026-12-06T16:15:00+00:00",
+   "latest_evidence": "2026-12-07T00:25:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -613,6 +615,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Gabriel set-piece goal, Arteta on Konsa, Saliba + early subs",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-gabriel-goal-arteta-on-konsa-saliba-early-subs",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-07T00:25:00+00:00",
+     "matched_on": "konsa",
+     "kind": "team news",
+     "excerpt": "Plus, £4.4m midfielder starts again The post FPL notes: Gabriel set-piece goal, Arteta on Konsa, Saliba + early subs appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Spurs v Arsenal team news: Konsa, Calafiori + Rice start",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/06/spurs-v-arsenal-team-news-konsa-calafiori-rice-start",
@@ -711,15 +722,6 @@
      "matched_on": "konsa",
      "kind": "team news",
      "excerpt": "Five-time top 1k finisher Tom Freeman answers your questions The post Best midfielders, Konsa + is it too late to buy De Cuyper? FPL Q&A appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Arsenal predicted lineup vs. Newcastle: William Saliba, Viktor Gyokeres, Kai Havertz decisions",
-     "url": "https://www.sportsmole.co.uk/football/arsenal/predicted-lineups/konsa-or-saliba-havertz-or-gyokeres-predicted-arsenal-xi-vs-newcastle_609366.html",
-     "source": "Sports Mole",
-     "published": "2026-11-19T09:34:34+00:00",
-     "matched_on": "konsa",
-     "kind": "team news",
-     "excerpt": "Sports Mole takes an in-depth look at how Arsenal could line up for Saturday's Premier League clash with Newcastle United."
     }
    ]
   },
@@ -951,9 +953,9 @@
   "Rogers": {
    "player": "Rogers",
    "club": "CHE",
-   "evidence_count": 41,
+   "evidence_count": 43,
    "source_count": 15,
-   "latest_evidence": "2026-12-05T09:30:00+00:00",
+   "latest_evidence": "2026-12-07T12:49:09+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -978,6 +980,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Arsenal target Antonio Nusa breaks silence ahead of coming to England: report",
+     "url": "https://www.fourfourtwo.com/transfer/arsenal-target-antonio-nusa-breaks-silence-ahead-of-coming-to-england-report",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-07T12:49:09+00:00",
+     "matched_on": "rogers",
+     "kind": "team news",
+     "excerpt": "Arsenal target Antonio Nusa has spoken out about signing for the Gunners this winter. After drawing the North London Derby 1-1, Arsenal are now winless in their last five fixtures, picking up draws in every game since the international break and talismanic midfielder Declan Rice highlighted to Sky Sports yesterday that the team are missing a spark in attack. FourFourTwo understands that the Premie"
+    },
     {
      "title": "Watch Chelsea vs Liverpool: FREE streams and TV channels",
      "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-liverpool-premier-league-2026-27-free",
@@ -1076,15 +1087,6 @@
      "matched_on": "rogers",
      "kind": "general",
      "excerpt": ""
-    },
-    {
-     "title": "Kennedi Rogers’ 30 Kills Send Tennessee Volleyball to SEC Tournament Semifinals",
-     "url": "https://www.si.com/college/tennessee/volleyball/kennedi-rogers-30-kills-send-tennessee-volleyball-to-sec-tournament-semifinals-01m830hc3wy9?utm_source=RSS",
-     "source": "Sports Illustrated FPL",
-     "published": "2026-11-23T03:04:58+00:00",
-     "matched_on": "rogers",
-     "kind": "general",
-     "excerpt": "The Lady Vols rallied from two sets down to beat No. 15 Texas, adding a top-15 win to their NCAA tournament resume."
     }
    ]
   },
@@ -1231,9 +1233,9 @@
   "N.Jackson": {
    "player": "N.Jackson",
    "club": "AVL",
-   "evidence_count": 62,
-   "source_count": 16,
-   "latest_evidence": "2026-12-05T14:30:00+00:00",
+   "evidence_count": 61,
+   "source_count": 15,
+   "latest_evidence": "2026-12-07T14:15:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1258,6 +1260,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Early subs for Jackson + Manzambi, Palace implode again",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-early-subs-for-jackson-manzambi-palace-implode-again",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-07T14:15:00+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "Alysson, Madjo and Mbaye all came off the bench to score The post FPL notes: Early subs for Jackson + Manzambi, Palace implode again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "3pm team news: Jackson + Tavernier start, Man Utd game delayed",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/05/3pm-team-news-jackson-starts-man-utd-game-delayed",
@@ -1356,24 +1367,15 @@
      "matched_on": "jackson",
      "kind": "team news",
      "excerpt": "Aston Villa strikers Nicolas Jackson and Brian Madjo each found the net for their respective nations on Monday. Jackson converted from close range via Ibrahim Mbaye ’s corner to open the scoring after just four minutes as Senegal recorded a 4-2 victory over Sudan. The in-form frontman, who also scored against Sudan in last Thursday’s reverse fixture , enjoyed 77 minutes, while Villa team-mate and "
-    },
-    {
-     "title": "Jackson, Barry, Mbeumo, Hall: Buy, keep or sell in Gameweek 11?",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/16/jackson-barry-mbeumo-hall-buy-keep-or-sell-in-gameweek-11",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-16T18:00:00+00:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": "Five-time top 1k finisher Tom Freeman recommends who to buy, keep and sell The post Jackson, Barry, Mbeumo, Hall: Buy, keep or sell in Gameweek 11? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 95,
+   "evidence_count": 96,
    "source_count": 20,
-   "latest_evidence": "2026-12-05T21:04:55+00:00",
+   "latest_evidence": "2026-12-07T16:30:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1398,6 +1400,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Thiago risk v reward, 1,000 FPL points for Haaland",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-thiago-risk-v-reward-1000-fpl-points-for-haaland",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-07T16:30:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "A look at Brentford 1-1 Man City The post FPL notes: Thiago risk v reward, 1,000 FPL points for Haaland appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "FF247 Site Team News GW14",
      "url": "https://fantasyfootball247.co.uk/ff247-site-team-news-gw14-2/",
@@ -1496,15 +1507,6 @@
      "matched_on": "haaland",
      "kind": "team news",
      "excerpt": "The Champions League action of Man City and Aston Villa The post FPL notes: Haaland + Jackson quiet, Cherki 90, City defence poor again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "FPL Gameweek 12 early Scout Picks: Leeds triple-up, no Haaland",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-gameweek-12-early-scout-picks-leeds-triple-up-no-haaland",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-23T22:15:00+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Our ‘bus team’ for the upcoming Gameweek The post FPL Gameweek 12 early Scout Picks: Leeds triple-up, no Haaland appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
@@ -1512,10 +1514,10 @@
    "player": "Dubravka",
    "club": "TOT",
    "evidence_count": 6,
-   "source_count": 4,
-   "latest_evidence": "2026-12-06T12:17:43+00:00",
+   "source_count": 5,
+   "latest_evidence": "2026-12-06T19:02:15+00:00",
    "official_source_found": true,
-   "fpl_source_found": false,
+   "fpl_source_found": true,
    "team_news_found": true,
    "starting_status_assessed": true,
    "injury_status_assessed": true,
@@ -1524,8 +1526,10 @@
    "fixtures_assessed": true,
    "dimensions_covered": [
     "fixtures",
+    "fpl advice",
     "injury",
     "match report",
+    "press conference",
     "set pieces",
     "statistics",
     "tactics",
@@ -1546,49 +1550,49 @@
      "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
     },
     {
-     "title": "How to watch Tottenham Hotspur vs Arsenal live: Stream, TV, team news, prediction",
-     "url": "https://www.nbcsports.com/soccer/news/how-to-watch-tottenham-hotspur-vs-arsenal-live-stream-tv-team-news-prediction",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-12-06T09:13:00-05:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": ""
-    },
-    {
-     "title": "Tottenham vs Arsenal prediction: Gunners to set a new record with another derby win",
-     "url": "https://www.football365.com/match-preview/tottenham-vs-arsenal-prediction-gunners-to-set-a-new-record-with-another-derby-win",
+     "title": "Arsenal star called out for going missing against Tottenham",
+     "url": "https://www.football365.com/news/eberechi-eze-called-out-arsenal-tottenham",
      "source": "Football365",
-     "published": "2026-12-06T12:17:43+00:00",
+     "published": "2026-12-06T19:02:15+00:00",
      "matched_on": "TOT team news",
      "kind": "club team news",
-     "excerpt": "All the team news and predictions ahead of the Premier League clash between Tottenham and Arsenal."
+     "excerpt": "Rob Green called out Arsenal man Eberechi Eze for going missing against Tottenham, with Gary Neville feeling the Gunners will be happy with a draw."
     },
     {
-     "title": "Tottenham injury news: Roberto De Zerbi star back in 'full' training next week but will miss North London derby vs. Arsenal",
-     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/news/good-news-spurs-star-in-full-training-next-week-but-set-to-miss-gunners-clash_610612.html",
-     "source": "Sports Mole",
-     "published": "2026-12-06T01:52:16+00:00",
+     "title": "Tottenham 1-1 Arsenal: Gabriel cancels out stunning Kudus strike in North London derby",
+     "url": "https://www.101greatgoals.com/match-reports/tottenham-1-1-arsenal-report-result-goals/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-12-06T18:29:48+00:00",
      "matched_on": "TOT team news",
      "kind": "club team news",
-     "excerpt": "Tottenham Hotspur will reportedly welcome back a key star next week, though they will miss the side's clash with Arsenal in the Premier League on Sunday."
+     "excerpt": "Catch up with all the action from Tottenham vs Arsenal in the Premier League."
     },
     {
-     "title": "Tottenham Hotspur vs. Arsenal injury, suspension list, predicted XIs",
-     "url": "https://www.sportsmole.co.uk/football/arsenal/north-london-derby/team-news/tottenham-vs-arsenal-injury-suspension-list-predicted-xis_610547.html",
-     "source": "Sports Mole",
-     "published": "2026-12-05T16:30:00+00:00",
+     "title": "Spurs v Arsenal team news: Konsa, Calafiori + Rice start",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/06/spurs-v-arsenal-team-news-konsa-calafiori-rice-start",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-06T16:15:00+00:00",
      "matched_on": "TOT team news",
      "kind": "club team news",
-     "excerpt": "Sports Mole rounds up all the latest team news ahead of Sunday’s Premier League clash between Tottenham Hotspur and Arsenal."
+     "excerpt": "The north London derby gets underway at 4.30pm GMT The post Spurs v Arsenal team news: Konsa, Calafiori + Rice start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
-     "title": "Arsenal predicted lineup vs. Tottenham Hotspur: Will the Gunners make any changes?",
-     "url": "https://www.sportsmole.co.uk/football/arsenal/predicted-lineups/any-changes-for-the-gunners-predicted-arsenal-xi-vs-tottenham-hotspur_610551.html",
-     "source": "Sports Mole",
-     "published": "2026-12-04T18:58:44+00:00",
+     "title": "Tottenham v Arsenal: Confirmed team news and line-ups",
+     "url": "https://www.101greatgoals.com/football/premier-league/tottenham-v-arsenal-confirmed-team-news-and-line-ups/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-12-06T15:20:00+00:00",
      "matched_on": "TOT team news",
      "kind": "club team news",
-     "excerpt": "Sports Mole takes an in-depth look at how Arsenal could line up for Sunday's Premier League clash with Tottenham Hotspur."
+     "excerpt": "Catch up with all the team news from Tottenham vs Arsenal in the Premier League."
+    },
+    {
+     "title": "Tottenham vs. Arsenal lineups confirmed as William Saliba, James Maddison, Declan Rice decisions revealed",
+     "url": "https://www.sportsmole.co.uk/football/spurs/north-london-derby/news/saliba-maddison-rice-decisions-spurs-vs-arsenal-team-news-confirmed_610639.html",
+     "source": "Sports Mole",
+     "published": "2026-12-06T15:17:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Tottenham Hotspur and Arsenal confirm their starting lineups for Sunday's Premier League North London derby at the Tottenham Hotspur Stadium."
     }
    ]
   },
@@ -1809,9 +1813,9 @@
   "Barnes": {
    "player": "Barnes",
    "club": "NEW",
-   "evidence_count": 15,
+   "evidence_count": 16,
    "source_count": 10,
-   "latest_evidence": "2026-12-05T12:00:00+00:00",
+   "latest_evidence": "2026-12-07T12:10:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1836,6 +1840,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: £4.1m ‘OOP’ defender on pens – but likely not for long",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-4-1m-oop-defender-on-pens-but-not-for-long",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-07T12:10:00+00:00",
+     "matched_on": "barnes",
+     "kind": "team news",
+     "excerpt": "Plus, Harvey Barnes a threat despite blanking and a £4.4m DefCon machine The post FPL notes: £4.1m ‘OOP’ defender on pens – but likely not for long appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "'It's not complicated: the fans are going to buy into what we are doing' Newcastle United star Harvey Barnes on the Magpies' miraculous turnaround in form",
      "url": "https://www.fourfourtwo.com/team/its-not-complicated-the-fans-are-going-to-buy-into-what-we-are-doing-newcastle-united-star-harvey-barnes-on-the-magpies-miraculous-turnaround-in-form",
@@ -1934,15 +1947,6 @@
      "matched_on": "barnes",
      "kind": "general",
      "excerpt": "Newcastle claimed a fifth successive home win over their beleaguered opponents."
-    },
-    {
-     "title": "WATCH: Barnes piles more pain on Man United as Newcastle talisman scores again",
-     "url": "https://www.101greatgoals.com/football/premier-league/barnes-piles-more-pain-on-man-united-as-newcastle-talisman-scores-again/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-02T21:14:11+00:00",
-     "matched_on": "barnes",
-     "kind": "general",
-     "excerpt": "Barnes pounced on dreadful defending from United."
     }
    ]
   }
