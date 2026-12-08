@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 15,
- "ran_at": "2026-12-08T05:42:02+00:00",
- "seconds": 142.4,
+ "ran_at": "2026-12-08T22:26:54+00:00",
+ "seconds": 142.3,
  "sources_attempted": 78,
- "sources_readable": 58,
- "candidates_discovered": 613,
- "substantive_items": 228,
- "duplicates_removed": 26,
- "deeply_analysed": 88,
- "deep_read_failed": 2,
- "corpus_size": 17944,
+ "sources_readable": 57,
+ "candidates_discovered": 698,
+ "substantive_items": 314,
+ "duplicates_removed": 22,
+ "deeply_analysed": 76,
+ "deep_read_failed": 14,
+ "corpus_size": 17872,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "58/78 sources returned 228 articles"
+    "57/78 sources returned 314 articles"
    ]
   },
   "blackout": {
@@ -38,6 +38,7 @@
  },
  "failures": [
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
+  "Never Manage Alone: sitemap at https://nevermanagealone.com/sitemaps/google_news listed no pages",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "FPL Captain: nothing published in the last 10 days",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
@@ -64,7 +65,7 @@
    "club": "ARS",
    "evidence_count": 42,
    "source_count": 13,
-   "latest_evidence": "2026-12-07T10:40:00-05:00",
+   "latest_evidence": "2026-12-08T15:45:21+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -89,6 +90,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Declan Rice usurps Bukayo Saka after latest Arsenal development",
+     "url": "https://www.fourfourtwo.com/person/player/declan-rice-usurps-bukayo-saka-after-latest-arsenal-development",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-08T15:45:21+00:00",
+     "matched_on": "raya",
+     "kind": "team news",
+     "excerpt": "Declan Rice’s Arsenal future has been safeguarded with a new contract extension. Rice ’s existing deal with Arsenal was set to run in 18 months’ time alongside several teammates who contributed to last season's long-awaited Premier League success. David Raya , Kai Havertz and captain Martin Odegaard are among those who will be available to negotiate free transfers within the next year ahead of the"
+    },
     {
      "title": "FPL notes: Rice injury update, Arteta on Raya + why Cherki was left out",
      "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-rice-injury-update-why-cherki-was-left-out",
@@ -187,15 +197,6 @@
      "matched_on": "raya",
      "kind": "team news",
      "excerpt": "Five-time top 1k finisher Tom Freeman answers your questions The post Buy Bruno? Sell Raya? Bench Haaland? Best Free Hit XI? FPL Q&A appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Arsenal defender linked with exit following talks, as minutes dry up: report",
-     "url": "https://www.fourfourtwo.com/transfer/arsenal-defender-linked-with-exit-following-talks-as-minutes-dry-up-report",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-26T10:21:09+00:00",
-     "matched_on": "raya",
-     "kind": "team news",
-     "excerpt": "Arsenal could lose a first-team defender who has fallen out of favour with manager Mikel Arteta. The Gunners boast arguably the best backline in Europe at the moment, having conceded the fewest goals in the Premier League this term (just seven), and goalkeeper David Raya has already kept seven clean sheets in 11 fixtures. Part of Arsenal's strength at the back is in their depth – but that could be"
     }
    ]
   },
@@ -482,9 +483,9 @@
   "Van Hecke": {
    "player": "Van Hecke",
    "club": "TOT",
-   "evidence_count": 8,
+   "evidence_count": 9,
    "source_count": 5,
-   "latest_evidence": "2026-12-01T16:24:22+00:00",
+   "latest_evidence": "2026-12-08T16:19:20+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -562,6 +563,15 @@
      "matched_on": "van hecke",
      "kind": "transfer",
      "excerpt": "After the international break, this is a transfer-heavy gameweek with players being bought and sold in bulk. Whether you're planning on wildcarding or making wholesale changes and taking the hit, this is essential reading for all FPL managers getting back into the fantasy football groove. Here is my verdict on the most popular names. Buy, Hold or Sell? - Defenders England and Newcastle's Lewis Hal"
+    },
+    {
+     "title": "2026/27 Premier League player stats: Wirtz most key passes, Van Hecke leads passes and touches",
+     "url": "https://www.football365.com/news/premier-league-player-stats-leaders-2026-27-season",
+     "source": "Football365",
+     "published": "2026-12-08T16:19:20+00:00",
+     "matched_on": "van hecke",
+     "kind": "general",
+     "excerpt": "The 2026/27 Premier League season is underway and what better way to get properly in the groove than by getting stuck into some statistics?!"
     },
     {
      "title": "Premier League signings of the season: Van Hecke one of seven centre-backs in top 10",
@@ -811,8 +821,8 @@
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 52,
-   "source_count": 13,
+   "evidence_count": 50,
+   "source_count": 12,
    "latest_evidence": "2026-12-06T00:20:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
@@ -951,9 +961,9 @@
   "Rogers": {
    "player": "Rogers",
    "club": "CHE",
-   "evidence_count": 43,
-   "source_count": 15,
-   "latest_evidence": "2026-12-07T12:49:09+00:00",
+   "evidence_count": 46,
+   "source_count": 16,
+   "latest_evidence": "2026-12-08T21:55:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -978,6 +988,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Jackson, DCL, Rogers, Bruno: Buy, keep or sell in Gameweek 15?",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/jackson-dcl-rogers-bruno-buy-keep-or-sell-in-gameweek-15",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-08T21:55:00+00:00",
+     "matched_on": "rogers",
+     "kind": "team news",
+     "excerpt": "Five-time top 1k finisher Tom Freeman recommends who to buy, keep and sell The post Jackson, DCL, Rogers, Bruno: Buy, keep or sell in Gameweek 15? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Arsenal target Antonio Nusa breaks silence ahead of coming to England: report",
      "url": "https://www.fourfourtwo.com/transfer/arsenal-target-antonio-nusa-breaks-silence-ahead-of-coming-to-england-report",
@@ -1024,6 +1043,15 @@
      "excerpt": "Watch England vs Croatia in the Nations League for FREE from anywhere as Harry Kane prepares to break the Three Lions' appearance record. FourFourTwo has all the live stream details and TV channels, wherever you are in the world. It is less than six weeks since Thomas Tuchel's men subjected Croatia to a humiliating 7-0 thrashing in Rijeka, but a point is all they need to seal their place in the qu"
     },
     {
+     "title": "Arsenal given pathway to sign South American wonderkid: report",
+     "url": "https://www.fourfourtwo.com/transfer/arsenal-given-pathway-to-sign-south-american-wonderkid-report",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-08T10:44:38+00:00",
+     "matched_on": "rogers",
+     "kind": "transfer",
+     "excerpt": "South America continues to unearth a goldmine of talent for Arsenal. Since Nelson Vivas’s 1998 arrival, the reigning Premier League champions have enjoyed a rich history with the continent that extends to the present day with Gabriel , Bruno Guimaraes and Piero Hincapie all current first-team mainstays. But rather than plucking more targets from domestic and European counterparts, Arsenal are now "
+    },
+    {
      "title": "How Brewers Can Counter After Cubs Sign Teruaki Sato, Trevor Rogers",
      "url": "https://www.si.com/mlb/brewers/onsi/how-brewers-can-counter-after-cubs-sign-teruaki-sato-trevor-rogers-pat3?utm_source=RSS",
      "source": "Sports Illustrated FPL",
@@ -1051,6 +1079,15 @@
      "excerpt": ""
     },
     {
+     "title": "Florian Wirtz joins Morgan Rogers in Premier League top 10 for distance covered",
+     "url": "https://www.football365.com/news/premier-league-player-distance-covered-stats-top-10-2026-27",
+     "source": "Football365",
+     "published": "2026-12-08T14:17:08+00:00",
+     "matched_on": "rogers",
+     "kind": "general",
+     "excerpt": "A 35-year-old has covered more distance than anyone else in the Premier League this season, while a couple of big-money buys are putting in the graft…"
+    },
+    {
      "title": "Xabi Alonso was supposed to end Chelsea’s hire-and-fire culture but all he's proven is Stamford Bridge is an impossible job",
      "url": "https://www.fourfourtwo.com/person/xabi-alonso-was-supposed-to-end-chelseas-hire-and-fire-culture-but-all-hes-proven-is-stamford-bridge-is-an-impossible-job",
      "source": "FourFourTwo FPL",
@@ -1058,33 +1095,6 @@
      "matched_on": "rogers",
      "kind": "general",
      "excerpt": "Xabi Alonso is not simply a case of the right man at the wrong time as Chelsea's manager. Stamford Bridge became the unlikely destination for Alonso 's foray into Premier League coaching last summer when an arguably more forgiving one lay some 220 miles northwest of the capital. It wasn't the first time that Chelsea had appointed a debonaire rising touchline star previously tipped to take the rein"
-    },
-    {
-     "title": "Chelsea hero ‘driven nuts’ by Cole Palmer, Morgan Rogers and Blues ‘ghost’ in Crystal Palace win",
-     "url": "https://www.football365.com/news/chelsea-druven-nuts-palmer-rogers-ghost-palace-win",
-     "source": "Football365",
-     "published": "2026-12-03T12:52:05+00:00",
-     "matched_on": "rogers",
-     "kind": "general",
-     "excerpt": "Former Chelsea centre-back Frank Leboeuf has been “driven nuts” by four Blues players failing to deliver, including Cole Palmer and a “ghost”."
-    },
-    {
-     "title": "Could Taylor Rogers Offer Astros Solution for Their Bullpen?",
-     "url": "https://www.si.com/mlb/astros/onsi/could-taylor-rogers-offer-astros-solution-for-their-bullpen?utm_source=RSS",
-     "source": "Sports Illustrated FPL",
-     "published": "2026-11-29T14:00:03+00:00",
-     "matched_on": "rogers",
-     "kind": "general",
-     "excerpt": "With Steven Okert on the market, the Houston Astros still have to figure out how to rebuild their group of left-handed relievers."
-    },
-    {
-     "title": "Iowa St bowl eligible in Rogers’ 1st season after Aiden Flora runs for 208 in 38-20 win over K-State",
-     "url": "https://www.nbcsports.com/college-football/news/iowa-st-bowl-eligible-in-rogers-1st-season-after-aiden-flora-runs-for-208-in-38-20-win-over-k-state",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-11-28T18:01:55-05:00",
-     "matched_on": "rogers",
-     "kind": "general",
-     "excerpt": ""
     }
    ]
   },
@@ -1231,9 +1241,9 @@
   "N.Jackson": {
    "player": "N.Jackson",
    "club": "AVL",
-   "evidence_count": 59,
+   "evidence_count": 61,
    "source_count": 15,
-   "latest_evidence": "2026-12-07T14:15:00+00:00",
+   "latest_evidence": "2026-12-08T21:55:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1258,6 +1268,24 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Jackson, DCL, Rogers, Bruno: Buy, keep or sell in Gameweek 15?",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/jackson-dcl-rogers-bruno-buy-keep-or-sell-in-gameweek-15",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-08T21:55:00+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "Five-time top 1k finisher Tom Freeman recommends who to buy, keep and sell The post Jackson, DCL, Rogers, Bruno: Buy, keep or sell in Gameweek 15? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Watch Aston Villa vs PSG: Live Streams and TV Channels",
+     "url": "https://www.fourfourtwo.com/competition/watch-aston-villa-vs-psg-champions-league-2026-27",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-08T17:00:00+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "Watch Aston Villa vs PSG from anywhere in the Champions League 2026/27 league phase, as Unai Emery's side look to get back on track against the holders. Successive away defeats against Barcelona and Galatasaray have seen the Villans slip out of the top eight, so they could do with a positive result in this rematch of August's UEFA Super Cup, which PSG won 2-1. Luis Enrique's men drew 2-2 with Roma"
+    },
     {
      "title": "FPL notes: Early subs for Jackson + Manzambi, Palace implode again",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-early-subs-for-jackson-manzambi-palace-implode-again",
@@ -1347,33 +1375,15 @@
      "matched_on": "jackson",
      "kind": "team news",
      "excerpt": "Fixtures Galatasaray Vs. Aston Villa - Tue, Nov 24 2026, 20:45 Unai Emery has named four changes to his starting 11 ahead of Aston Villa’s UEFA Champions League meeting with Galatasaray this evening. The Villans return to Istanbul for the first time since May’s Europa League triumph for Champions League Matchday Five action at Ali Sami Yen Spor Kompleksi, action getting underway at 5.45pm GMT (8.4"
-    },
-    {
-     "title": "CB Mike Jackson says he's ready to return to Panthers lineup",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cb-mike-jackson-says-hes-ready-to-return-to-panthers-lineup",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-11-19T08:11:44-05:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": ""
-    },
-    {
-     "title": "Jackson and Madjo on target",
-     "url": "https://avfc.co.uk/news/2026/november/16/internationals-jackson-and-madjo-on-target/",
-     "source": "Aston Villa",
-     "published": "2026-11-16T22:35:46+00:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": "Aston Villa strikers Nicolas Jackson and Brian Madjo each found the net for their respective nations on Monday. Jackson converted from close range via Ibrahim Mbaye ’s corner to open the scoring after just four minutes as Senegal recorded a 4-2 victory over Sudan. The in-form frontman, who also scored against Sudan in last Thursday’s reverse fixture , enjoyed 77 minutes, while Villa team-mate and "
     }
    ]
   },
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 96,
+   "evidence_count": 99,
    "source_count": 20,
-   "latest_evidence": "2026-12-08T02:50:15+00:00",
+   "latest_evidence": "2026-12-08T22:21:51+01:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
