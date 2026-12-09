@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 15,
- "ran_at": "2026-12-08T22:26:54+00:00",
- "seconds": 142.3,
+ "ran_at": "2026-12-09T07:43:01+00:00",
+ "seconds": 134.0,
  "sources_attempted": 78,
  "sources_readable": 57,
- "candidates_discovered": 698,
- "substantive_items": 314,
- "duplicates_removed": 22,
- "deeply_analysed": 76,
- "deep_read_failed": 14,
- "corpus_size": 17872,
+ "candidates_discovered": 527,
+ "substantive_items": 180,
+ "duplicates_removed": 9,
+ "deeply_analysed": 89,
+ "deep_read_failed": 1,
+ "corpus_size": 17906,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "57/78 sources returned 314 articles"
+    "57/78 sources returned 180 articles"
    ]
   },
   "blackout": {
@@ -38,11 +38,11 @@
  },
  "failures": [
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
-  "Never Manage Alone: sitemap at https://nevermanagealone.com/sitemaps/google_news listed no pages",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "FPL Captain: nothing published in the last 10 days",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
+  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "Draft FC: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
@@ -203,7 +203,7 @@
   "De Cuyper": {
    "player": "De Cuyper",
    "club": "BHA",
-   "evidence_count": 17,
+   "evidence_count": 16,
    "source_count": 7,
    "latest_evidence": "2026-12-07T18:00:00+00:00",
    "official_source_found": true,
@@ -596,8 +596,8 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 30,
-   "source_count": 9,
+   "evidence_count": 26,
+   "source_count": 8,
    "latest_evidence": "2026-12-07T00:25:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
@@ -821,7 +821,7 @@
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 50,
+   "evidence_count": 48,
    "source_count": 12,
    "latest_evidence": "2026-12-06T00:20:00+00:00",
    "official_source_found": true,
@@ -1241,7 +1241,7 @@
   "N.Jackson": {
    "player": "N.Jackson",
    "club": "AVL",
-   "evidence_count": 61,
+   "evidence_count": 59,
    "source_count": 15,
    "latest_evidence": "2026-12-08T21:55:00+00:00",
    "official_source_found": true,
@@ -1381,7 +1381,7 @@
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 99,
+   "evidence_count": 96,
    "source_count": 20,
    "latest_evidence": "2026-12-08T22:21:51+01:00",
    "official_source_found": true,
@@ -1523,7 +1523,7 @@
    "club": "TOT",
    "evidence_count": 6,
    "source_count": 5,
-   "latest_evidence": "2026-12-07T13:53:38+00:00",
+   "latest_evidence": "2026-12-08T15:32:45+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1556,6 +1556,15 @@
      "matched_on": "dubravka",
      "kind": "team news",
      "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
+    },
+    {
+     "title": "Tottenham man has done ‘almost nothing’ since summer move with ‘reflection’ revealed",
+     "url": "https://www.football365.com/news/tottenham-man-pape-sarr-almost-nothing-summer-move",
+     "source": "Football365",
+     "published": "2026-12-08T15:32:45+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "A Tottenham man has been called out for being ‘anonymous’ as it’s felt he’s done ‘almost nothing’ since he moved clubs in the summer transfer window."
     },
     {
      "title": "San Antonio Spurs vs. Memphis Grizzlies: Player props, injury report and prediction | NBA Cup",
@@ -1592,15 +1601,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "The north London derby gets underway at 4.30pm GMT The post Spurs v Arsenal team news: Konsa, Calafiori + Rice start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Tottenham v Arsenal: Confirmed team news and line-ups",
-     "url": "https://www.101greatgoals.com/football/premier-league/tottenham-v-arsenal-confirmed-team-news-and-line-ups/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-06T15:20:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Catch up with all the team news from Tottenham vs Arsenal in the Premier League."
     }
    ]
   },
