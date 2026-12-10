@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 15,
- "ran_at": "2026-12-09T07:43:01+00:00",
- "seconds": 134.0,
+ "ran_at": "2026-12-10T01:32:22+00:00",
+ "seconds": 120.9,
  "sources_attempted": 78,
- "sources_readable": 57,
- "candidates_discovered": 527,
- "substantive_items": 180,
- "duplicates_removed": 9,
- "deeply_analysed": 89,
- "deep_read_failed": 1,
- "corpus_size": 17906,
+ "sources_readable": 58,
+ "candidates_discovered": 702,
+ "substantive_items": 326,
+ "duplicates_removed": 23,
+ "deeply_analysed": 77,
+ "deep_read_failed": 13,
+ "corpus_size": 17820,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "57/78 sources returned 180 articles"
+    "58/78 sources returned 326 articles"
    ]
   },
   "blackout": {
@@ -42,7 +42,6 @@
   "FPL Captain: nothing published in the last 10 days",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
-  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "Draft FC: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
@@ -596,9 +595,9 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 26,
+   "evidence_count": 28,
    "source_count": 8,
-   "latest_evidence": "2026-12-07T00:25:00+00:00",
+   "latest_evidence": "2026-12-09T18:06:00-05:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -821,9 +820,9 @@
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 48,
+   "evidence_count": 49,
    "source_count": 12,
-   "latest_evidence": "2026-12-06T00:20:00+00:00",
+   "latest_evidence": "2026-12-09T19:42:13+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -961,9 +960,9 @@
   "Rogers": {
    "player": "Rogers",
    "club": "CHE",
-   "evidence_count": 46,
+   "evidence_count": 47,
    "source_count": 16,
-   "latest_evidence": "2026-12-08T21:55:00+00:00",
+   "latest_evidence": "2026-12-09T19:42:13+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1079,6 +1078,15 @@
      "excerpt": ""
     },
     {
+     "title": "Chelsea reach decision on Palmer, Rogers sanctions after 5am London hotel incident",
+     "url": "https://www.football365.com/news/chelsea-decision-palmer-rogers-sanctions-5am-london-hotel",
+     "source": "Football365",
+     "published": "2026-12-09T19:42:13+00:00",
+     "matched_on": "rogers",
+     "kind": "general",
+     "excerpt": "Cole Palmer and Morgan Rogers made headlines on Tuesday after they were kicked out of a five-star London hotel at 5am."
+    },
+    {
      "title": "Florian Wirtz joins Morgan Rogers in Premier League top 10 for distance covered",
      "url": "https://www.football365.com/news/premier-league-player-distance-covered-stats-top-10-2026-27",
      "source": "Football365",
@@ -1086,15 +1094,6 @@
      "matched_on": "rogers",
      "kind": "general",
      "excerpt": "A 35-year-old has covered more distance than anyone else in the Premier League this season, while a couple of big-money buys are putting in the graft…"
-    },
-    {
-     "title": "Xabi Alonso was supposed to end Chelsea’s hire-and-fire culture but all he's proven is Stamford Bridge is an impossible job",
-     "url": "https://www.fourfourtwo.com/person/xabi-alonso-was-supposed-to-end-chelseas-hire-and-fire-culture-but-all-hes-proven-is-stamford-bridge-is-an-impossible-job",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-05T06:00:00+00:00",
-     "matched_on": "rogers",
-     "kind": "general",
-     "excerpt": "Xabi Alonso is not simply a case of the right man at the wrong time as Chelsea's manager. Stamford Bridge became the unlikely destination for Alonso 's foray into Premier League coaching last summer when an arguably more forgiving one lay some 220 miles northwest of the capital. It wasn't the first time that Chelsea had appointed a debonaire rising touchline star previously tipped to take the rein"
     }
    ]
   },
@@ -1241,9 +1240,9 @@
   "N.Jackson": {
    "player": "N.Jackson",
    "club": "AVL",
-   "evidence_count": 59,
+   "evidence_count": 60,
    "source_count": 15,
-   "latest_evidence": "2026-12-08T21:55:00+00:00",
+   "latest_evidence": "2026-12-09T18:30:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1268,6 +1267,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Jackson 90 mins + a good advert for Palace attackers?",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/09/fpl-notes-jackson-90-mins-a-good-advert-for-palace-attackers",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-09T18:30:00+00:00",
+     "matched_on": "jackson",
+     "kind": "team news",
+     "excerpt": "FPL takeaways from the midweek draws involving Aston Villa and Man Utd The post FPL notes: Jackson 90 mins + a good advert for Palace attackers? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Jackson, DCL, Rogers, Bruno: Buy, keep or sell in Gameweek 15?",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/jackson-dcl-rogers-bruno-buy-keep-or-sell-in-gameweek-15",
@@ -1366,24 +1374,15 @@
      "matched_on": "jackson",
      "kind": "team news",
      "excerpt": "The Champions League action of Man City and Aston Villa The post FPL notes: Haaland + Jackson quiet, Cherki 90, City defence poor again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "McGinn returns for Galatasaray clash",
-     "url": "https://avfc.co.uk/news/2026/november/24/prematch-mcginn-returns-for-galatasaray-clash/",
-     "source": "Aston Villa",
-     "published": "2026-11-24T16:30:00+00:00",
-     "matched_on": "jackson",
-     "kind": "team news",
-     "excerpt": "Fixtures Galatasaray Vs. Aston Villa - Tue, Nov 24 2026, 20:45 Unai Emery has named four changes to his starting 11 ahead of Aston Villa’s UEFA Champions League meeting with Galatasaray this evening. The Villans return to Istanbul for the first time since May’s Europa League triumph for Champions League Matchday Five action at Ali Sami Yen Spor Kompleksi, action getting underway at 5.45pm GMT (8.4"
     }
    ]
   },
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 96,
+   "evidence_count": 99,
    "source_count": 20,
-   "latest_evidence": "2026-12-08T22:21:51+01:00",
+   "latest_evidence": "2026-12-09T19:15:48+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1408,6 +1407,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Haaland scores again + why Anderson was subbed",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/09/fpl-notes-haaland-scores-again-why-anderson-was-subbed",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-09T16:40:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Champions League notes from Barcelona 2-1 Man City The post FPL notes: Haaland scores again + why Anderson was subbed appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "FPL notes: Thiago risk v reward, 1,000 FPL points for Haaland",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-thiago-risk-v-reward-1000-fpl-points-for-haaland",
@@ -1506,15 +1514,6 @@
      "matched_on": "haaland",
      "kind": "team news",
      "excerpt": "Our FPL Gameweek 12 guide assesses the best Liverpool picks, whether to sell Erling Haaland for Alexander Isak or swap Cole Palmer for Bruno Fernandes, and the top DEFCON defenders. We also cover David Raya and João Pedro injury updates and the best captaincy options."
-    },
-    {
-     "title": "FPL notes: Haaland + Jackson quiet, Cherki 90, City defence poor again",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/25/fpl-notes-haaland-jackson-quiet-cherki-90-city-defence-poor-again",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-25T20:00:00+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "The Champions League action of Man City and Aston Villa The post FPL notes: Haaland + Jackson quiet, Cherki 90, City defence poor again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
@@ -1522,10 +1521,10 @@
    "player": "Dubravka",
    "club": "TOT",
    "evidence_count": 6,
-   "source_count": 5,
-   "latest_evidence": "2026-12-08T15:32:45+00:00",
+   "source_count": 4,
+   "latest_evidence": "2026-12-09T03:20:07+00:00",
    "official_source_found": true,
-   "fpl_source_found": true,
+   "fpl_source_found": false,
    "team_news_found": true,
    "starting_status_assessed": true,
    "injury_status_assessed": true,
@@ -1534,11 +1533,8 @@
    "fixtures_assessed": true,
    "dimensions_covered": [
     "fixtures",
-    "fpl advice",
     "injury",
-    "match report",
     "press conference",
-    "set pieces",
     "statistics",
     "tactics",
     "team news",
@@ -1556,6 +1552,24 @@
      "matched_on": "dubravka",
      "kind": "team news",
      "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
+    },
+    {
+     "title": "Will Dylan Harper bets be refunded after injury during Spurs vs. Grizzlies on Tuesday, 12/8/26?",
+     "url": "https://dknetwork.draftkings.com/2026/12/08/will-dylan-harper-bets-be-refunded-after-injury-during-spurs-vs-grizzlies-on-tuesday-12-8-26/",
+     "source": "DraftKings Network Soccer",
+     "published": "2026-12-09T03:20:07+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Spurs star Dylan Harper left Tuesday's game vs. the Grizzlies in the first half. Will bets on his lines be refunded? The post Will Dylan Harper bets be refunded after injury during Spurs vs. Grizzlies on Tuesday, 12/8/26? appeared first on DraftKings Network ."
+    },
+    {
+     "title": "What happened to Dylan Harper? Live injury updates for Spurs vs. Grizzlies on Tuesday 12/8/26",
+     "url": "https://dknetwork.draftkings.com/2026/12/08/what-happened-to-dylan-harper-live-injury-updates-for-spurs-vs-grizzlies-on-tuesday-12-8-26/",
+     "source": "DraftKings Network Soccer",
+     "published": "2026-12-09T03:16:12+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Spurs guard Dylan Harper suffered an injury against the Grizzlies on Tuesday. Here is the latest on his status. The post What happened to Dylan Harper? Live injury updates for Spurs vs. Grizzlies on Tuesday 12/8/26 appeared first on DraftKings Network ."
     },
     {
      "title": "Tottenham man has done ‘almost nothing’ since summer move with ‘reflection’ revealed",
@@ -1583,24 +1597,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Rob Green called out Arsenal man Eberechi Eze for going missing against Tottenham, with Gary Neville feeling the Gunners will be happy with a draw."
-    },
-    {
-     "title": "Tottenham 1-1 Arsenal: Gabriel cancels out stunning Kudus strike in North London derby",
-     "url": "https://www.101greatgoals.com/match-reports/tottenham-1-1-arsenal-report-result-goals/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-06T18:29:48+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Catch up with all the action from Tottenham vs Arsenal in the Premier League."
-    },
-    {
-     "title": "Spurs v Arsenal team news: Konsa, Calafiori + Rice start",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/06/spurs-v-arsenal-team-news-konsa-calafiori-rice-start",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-06T16:15:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "The north London derby gets underway at 4.30pm GMT The post Spurs v Arsenal team news: Konsa, Calafiori + Rice start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
