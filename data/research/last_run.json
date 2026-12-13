@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
- "gameweek": 15,
- "ran_at": "2026-12-12T08:47:08+00:00",
- "seconds": 149.8,
+ "gameweek": 16,
+ "ran_at": "2026-12-13T02:58:59+00:00",
+ "seconds": 142.3,
  "sources_attempted": 78,
  "sources_readable": 56,
- "candidates_discovered": 682,
- "substantive_items": 302,
- "duplicates_removed": 27,
- "deeply_analysed": 76,
- "deep_read_failed": 14,
- "corpus_size": 17660,
+ "candidates_discovered": 664,
+ "substantive_items": 304,
+ "duplicates_removed": 23,
+ "deeply_analysed": 72,
+ "deep_read_failed": 18,
+ "corpus_size": 17540,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "56/78 sources returned 302 articles"
+    "56/78 sources returned 304 articles"
    ]
   },
   "blackout": {
@@ -42,17 +42,17 @@
   "FPL Captain: nothing published in the last 10 days",
   "FPL Central: nothing published in the last 10 days",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
+  "Premier Fantasy Tools: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
+  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
-  "Draft FC: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
   "FPL Rotation Planner: nothing published in the last 10 days",
-  "FPLXI: timed out after 12s for https://fplxi.com/sitemap.xml",
   "FPL Stats: nothing published in the last 10 days",
   "Fantasy Football Reports: nothing published in the last 10 days",
   "Brentford: HTTP 404 for https://www.brentfordfc.com/en/sitemap.xml",
   "Ipswich Town: feed at https://itfc.co.uk/rss.xml parsed to zero entries",
-  "Liverpool: timed out after 12s for https://www.liverpoolfc.com/sitemap.xml?page=1",
+  "Liverpool: sitemap at https://www.liverpoolfc.com/sitemap.xml?page=1 listed no pages",
   "Tottenham Hotspur: nothing published in the last 10 days",
   "Opta Analyst: HTTP 403 for https://theanalyst.com/feed/",
   "Premier Injuries: nothing published in the last 10 days",
@@ -484,9 +484,9 @@
   "Van Hecke": {
    "player": "Van Hecke",
    "club": "TOT",
-   "evidence_count": 10,
-   "source_count": 5,
-   "latest_evidence": "2026-12-11T13:18:28+00:00",
+   "evidence_count": 11,
+   "source_count": 6,
+   "latest_evidence": "2026-12-12T16:00:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -537,6 +537,15 @@
      "matched_on": "van hecke",
      "kind": "team news",
      "excerpt": "Watch Germany vs Netherlands for free from anywhere, as two old rivals look to book their place in the Nations League quarter-finals at Berlin's iconic Olympiastadion. FourFourTwo has all the live stream details and TV channels, wherever you are in the world. Die Mannschaft strengthened their bid for a last-eight spot with a 3-1 victory in Serbia on Friday and are guaranteed to progress if they wi"
+    },
+    {
+     "title": "Match Preview: Tottenham Hotspur (H)",
+     "url": "https://www.wearehullcity.co.uk/news/2026/december/12/match-preview-tottenham-hotspur-h/",
+     "source": "Hull City",
+     "published": "2026-12-12T16:00:00+00:00",
+     "matched_on": "van hecke",
+     "kind": "transfer",
+     "excerpt": "Fixtures Hull City Vs. Tottenham Hotspur - Mon, Dec 14 2026, 20:00 On the 24th anniversary on when we played our final fixture at Boothferry Park, we host Tottenham Hotspur at the MKM Stadium in the Premier League on Monday night! Take a look at the opposition and hear the latest from the training ground in our match preview! The Opposition: Spurs occupied 10 th position in the league standings ah"
     },
     {
      "title": "Tottenham Hotspur NEED to sign under-the-radar LaLiga forward hitting his stride this season",
@@ -748,9 +757,9 @@
    "club": "BHA",
    "evidence_count": 6,
    "source_count": 5,
-   "latest_evidence": "2026-12-11T10:11:44+00:00",
+   "latest_evidence": "2026-12-11T19:53:00+00:00",
    "official_source_found": true,
-   "fpl_source_found": true,
+   "fpl_source_found": false,
    "team_news_found": true,
    "starting_status_assessed": true,
    "injury_status_assessed": true,
@@ -762,7 +771,6 @@
     "fpl advice",
     "injury",
     "match report",
-    "set pieces",
     "statistics",
     "tactics",
     "team news",
@@ -772,6 +780,33 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "Brighton & Hove Albion vs Everton - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/preview/brighton-vs-everton-prediction-team-news-lineups_611047.html",
+     "source": "Sports Mole",
+     "published": "2026-12-11T19:53:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole previews Sunday's Premier League clash between Brighton & Hove Albion and Everton, including predictions, team news and possible lineups."
+    },
+    {
+     "title": "Brighton vs Everton prediction: Dewsbury-Hall worth a visit in shot markets",
+     "url": "https://www.football365.com/match-preview/brighton-vs-everton-prediction-dewsbury-hall-worth-a-visit-in-shot-markets",
+     "source": "Football365",
+     "published": "2026-12-11T18:35:59+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Brighton and Everton."
+    },
+    {
+     "title": "Everton Team News Revealed For Brighton Trip",
+     "url": "https://www.evertonfc.com/news/2026/december/11/everton-team-news-revealed-for-brighton-trip/",
+     "source": "Everton",
+     "published": "2026-12-11T13:39:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "James Tarkowski is available for Everton's trip to Brighton & Hove Albion. The Blues' captain has completed a three-match suspension after being sent off against Brentford last month, and is expected to return to David Moyes' matchday squad for Sunday's clash at the American Express Stadium. Christian Nørgaard is a long-term absentee for the Toffees, having undergone Achilles surgery earlier this "
+    },
     {
      "title": "Watch Moyes' Pre-Brighton Press Conference (1.30pm GMT)",
      "url": "https://www.evertonfc.com/news/2026/december/11/watch-moyes--pre-brighton-press-conference--1-30pm-gmt-/",
@@ -791,33 +826,6 @@
      "excerpt": "Boss assesses Brighton result Forest pick up point against Seagulls Glasner singles defence out for praise Oliver Glasner believed one goal would have been enough to separate Nottingham Forest and Brighton & Hove Albion after the goalless draw between the pair at the City Ground. Both sides created chances to take the three points on an afternoon when the tactics were played out to full effect on "
     },
     {
-     "title": "Nottingham Forest 0-0 Brighton: Seagulls goalless run goes on",
-     "url": "https://www.101greatgoals.com/match-reports/nottingham-forest-0-0-brighton-seagulls-goalless-run-goes-on/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-05T19:26:57+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Brighton's barren run continued at the City Ground."
-    },
-    {
-     "title": "Nottm Forest v Brighton team news: Kostoulas benched",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/05/nottm-forest-v-brighton-team-news-kostoulas-benched",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-05T17:15:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Two changes for Brighton, one for Forest The post Nottm Forest v Brighton team news: Kostoulas benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Nottingham Forest v Brighton: Confirmed team news as visitors eye third spot",
-     "url": "https://www.101greatgoals.com/football/premier-league/nottingham-forest-v-brighton-confirmed-team-news-starting-lineups/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-05T16:21:22+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Get all the team news ahead of the game at the City Ground..."
-    },
-    {
      "title": "FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks",
      "url": "https://www.fiso.co.uk/fpls-template-is-32-points-short-over-the-next-five-gameweeks-heres-where-it-leaks/",
      "source": "FISO",
@@ -833,7 +841,7 @@
    "club": "CHE",
    "evidence_count": 50,
    "source_count": 13,
-   "latest_evidence": "2026-12-12T09:22:11+01:00",
+   "latest_evidence": "2026-12-12T23:47:28+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -971,9 +979,9 @@
   "Rogers": {
    "player": "Rogers",
    "club": "CHE",
-   "evidence_count": 43,
+   "evidence_count": 44,
    "source_count": 14,
-   "latest_evidence": "2026-12-12T08:00:00+00:00",
+   "latest_evidence": "2026-12-12T23:47:28+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1098,13 +1106,13 @@
      "excerpt": ""
     },
     {
-     "title": "Chelsea reach decision on Palmer, Rogers sanctions after 5am London hotel incident",
-     "url": "https://www.football365.com/news/chelsea-decision-palmer-rogers-sanctions-5am-london-hotel",
-     "source": "Football365",
-     "published": "2026-12-09T19:42:13+00:00",
+     "title": "Morgan Rogers explains real meaning behind Cole Palmer celebration during Man City thriller",
+     "url": "https://www.sportsmole.co.uk/football/chelsea/top-four-race/news/what-rogers-and-palmer-really-meant-by-etihad-gesture_611107.html",
+     "source": "Sports Mole",
+     "published": "2026-12-12T23:47:28+00:00",
      "matched_on": "rogers",
      "kind": "general",
-     "excerpt": "Cole Palmer and Morgan Rogers made headlines on Tuesday after they were kicked out of a five-star London hotel at 5am."
+     "excerpt": "Chelsea's Morgan Rogers explains the playful goal celebration he shared with Cole Palmer against Manchester City."
     }
    ]
   },
@@ -1251,8 +1259,8 @@
   "N.Jackson": {
    "player": "N.Jackson",
    "club": "AVL",
-   "evidence_count": 61,
-   "source_count": 16,
+   "evidence_count": 58,
+   "source_count": 15,
    "latest_evidence": "2026-12-11T08:00:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
@@ -1393,7 +1401,7 @@
    "club": "MCI",
    "evidence_count": 105,
    "source_count": 20,
-   "latest_evidence": "2026-12-11T14:22:01+00:00",
+   "latest_evidence": "2026-12-12T22:44:20+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1532,10 +1540,10 @@
    "player": "Dubravka",
    "club": "TOT",
    "evidence_count": 6,
-   "source_count": 4,
-   "latest_evidence": "2026-12-11T11:49:04+00:00",
+   "source_count": 5,
+   "latest_evidence": "2026-12-12T02:54:40+00:00",
    "official_source_found": true,
-   "fpl_source_found": false,
+   "fpl_source_found": true,
    "team_news_found": true,
    "starting_status_assessed": true,
    "injury_status_assessed": true,
@@ -1546,6 +1554,7 @@
     "fixtures",
     "fpl advice",
     "injury",
+    "press conference",
     "set pieces",
     "statistics",
     "tactics",
@@ -1564,6 +1573,24 @@
      "matched_on": "dubravka",
      "kind": "team news",
      "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
+    },
+    {
+     "title": "What happened to De’Aaron Fox? Live injury updates for Spurs vs. Celtics on Friday 12/11/26",
+     "url": "https://dknetwork.draftkings.com/2026/12/11/what-happened-to-deaaron-fox-live-injury-updates-for-spurs-vs-celtics-on-friday-12-11-26/",
+     "source": "DraftKings Network Soccer",
+     "published": "2026-12-12T02:54:40+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Spurs guard De'Aaron Fox suffered an injury against the Celtics on Friday. Here is the latest on his status. The post What happened to De’Aaron Fox? Live injury updates for Spurs vs. Celtics on Friday 12/11/26 appeared first on DraftKings Network ."
+    },
+    {
+     "title": "Hull v Tottenham predicted line-ups + FPL team news",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/hull-v-tottenham-predicted-line-ups-fpl-team-news",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-12T02:21:50+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Team form, absentees and our predicted XIs The post Hull v Tottenham predicted line-ups + FPL team news appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
      "title": "Tottenham injury, suspension list and return dates vs. Hull: Mykhaylo Mudryk, Savio, Xavi Simons latest",
@@ -1591,24 +1618,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Stan Son gives his top NBA DFS lineup advice for Friday's NBA Showdown contest on DraftKings between the Spurs and Celtics. The post Fantasy Basketball Picks: Top DraftKings NBA DFS Showdown Strategy for Spurs vs. Celtics NBA Cup Final on 12/11/26 appeared first on DraftKings Network ."
-    },
-    {
-     "title": "Will Dylan Harper bets be refunded after injury during Spurs vs. Grizzlies on Tuesday, 12/8/26?",
-     "url": "https://dknetwork.draftkings.com/2026/12/08/will-dylan-harper-bets-be-refunded-after-injury-during-spurs-vs-grizzlies-on-tuesday-12-8-26/",
-     "source": "DraftKings Network Soccer",
-     "published": "2026-12-09T03:20:07+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Spurs star Dylan Harper left Tuesday's game vs. the Grizzlies in the first half. Will bets on his lines be refunded? The post Will Dylan Harper bets be refunded after injury during Spurs vs. Grizzlies on Tuesday, 12/8/26? appeared first on DraftKings Network ."
-    },
-    {
-     "title": "What happened to Dylan Harper? Live injury updates for Spurs vs. Grizzlies on Tuesday 12/8/26",
-     "url": "https://dknetwork.draftkings.com/2026/12/08/what-happened-to-dylan-harper-live-injury-updates-for-spurs-vs-grizzlies-on-tuesday-12-8-26/",
-     "source": "DraftKings Network Soccer",
-     "published": "2026-12-09T03:16:12+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Spurs guard Dylan Harper suffered an injury against the Grizzlies on Tuesday. Here is the latest on his status. The post What happened to Dylan Harper? Live injury updates for Spurs vs. Grizzlies on Tuesday 12/8/26 appeared first on DraftKings Network ."
     }
    ]
   },
