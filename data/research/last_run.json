@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 16,
- "ran_at": "2026-12-13T19:59:16+00:00",
- "seconds": 140.9,
+ "ran_at": "2026-12-14T10:48:58+00:00",
+ "seconds": 158.6,
  "sources_attempted": 78,
- "sources_readable": 56,
- "candidates_discovered": 694,
- "substantive_items": 314,
- "duplicates_removed": 23,
- "deeply_analysed": 68,
- "deep_read_failed": 22,
- "corpus_size": 17569,
+ "sources_readable": 55,
+ "candidates_discovered": 635,
+ "substantive_items": 287,
+ "duplicates_removed": 19,
+ "deeply_analysed": 79,
+ "deep_read_failed": 11,
+ "corpus_size": 17532,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "56/78 sources returned 314 articles"
+    "55/78 sources returned 287 articles"
    ]
   },
   "blackout": {
@@ -38,24 +38,25 @@
  },
  "failures": [
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
+  "Never Manage Alone: sitemap at https://nevermanagealone.com/sitemaps/google_news listed no pages",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "FPL Captain: nothing published in the last 10 days",
   "FPL Central: nothing published in the last 10 days",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
+  "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
   "Premier Fantasy Tools: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
+  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
   "FPL Rotation Planner: nothing published in the last 10 days",
   "FPL Stats: nothing published in the last 10 days",
   "Fantasy Football Reports: nothing published in the last 10 days",
-  "Arsenal: timed out after 12s for https://www.arsenal.com/sitemaps/pages/sitemap.xml",
   "Brentford: HTTP 404 for https://www.brentfordfc.com/en/sitemap.xml",
   "Ipswich Town: feed at https://itfc.co.uk/rss.xml parsed to zero entries",
   "Liverpool: sitemap at https://www.liverpoolfc.com/sitemap.xml?page=1 listed no pages",
   "Tottenham Hotspur: nothing published in the last 10 days",
   "Opta Analyst: HTTP 403 for https://theanalyst.com/feed/",
-  "Premier Injuries: nothing published in the last 10 days",
   "PhysioRoom: nothing published in the last 10 days",
   "CBS Sports Soccer: nothing published in the last 10 days",
   "The Hard Tackle: nothing published in the last 10 days"
@@ -204,7 +205,7 @@
   "De Cuyper": {
    "player": "De Cuyper",
    "club": "BHA",
-   "evidence_count": 17,
+   "evidence_count": 16,
    "source_count": 7,
    "latest_evidence": "2026-12-11T13:18:28+00:00",
    "official_source_found": true,
@@ -268,15 +269,6 @@
      "excerpt": "Five-time top 1k finisher Tom Freeman answers your questions The post Best midfielders, Konsa + is it too late to buy De Cuyper? FPL Q&A appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
-     "title": "How to watch Belgium vs Italy: Free Live Stream & TV Channels for crucial Nations League clash",
-     "url": "https://www.fourfourtwo.com/competition/watch-belgium-vs-italy-nations-league-2026-27-free",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-15T16:45:00+00:00",
-     "matched_on": "de cuyper",
-     "kind": "team news",
-     "excerpt": "Watch Belgium vs Italy for free from anywhere in the world as third and first meet in Group A1 of the Nations League . Read on as FourFourTwo brings you all the live stream details and TV channels wherever you are in the world. Belgium vs Italy: key information Kick-Off Time: 7:45pm GMT / 2:45pm ET / 6:45am AEDT (Mon) Free Stream: RTL Play (Belgium) / RaiPlay (Italy) TV Channels: Prime Video (UK) "
-    },
-    {
      "title": "PSG eye Brighton left-back Maxim De Cuyper as cover for Nuno Mendes",
      "url": "https://www.sportsmole.co.uk/football/psg/transfer-talk/news/liverpool-and-arsenal-face-psg-competition-for-brighton-defender_609644.html",
      "source": "Sports Mole",
@@ -338,13 +330,22 @@
      "matched_on": "de cuyper",
      "kind": "general",
      "excerpt": "🎬 Post-match | Hurzeler & Verbruggen | AFC Bournemouth v Brighton"
+    },
+    {
+     "title": "Post-match | Hurzeler & De Cuyper | Brighton v Newcastle",
+     "url": "https://www.brightonandhovealbion.com/media-video/post-match-or-hurzeler-verbruggen-and-ayari-or-brighton-v-newcastle-november-2026",
+     "source": "Brighton & Hove Albion",
+     "published": "2026-11-29T16:15:00+00:00",
+     "matched_on": "de cuyper",
+     "kind": "general",
+     "excerpt": "🎬 Post-match | Hurzeler & De Cuyper | Brighton v Newcastle"
     }
    ]
   },
   "Kayode": {
    "player": "Kayode",
    "club": "BRE",
-   "evidence_count": 7,
+   "evidence_count": 6,
    "source_count": 5,
    "latest_evidence": "2026-12-12T06:47:40+00:00",
    "official_source_found": true,
@@ -358,7 +359,6 @@
    "dimensions_covered": [
     "fixtures",
     "injury",
-    "match report",
     "statistics",
     "tactics",
     "team news",
@@ -376,15 +376,6 @@
      "matched_on": "kayode",
      "kind": "team news",
      "excerpt": "Watch Brentford vs Everton for free in the Premier League from anywhere in the world as Monday Night Football takes us to West London. Brentford vs Everton: Live Streams & TV Channels Match Detail Information Kick-off Time 8:00pm GMT / 3:00pm ET / 7:00am AEDT (Tue) Free Stream Idman TV (Azerbaijan) / USA Network via YouTube TV's 10-day free trial (US) TV & Streaming Sky Sports (UK) / Stan Sport (A"
-    },
-    {
-     "title": "How to watch Belgium vs Italy: Free Live Stream & TV Channels for crucial Nations League clash",
-     "url": "https://www.fourfourtwo.com/competition/watch-belgium-vs-italy-nations-league-2026-27-free",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-15T16:45:00+00:00",
-     "matched_on": "kayode",
-     "kind": "team news",
-     "excerpt": "Watch Belgium vs Italy for free from anywhere in the world as third and first meet in Group A1 of the Nations League . Read on as FourFourTwo brings you all the live stream details and TV channels wherever you are in the world. Belgium vs Italy: key information Kick-Off Time: 7:45pm GMT / 2:45pm ET / 6:45am AEDT (Mon) Free Stream: RTL Play (Belgium) / RaiPlay (Italy) TV Channels: Prime Video (UK) "
     },
     {
      "title": "Chargers kayode awosika sidelined for week 3",
@@ -569,7 +560,7 @@
    "club": "BHA",
    "evidence_count": 6,
    "source_count": 5,
-   "latest_evidence": "2026-12-11T19:53:00+00:00",
+   "latest_evidence": "2026-12-13T17:12:55+01:00",
    "official_source_found": true,
    "fpl_source_found": false,
    "team_news_found": true,
@@ -583,6 +574,7 @@
     "fpl advice",
     "injury",
     "match report",
+    "set pieces",
     "statistics",
     "tactics",
     "team news",
@@ -592,6 +584,33 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "Brighton reignite bid for top-four finish after battling victory against Everton",
+     "url": "https://www.soccerway.com/news/brighton-everton-match-report-premier-league-december-13-2026/rVtqiJxp/",
+     "source": "Soccerway",
+     "published": "2026-12-13T17:12:55+01:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": ""
+    },
+    {
+     "title": "Everton Consigned To Defeat At Brighton Despite Late Onslaught",
+     "url": "https://www.evertonfc.com/news/2026/december/13/report-brighton-everton/",
+     "source": "Everton",
+     "published": "2026-12-13T15:55:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Tyler Dibling's first Everton goal proved not to be enough as the Blues fell to a 2-1 defeat at Brighton & Hove Albion. Pascal Gross opened the scoring midway through the first period, before Charalampos Kostoulas doubled the Seagulls' advantage after half-time. But, following an impactful triple substitution involving Harrison Armstrong, Tyrique George and Charly Alcaraz, the Toffees hit back thr"
+    },
+    {
+     "title": "Everton Team News Confirmed For Brighton Clash",
+     "url": "https://www.evertonfc.com/news/2026/december/13/everton-team-news-confirmed-for-brighton-clash/",
+     "source": "Everton",
+     "published": "2026-12-13T12:45:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "James Tarkowski returns to Everton's starting line-up for Sunday's clash with Brighton & Hove Albion at the American Express Stadium (2pm GMT kick-off). Blues captain Tarkowski replaces Michael Keane in defence, as boss David Moyes names an otherwise unchanged side from the one that started the 2-2 draw with Fulham last weekend. Jarrad Branthwaite partners Tarkowski in central defence, while Merli"
+    },
     {
      "title": "Brighton & Hove Albion vs Everton - prediction, team news, lineups",
      "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/preview/brighton-vs-everton-prediction-team-news-lineups_611047.html",
@@ -611,33 +630,6 @@
      "excerpt": "All the team news and predictions ahead of the Premier League clash between Brighton and Everton."
     },
     {
-     "title": "Everton Team News Revealed For Brighton Trip",
-     "url": "https://www.evertonfc.com/news/2026/december/11/everton-team-news-revealed-for-brighton-trip/",
-     "source": "Everton",
-     "published": "2026-12-11T13:39:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "James Tarkowski is available for Everton's trip to Brighton & Hove Albion. The Blues' captain has completed a three-match suspension after being sent off against Brentford last month, and is expected to return to David Moyes' matchday squad for Sunday's clash at the American Express Stadium. Christian Nørgaard is a long-term absentee for the Toffees, having undergone Achilles surgery earlier this "
-    },
-    {
-     "title": "Watch Moyes' Pre-Brighton Press Conference (1.30pm GMT)",
-     "url": "https://www.evertonfc.com/news/2026/december/11/watch-moyes--pre-brighton-press-conference--1-30pm-gmt-/",
-     "source": "Everton",
-     "published": "2026-12-11T10:11:44+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "David Moyes will preview Sunday’s away fixture against Brighton & Hove Albion in a pre-match press conference at Finch Farm on Friday (1.30pm GMT). The Blues boss will discuss his reflections from a 2-2 draw with Fulham last time out, the latest Everton team news, as well as what he expects from Fabian Hürzeler's high-flying side. Watch the full press conference via the player below, or click here"
-    },
-    {
-     "title": "GLASNER PRAISES DEFENCE AFTER DRAW WITH BRIGHTON",
-     "url": "https://www.nottinghamforest.co.uk/news/2026/december/05/glasner-praises-defence-after-draw-with-brighton/",
-     "source": "Nottingham Forest",
-     "published": "2026-12-05T21:32:56+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Boss assesses Brighton result Forest pick up point against Seagulls Glasner singles defence out for praise Oliver Glasner believed one goal would have been enough to separate Nottingham Forest and Brighton & Hove Albion after the goalless draw between the pair at the City Ground. Both sides created chances to take the three points on an afternoon when the tactics were played out to full effect on "
-    },
-    {
      "title": "FPL’s template is 32 points short over the next five Gameweeks. Here’s where it leaks",
      "url": "https://www.fiso.co.uk/fpls-template-is-32-points-short-over-the-next-five-gameweeks-heres-where-it-leaks/",
      "source": "FISO",
@@ -651,7 +643,7 @@
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 50,
+   "evidence_count": 49,
    "source_count": 13,
    "latest_evidence": "2026-12-12T23:47:28+00:00",
    "official_source_found": true,
@@ -1211,9 +1203,9 @@
   "Thiago": {
    "player": "Thiago",
    "club": "BRE",
-   "evidence_count": 16,
+   "evidence_count": 17,
    "source_count": 10,
-   "latest_evidence": "2026-12-11T08:52:57+01:00",
+   "latest_evidence": "2026-12-14T05:00:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1238,6 +1230,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Why Ajer missed out, Thiago sitters + lucky Bees?",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/14/fpl-notes-why-ajer-missed-out-thiago-sitters-lucky-bees",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-14T05:00:00+00:00",
+     "matched_on": "thiago",
+     "kind": "team news",
+     "excerpt": "Fantasy notes from Fulham 0-2 Brentford The post FPL notes: Why Ajer missed out, Thiago sitters + lucky Bees? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Jackson to Thiago? Is it time to buy Sunderland players? FPL Q&A",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/10/jackson-to-thiago-is-it-time-to-buy-sunderland-players-fpl-qa",
@@ -1336,24 +1337,15 @@
      "matched_on": "thiago",
      "kind": "general",
      "excerpt": ""
-    },
-    {
-     "title": "Brentford 1-1 Manchester City: Returning Thiago on target as Maresca’s men miss chance to narrow Arsenal lead",
-     "url": "https://www.101greatgoals.com/football/premier-league/brentford-1-1-manchester-city-returning-thiago-on-target-as-marescas-men-miss-chance-to-narrow-arsenal-lead/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-05T21:55:40+00:00",
-     "matched_on": "thiago",
-     "kind": "general",
-     "excerpt": "A stroke of fortune for Brentford denied Man City a huge win."
     }
    ]
   },
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 100,
+   "evidence_count": 97,
    "source_count": 19,
-   "latest_evidence": "2026-12-13T12:20:00+00:00",
+   "latest_evidence": "2026-12-13T20:34:47+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1716,9 +1708,9 @@
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 37,
+   "evidence_count": 38,
    "source_count": 12,
-   "latest_evidence": "2026-12-13T12:45:00+00:00",
+   "latest_evidence": "2026-12-14T08:30:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1743,6 +1735,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Barry injury, Gross strikes + Vuskovic ends DefCon drought",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/14/fpl-notes-barry-injury-gross-strikes-vuskovic-ends-defcon-drought",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-14T08:30:00+00:00",
+     "matched_on": "barry",
+     "kind": "team news",
+     "excerpt": "What we learned from the Amex as Brighton end the December hoodoo The post FPL notes: Barry injury, Gross strikes + Vuskovic ends DefCon drought appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Everton Team News Confirmed For Brighton Clash",
      "url": "https://www.evertonfc.com/news/2026/december/13/everton-team-news-confirmed-for-brighton-clash/",
@@ -1841,22 +1842,13 @@
      "matched_on": "barry",
      "kind": "team news",
      "excerpt": "Jack Grealish, Tyler Dibling, Hayden Hackney and Michael Keane come into the starting XI as David Moyes makes four changes for the 249th Merseyside derby. With James Tarkowski serving the first of a three-match ban following his red card at Brentford on Monday night, Keane comes into central defence alongside Jarrad Branthwaite, flanked by full-backs Jake O'Brien and Vitalii Mykolenko, as keeper J"
-    },
-    {
-     "title": "Watch Everton vs Liverpool: FREE streams and TV channels",
-     "url": "https://www.fourfourtwo.com/competition/watch-everton-vs-liverpool-premier-league-2026-27-free",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-29T09:00:00+00:00",
-     "matched_on": "barry",
-     "kind": "team news",
-     "excerpt": "Watch Everton vs Liverpool for free from anywhere, as the city rivals contest the 249th Merseyside Derby in their first meeting of the Premier League season. The Toffees head into the derby on the back of a disappointing 4-0 defeat at Brentford on Monday night — far from ideal preparation for their rivals’ visit to Hill Dickinson Stadium. The team news offers a few intriguing developments, with bo"
     }
    ]
   },
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 28,
+   "evidence_count": 27,
    "source_count": 8,
    "latest_evidence": "2026-12-13T13:30:00+00:00",
    "official_source_found": true,
