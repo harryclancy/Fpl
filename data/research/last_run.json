@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 16,
- "ran_at": "2026-12-14T10:48:58+00:00",
- "seconds": 158.6,
+ "ran_at": "2026-12-15T08:43:30+00:00",
+ "seconds": 143.1,
  "sources_attempted": 78,
- "sources_readable": 55,
- "candidates_discovered": 635,
- "substantive_items": 287,
- "duplicates_removed": 19,
- "deeply_analysed": 79,
- "deep_read_failed": 11,
- "corpus_size": 17532,
+ "sources_readable": 57,
+ "candidates_discovered": 716,
+ "substantive_items": 322,
+ "duplicates_removed": 20,
+ "deeply_analysed": 68,
+ "deep_read_failed": 22,
+ "corpus_size": 17452,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "55/78 sources returned 287 articles"
+    "57/78 sources returned 322 articles"
    ]
   },
   "blackout": {
@@ -43,10 +43,8 @@
   "FPL Captain: nothing published in the last 10 days",
   "FPL Central: nothing published in the last 10 days",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
-  "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
   "Premier Fantasy Tools: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
-  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
   "FPL Rotation Planner: nothing published in the last 10 days",
@@ -205,7 +203,7 @@
   "De Cuyper": {
    "player": "De Cuyper",
    "club": "BHA",
-   "evidence_count": 16,
+   "evidence_count": 15,
    "source_count": 7,
    "latest_evidence": "2026-12-11T13:18:28+00:00",
    "official_source_found": true,
@@ -427,9 +425,9 @@
   "Van Hecke": {
    "player": "Van Hecke",
    "club": "TOT",
-   "evidence_count": 11,
+   "evidence_count": 12,
    "source_count": 6,
-   "latest_evidence": "2026-12-12T16:00:00+00:00",
+   "latest_evidence": "2026-12-14T19:15:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -454,6 +452,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Hull v Spurs team news: Van Hecke misses out",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/14/hull-v-spurs-team-news-van-hecke-misses-out",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-14T19:15:00+00:00",
+     "matched_on": "van hecke",
+     "kind": "team news",
+     "excerpt": "Two changes apiece on Humberside The post Hull v Spurs team news: Van Hecke misses out appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "MGW, van Hecke, Calafiori, Mbeumo: Buy, keep or sell in Gameweek 13?",
      "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/gibbs-white-van-hecke-calafiori-barnes-buy-keep-or-sell-in-gameweek-13",
@@ -783,7 +790,7 @@
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 61,
+   "evidence_count": 60,
    "source_count": 15,
    "latest_evidence": "2026-12-13T16:31:10+00:00",
    "official_source_found": true,
@@ -1484,8 +1491,8 @@
    "player": "Dubravka",
    "club": "TOT",
    "evidence_count": 6,
-   "source_count": 5,
-   "latest_evidence": "2026-12-12T02:54:40+00:00",
+   "source_count": 6,
+   "latest_evidence": "2026-12-14T10:30:42+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1498,8 +1505,8 @@
     "fixtures",
     "fpl advice",
     "injury",
+    "match report",
     "press conference",
-    "set pieces",
     "statistics",
     "tactics",
     "team news",
@@ -1519,6 +1526,33 @@
      "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
     },
     {
+     "title": "Hull vs Tottenham prediction: The Tigers to maintain their unbeaten home record",
+     "url": "https://www.football365.com/match-preview/hull-vs-tottenham-prediction-the-tigers-to-maintain-their-unbeaten-home-record",
+     "source": "Football365",
+     "published": "2026-12-14T10:30:42+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Hull and Tottenham."
+    },
+    {
+     "title": "Hull City v Tottenham: Preview, expected line-ups, stats and where to watch",
+     "url": "https://www.101greatgoals.com/match-previews/hull-city-v-tottenham-preview-expected-line-ups-stats-and-where-to-watch/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-12-13T21:36:21+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Hull welcome Tottenham on Monday Night Football. Read our in-depth preview here."
+    },
+    {
+     "title": "Hull vs. Tottenham injury, suspension list, predicted XIs",
+     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/team-news/hull-vs-spurs-injury-suspension-list-predicted-xis_611080.html",
+     "source": "Sports Mole",
+     "published": "2026-12-13T20:00:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole rounds up all of the latest injury and suspension news before Monday's Premier League match between Hull City and Tottenham Hotspur"
+    },
+    {
      "title": "What happened to De’Aaron Fox? Live injury updates for Spurs vs. Celtics on Friday 12/11/26",
      "url": "https://dknetwork.draftkings.com/2026/12/11/what-happened-to-deaaron-fox-live-injury-updates-for-spurs-vs-celtics-on-friday-12-11-26/",
      "source": "DraftKings Network Soccer",
@@ -1535,33 +1569,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Team form, absentees and our predicted XIs The post Hull v Tottenham predicted line-ups + FPL team news appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Tottenham injury, suspension list and return dates vs. Hull: Mykhaylo Mudryk, Savio, Xavi Simons latest",
-     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/mudryk-simons-savio-updates-spurs-injury-suspension-list-vs-hull_610990.html",
-     "source": "Sports Mole",
-     "published": "2026-12-11T11:49:04+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole rounds up all of Tottenham Hotspur's latest injury and suspension news ahead of Monday's Premier League clash with Hull City."
-    },
-    {
-     "title": "Hull City vs Tottenham Prediction, Predicted Lineups & Team News",
-     "url": "https://www.rotowire.com/soccer/article/hull-city-vs-tottenham-prediction-predicted-lineups-team-news-150959",
-     "source": "RotoWire Soccer",
-     "published": "2026-12-11T07:03:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": ""
-    },
-    {
-     "title": "Fantasy Basketball Picks: Top DraftKings NBA DFS Showdown Strategy for Spurs vs. Celtics NBA Cup Final on 12/11/26",
-     "url": "https://dknetwork.draftkings.com/2026/12/10/fantasy-basketball-picks-top-draftkings-nba-dfs-showdown-strategy-for-spurs-vs-celtics-nba-cup-final-on-12-11-26-2/",
-     "source": "DraftKings Network Soccer",
-     "published": "2026-12-11T03:04:22+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Stan Son gives his top NBA DFS lineup advice for Friday's NBA Showdown contest on DraftKings between the Spurs and Celtics. The post Fantasy Basketball Picks: Top DraftKings NBA DFS Showdown Strategy for Spurs vs. Celtics NBA Cup Final on 12/11/26 appeared first on DraftKings Network ."
     }
    ]
   },
