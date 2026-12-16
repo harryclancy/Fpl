@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 16,
- "ran_at": "2026-12-16T16:01:30+00:00",
- "seconds": 126.8,
+ "ran_at": "2026-12-16T23:27:16+00:00",
+ "seconds": 113.7,
  "sources_attempted": 78,
  "sources_readable": 57,
- "candidates_discovered": 671,
- "substantive_items": 284,
- "duplicates_removed": 21,
- "deeply_analysed": 76,
- "deep_read_failed": 14,
- "corpus_size": 17380,
+ "candidates_discovered": 625,
+ "substantive_items": 231,
+ "duplicates_removed": 23,
+ "deeply_analysed": 82,
+ "deep_read_failed": 8,
+ "corpus_size": 17420,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "57/78 sources returned 284 articles"
+    "57/78 sources returned 231 articles"
    ]
   },
   "blackout": {
@@ -63,7 +63,7 @@
   "Raya": {
    "player": "Raya",
    "club": "ARS",
-   "evidence_count": 41,
+   "evidence_count": 40,
    "source_count": 13,
    "latest_evidence": "2026-12-11T13:18:28+00:00",
    "official_source_found": false,
@@ -845,9 +845,9 @@
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 58,
-   "source_count": 15,
-   "latest_evidence": "2026-12-13T16:31:10+00:00",
+   "evidence_count": 56,
+   "source_count": 14,
+   "latest_evidence": "2026-12-16T16:33:04-05:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -872,6 +872,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Jahmyr Gibbs listed as limited on Wednesday injury report",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-listed-as-limited-on-wednesday-injury-report",
+     "source": "NBC Sports Rotoworld PL",
+     "published": "2026-12-16T16:33:04-05:00",
+     "matched_on": "gibbs",
+     "kind": "team news",
+     "excerpt": ""
+    },
     {
      "title": "TEAM NEWS | DELAP RETURNS AT SUNDERLAND",
      "url": "https://www.nottinghamforest.co.uk/news/2026/december/13/team-news---delap-returns-at-sunderland/",
@@ -970,15 +979,6 @@
      "matched_on": "gibbs white",
      "kind": "team news",
      "excerpt": "Fantasy Football Scout brings you hints, tips and advice during the 2026/27 Fantasy Premier League (FPL) season, using their expertise to provide advice and Gameweek tips which should prove useful in ensuring you win your mini-leagues. Best of the Reds Forest’s Gameweek 13 goal came from a superb long-distance effort from Ryan Yates (£4.3m), ably assisted by Morgan Gibbs-White (£7.9m). The pair re"
-    },
-    {
-     "title": "TEAM NEWS | DIOMANDE STARTS AGAINST HULL",
-     "url": "https://www.nottinghamforest.co.uk/news/2026/december/02/team-news---diomande-starts-against-hull/",
-     "source": "Nottingham Forest",
-     "published": "2026-12-02T18:15:00+00:00",
-     "matched_on": "gibbs white",
-     "kind": "team news",
-     "excerpt": "Forest XI confirmed for Hull City clash One change from win against Chelsea Diomande returns to the team Nottingham Forest’s starting XI for the Reds’ Premier League fixture away at Hull City has been announced. Oliver Glasner has made one change to the side that claimed three Premier League points against Chelsea last time out at the City Ground. Ousmane Diomande replaces Nikola Milenković, with "
     }
    ]
   },
@@ -1210,7 +1210,7 @@
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 92,
+   "evidence_count": 89,
    "source_count": 19,
    "latest_evidence": "2026-12-15T18:49:00+00:00",
    "official_source_found": true,
@@ -1491,22 +1491,24 @@
    "player": "Dubravka",
    "club": "TOT",
    "evidence_count": 6,
-   "source_count": 4,
-   "latest_evidence": "2026-12-15T16:50:42+00:00",
+   "source_count": 3,
+   "latest_evidence": "2026-12-16T14:51:00+00:00",
    "official_source_found": true,
-   "fpl_source_found": true,
+   "fpl_source_found": false,
    "team_news_found": true,
    "starting_status_assessed": true,
    "injury_status_assessed": true,
    "transfer_status_assessed": true,
-   "role_assessed": false,
+   "role_assessed": true,
    "fixtures_assessed": true,
    "dimensions_covered": [
     "fixtures",
+    "fpl advice",
     "injury",
-    "match report",
     "press conference",
+    "set pieces",
     "statistics",
+    "tactics",
     "team news",
     "transfer"
    ],
@@ -1522,6 +1524,33 @@
      "matched_on": "dubravka",
      "kind": "team news",
      "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
+    },
+    {
+     "title": "Tottenham injury, suspension list and return dates vs. Liverpool: Sandro Tonali, Savio, Xavi Simons latest",
+     "url": "https://www.sportsmole.co.uk/football/spurs/top-four-race/injuries-and-suspensions/tonali-simons-savio-updates-spurs-injury-suspension-list-vs-liverpool_611299.html",
+     "source": "Sports Mole",
+     "published": "2026-12-16T14:51:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Tottenham Hotspur will again be missing a number of first-team players for Saturday's Premier League clash with Liverpool, but Sandro Tonali could return. Sports Mole rounds up Spurs' injury and suspension news."
+    },
+    {
+     "title": "San Antonio Spurs vs. Toronto Raptors: Player props, injury report and prediction | NBA",
+     "url": "https://www.sportsmole.co.uk/basketball/toronto-raptors/preview/san-antonio-spurs-vs-toronto-raptors-player-props-injury-report-and-prediction--nba_611285.html",
+     "source": "Sports Mole",
+     "published": "2026-12-16T10:53:05+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Spurs vs. Raptors preview with injury report, player props and a score prediction as San Antonio visit Toronto on a back-to-back on Thursday."
+    },
+    {
+     "title": "Liverpool vs Tottenham Prediction, Predicted Lineups & Team News",
+     "url": "https://www.rotowire.com/soccer/article/liverpool-vs-tottenham-prediction-predicted-lineups-team-news-151842",
+     "source": "RotoWire Soccer",
+     "published": "2026-12-16T06:03:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": ""
     },
     {
      "title": "Oli McBurnie injury: Games Hull City star could miss as new details emerge after Spurs heroics",
@@ -1540,33 +1569,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Roberto De Zerbi has challenged Mateus Fernandes to improve after the £85m Tottenham Hotspur midfielder was left out of the starting XI again."
-    },
-    {
-     "title": "Tottenham injury news: Roberto De Zerbi confirms early double fitness boost for Liverpool clash",
-     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-confirms-early-double-fitness-boost-for-liverpool-clash_611217.html",
-     "source": "Sports Mole",
-     "published": "2026-12-15T00:47:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Tottenham Hotspur manager Roberto De Zerbi confirms an early double fitness boost ahead of Saturday's Premier League clash with Liverpool."
-    },
-    {
-     "title": "Hull City 2-0 Tottenham Hotspur",
-     "url": "https://www.wearehullcity.co.uk/news/2026/december/14/hull-city-2-0-tottenham-hotspur/",
-     "source": "Hull City",
-     "published": "2026-12-14T22:01:03+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Fixtures Hull City Vs. Tottenham Hotspur - Mon, Dec 14 2026, 20:00 Hull City made it four wins from the last five games, and moved up to sixth place in the Premier League table, with a 2-0 victory over Tottenham Hotspur at the MKM Stadium on Monday night. Both goals came in the first half of the first half, as Spurs goalkeeper Antonin Kinsky turned a Matt Crooks effort into his own net before Oli "
-    },
-    {
-     "title": "Hull vs Tottenham live: Confirmed teams and full line ups",
-     "url": "https://www.101greatgoals.com/football/premier-league/hull-vs-tottenham-live-teams-line-ups-team-news-where-to-watch-tv-channel-online-stream/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-14T20:18:11+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Confirmed teams from Hull vs Spurs in the Premier League"
     }
    ]
   },
@@ -1694,8 +1696,8 @@
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 37,
-   "source_count": 12,
+   "evidence_count": 36,
+   "source_count": 11,
    "latest_evidence": "2026-12-16T10:30:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
