@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 16,
- "ran_at": "2026-12-18T11:24:39+00:00",
- "seconds": 111.0,
+ "ran_at": "2026-12-18T21:11:26+00:00",
+ "seconds": 167.5,
  "sources_attempted": 78,
- "sources_readable": 57,
- "candidates_discovered": 599,
- "substantive_items": 204,
- "duplicates_removed": 19,
- "deeply_analysed": 84,
- "deep_read_failed": 6,
- "corpus_size": 17557,
+ "sources_readable": 55,
+ "candidates_discovered": 669,
+ "substantive_items": 294,
+ "duplicates_removed": 27,
+ "deeply_analysed": 74,
+ "deep_read_failed": 16,
+ "corpus_size": 17553,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "57/78 sources returned 204 articles"
+    "55/78 sources returned 294 articles"
    ]
   },
   "blackout": {
@@ -42,9 +42,11 @@
   "FPL Captain: nothing published in the last 10 days",
   "FPL Central: nothing published in the last 10 days",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
+  "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
   "Premier Fantasy Tools: nothing published in the last 10 days",
   "Draft Fantasy: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
+  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
   "FPL Rotation Planner: nothing published in the last 10 days",
@@ -285,7 +287,7 @@
   "De Cuyper": {
    "player": "De Cuyper",
    "club": "BHA",
-   "evidence_count": 14,
+   "evidence_count": 13,
    "source_count": 6,
    "latest_evidence": "2026-12-18T08:00:00+00:00",
    "official_source_found": true,
@@ -349,15 +351,6 @@
      "excerpt": "PSG are one of six top European clubs reportedly watching Brighton left-back Maxim De Cuyper as they consider cover for Nuno Mendes in January."
     },
     {
-     "title": "Buy, Hold or Sell: FPL expert reveals GW11 transfers cheat sheet amid controversial Chelsea verdict",
-     "url": "https://www.fourfourtwo.com/competition/buy-hold-or-sell-fpl-expert-reveals-gw11-transfers-cheat-sheet-amid-controversial-chelsea-verdict",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-20T07:00:00+00:00",
-     "matched_on": "de cuyper",
-     "kind": "transfer",
-     "excerpt": "After the international break, this is a transfer-heavy gameweek with players being bought and sold in bulk. Whether you're planning on wildcarding or making wholesale changes and taking the hit, this is essential reading for all FPL managers getting back into the fantasy football groove. Here is my verdict on the most popular names. Buy, Hold or Sell? - Defenders England and Newcastle's Lewis Hal"
-    },
-    {
      "title": "Brighton and Leeds double-up plus Chelsea star brought back in from the cold: The best FPL Free Hit XI for Gameweek 16",
      "url": "https://www.fourfourtwo.com/competition/brighton-and-leeds-double-up-plus-chelsea-star-brought-back-in-from-the-cold-the-best-fpl-free-hit-xi-for-gameweek-16",
      "source": "FourFourTwo FPL",
@@ -419,6 +412,15 @@
      "matched_on": "de cuyper",
      "kind": "general",
      "excerpt": "🎬 Post-match | Hurzeler & De Cuyper | Brighton v Newcastle"
+    },
+    {
+     "title": "Gallery: Albion score four against Craiova",
+     "url": "https://www.brightonandhovealbion.com/media-gallery/mft-galleries-albion-score-four-against-craiova",
+     "source": "Brighton & Hove Albion",
+     "published": "2026-11-26T20:35:00+00:00",
+     "matched_on": "de cuyper",
+     "kind": "general",
+     "excerpt": "Dominant Albion swept aside Craiova in the UEFA Conference League tie at the Amex on Thursday evening. Ibrahim Osman scored a brace, Maxim De Cuyper and Babis Kostoulas also found the net as Albion scored four without reply."
     }
    ]
   },
@@ -705,9 +707,9 @@
   "Wirtz": {
    "player": "Wirtz",
    "club": "LIV",
-   "evidence_count": 44,
+   "evidence_count": 45,
    "source_count": 12,
-   "latest_evidence": "2026-12-17T09:37:55+00:00",
+   "latest_evidence": "2026-12-18T11:45:43+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -732,6 +734,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Liverpool vs Tottenham prediction: Wirtz can help Reds outscore Spurs",
+     "url": "https://www.football365.com/match-preview/liverpool-vs-tottenham-prediction-wirtz-can-help-reds-outscore-spurs",
+     "source": "Football365",
+     "published": "2026-12-18T11:45:43+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Liverpool and Tottenham."
+    },
     {
      "title": "FPL notes: van Dijk injury latest, Wirtz unlucky + Isak poor again",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/fpl-notes-van-dijk-injury-latest-wirtz-unlucky-isak-poor-again",
@@ -830,24 +841,15 @@
      "matched_on": "wirtz",
      "kind": "team news",
      "excerpt": "Plus, United thrashed in nightmare start for Pochettino The post FPL notes: Gakpo injury, Wirtz in demand + Barcola nears ban appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "How to watch Liverpool vs Man Utd for FREE: Live stream details, TV channels, team news, kick-off time and predictions",
-     "url": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-man-utd-premier-league-2026-27-free",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-22T13:30:00+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "Watch Liverpool vs Man Utd for free from anywhere in the world as this week's Super Sunday clash takes place at Anfield. Manchester United welcome another new era as Mauricio Pochettino takes the reins. The Argentine is Michael Carrick's successor and currently finds the Red Devils in the Premier League's bottom three. Can Liverpool crash his English football homecoming, or will United get a much-"
     }
    ]
   },
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 57,
+   "evidence_count": 58,
    "source_count": 14,
-   "latest_evidence": "2026-12-17T16:54:16-05:00",
+   "latest_evidence": "2026-12-18T12:46:59-05:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1210,9 +1212,9 @@
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 89,
+   "evidence_count": 90,
    "source_count": 18,
-   "latest_evidence": "2026-12-18T10:35:29+00:00",
+   "latest_evidence": "2026-12-18T19:00:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1577,8 +1579,8 @@
    "player": "Van Hecke",
    "club": "TOT",
    "evidence_count": 10,
-   "source_count": 5,
-   "latest_evidence": "2026-12-15T12:00:00+00:00",
+   "source_count": 6,
+   "latest_evidence": "2026-12-18T17:07:39+01:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1599,7 +1601,7 @@
     "transfer"
    ],
    "strength": "strong",
-   "priority": "high",
+   "priority": "low",
    "researched": true,
    "items": [
     {
@@ -1666,13 +1668,13 @@
      "excerpt": "Tottenham Hotspur are resurgent in the Premier League – but that hasn't stopped one player's agent from linking his client with a move out of N17. FourFourTwo understands that Spurs don't expect to do very much business in the winter window, with the likes of Jan Paul van Hecke, Sandro Tonali, Mateus Fernandes, Savio and Omar Marmoush signed over the summer in a £400 million spree that saw Tottenh"
     },
     {
-     "title": "Buy, Hold or Sell: FPL expert reveals GW11 transfers cheat sheet amid controversial Chelsea verdict",
-     "url": "https://www.fourfourtwo.com/competition/buy-hold-or-sell-fpl-expert-reveals-gw11-transfers-cheat-sheet-amid-controversial-chelsea-verdict",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-20T07:00:00+00:00",
+     "title": "Van Hecke and Tonali ready for return against Liverpool, says Spurs coach De Zerbi",
+     "url": "https://www.soccerway.com/news/van-hecke-and-tonali-ready-for-return-against-liverpool-says-spurs-coach-de-zerbi/WdlXZCy8/",
+     "source": "Soccerway",
+     "published": "2026-12-18T17:07:39+01:00",
      "matched_on": "van hecke",
-     "kind": "transfer",
-     "excerpt": "After the international break, this is a transfer-heavy gameweek with players being bought and sold in bulk. Whether you're planning on wildcarding or making wholesale changes and taking the hit, this is essential reading for all FPL managers getting back into the fantasy football groove. Here is my verdict on the most popular names. Buy, Hold or Sell? - Defenders England and Newcastle's Lewis Hal"
+     "kind": "general",
+     "excerpt": ""
     },
     {
      "title": "Guaranteed minutes, set-piece takers and a strong defence: This is the best FPL Free Hit XI for Gameweek 15",
@@ -1697,9 +1699,9 @@
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 40,
+   "evidence_count": 43,
    "source_count": 12,
-   "latest_evidence": "2026-12-17T23:15:54+01:00",
+   "latest_evidence": "2026-12-18T17:05:46+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1724,6 +1726,24 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Munoz OOP, Isak rested + Barry brace",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/18/fpl-notes-munoz-oop-isak-rested-barry-brace",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-18T13:00:00+00:00",
+     "matched_on": "barry",
+     "kind": "team news",
+     "excerpt": "Notes from Wednesday and Thursday's cup ties The post FPL notes: Munoz OOP, Isak rested + Barry brace appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Everton Team News For Nottingham Forest Trip",
+     "url": "https://www.evertonfc.com/news/2026/december/18/everton-team-news-for-nottingham-forest-trip/",
+     "source": "Everton",
+     "published": "2026-12-18T12:20:00+00:00",
+     "matched_on": "barry",
+     "kind": "team news",
+     "excerpt": "Hayden Hackney faces a late fitness check but Jarrad Branthwaite is available for Everton's trip to Nottingham Forest on Sunday. The Blues head to the City Ground on the back of Thursday's impressive 4-0 win over Fleetwood Town, which set up a two-legged Carabao Cup semi-final with Manchester City. Christian Nørgaard is a longer-term absentee after undergoing surgery on an Achilles issue. Updating"
+    },
     {
      "title": "Everton's Line-Up Confirmed For Fleetwood Quarter-Final",
      "url": "https://www.evertonfc.com/news/2026/december/17/everton-s-line-up-confirmed-for-fleetwood-quarter-final/",
@@ -1813,31 +1833,13 @@
      "matched_on": "barry",
      "kind": "team news",
      "excerpt": "Merlin Röhl and Ainsley Maitland-Niles start as David Moyes makes two changes for Everton's Premier League encounter at Aston Villa (8.15pm GMT). With the clash in the West Midlands coming three days after the 1-1 Merseyside derby draw at Hill Dickinson Stadium on Sunday, Röhl returns to the right wing ahead of Tyler Dibling in an attack that sees former Villan Jack Grealish on the left flank, Kie"
-    },
-    {
-     "title": "Aston Villa vs Everton prediction: Jackson and Barry to score at Villa Park",
-     "url": "https://www.football365.com/match-preview/aston-villa-vs-everton-prediction-jackson-and-barry-to-score-at-villa-park",
-     "source": "Football365",
-     "published": "2026-12-01T22:36:09+00:00",
-     "matched_on": "barry",
-     "kind": "team news",
-     "excerpt": "All the team news and predictions ahead of the Premier League clash between Aston Villa and Everton."
-    },
-    {
-     "title": "FPL notes: Another Wirtz return + why Araujo was benched",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/29/fpl-notes-another-wirtz-return-why-araujo-was-benched",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-29T21:45:00+00:00",
-     "matched_on": "barry",
-     "kind": "team news",
-     "excerpt": "Plus, Barry + Isak quiet, Dewsbury-Hall superb The post FPL notes: Another Wirtz return + why Araujo was benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 21,
+   "evidence_count": 20,
    "source_count": 5,
    "latest_evidence": "2026-12-13T13:30:00+00:00",
    "official_source_found": false,
