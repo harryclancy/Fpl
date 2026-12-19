@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 16,
- "ran_at": "2026-12-19T02:16:04+00:00",
- "seconds": 133.5,
+ "ran_at": "2026-12-19T10:49:56+00:00",
+ "seconds": 116.8,
  "sources_attempted": 78,
- "sources_readable": 58,
- "candidates_discovered": 527,
- "substantive_items": 147,
- "duplicates_removed": 9,
- "deeply_analysed": 84,
- "deep_read_failed": 6,
- "corpus_size": 17541,
+ "sources_readable": 56,
+ "candidates_discovered": 521,
+ "substantive_items": 169,
+ "duplicates_removed": 19,
+ "deeply_analysed": 80,
+ "deep_read_failed": 10,
+ "corpus_size": 17551,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "58/78 sources returned 147 articles"
+    "56/78 sources returned 169 articles"
    ]
   },
   "blackout": {
@@ -37,8 +37,10 @@
   }
  },
  "failures": [
+  "Premier League Official Fantasy: HTTP 403 for https://www.premierleague.com/en/sitemap/global.xml",
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
+  "Fantasy Football Geek: HTTP 403 for https://www.fantasyfootballgeek.co.uk/post-sitemap1.xml",
   "FPL Captain: nothing published in the last 10 days",
   "FPL Central: nothing published in the last 10 days",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
@@ -53,7 +55,7 @@
   "Brentford: HTTP 404 for https://www.brentfordfc.com/en/sitemap.xml",
   "Ipswich Town: feed at https://itfc.co.uk/rss.xml parsed to zero entries",
   "Liverpool: sitemap at https://www.liverpoolfc.com/sitemap.xml?page=1 listed no pages",
-  "Tottenham Hotspur: nothing published in the last 10 days",
+  "Tottenham Hotspur: HTTP 401 for https://www.tottenhamhotspur.com/sitemap/news_3.xml",
   "Opta Analyst: HTTP 403 for https://theanalyst.com/feed/",
   "PhysioRoom: nothing published in the last 10 days",
   "CBS Sports Soccer: nothing published in the last 10 days"
@@ -984,7 +986,7 @@
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 48,
+   "evidence_count": 49,
    "source_count": 14,
    "latest_evidence": "2026-12-17T21:01:03+00:00",
    "official_source_found": true,
@@ -1126,7 +1128,7 @@
    "club": "BHA",
    "evidence_count": 6,
    "source_count": 5,
-   "latest_evidence": "2026-12-18T16:15:27+00:00",
+   "latest_evidence": "2026-12-18T21:42:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1150,6 +1152,15 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "Brighton & Hove Albion vs. Ipswich Town - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/top-four-race/preview/brighton-vs-ipswich-prediction-team-news-lineups_611498.html",
+     "source": "Sports Mole",
+     "published": "2026-12-18T21:42:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole previews Sunday's Premier League clash between Brighton & Hove Albion and Ipswich Town, including predictions, team news and possible lineups."
+    },
     {
      "title": "Brighton vs Ipswich prediction: Seagulls can rack up the goals against toiling visitors",
      "url": "https://www.football365.com/match-preview/brighton-vs-ipswich-prediction-seagulls-can-rack-up-the-goals-against-toiling-visitors",
@@ -1194,15 +1205,6 @@
      "matched_on": "BHA team news",
      "kind": "club team news",
      "excerpt": "Tyler Dibling's first Everton goal proved not to be enough as the Blues fell to a 2-1 defeat at Brighton & Hove Albion. Pascal Gross opened the scoring midway through the first period, before Charalampos Kostoulas doubled the Seagulls' advantage after half-time. But, following an impactful triple substitution involving Harrison Armstrong, Tyrique George and Charly Alcaraz, the Toffees hit back thr"
-    },
-    {
-     "title": "Everton Team News Confirmed For Brighton Clash",
-     "url": "https://www.evertonfc.com/news/2026/december/13/everton-team-news-confirmed-for-brighton-clash/",
-     "source": "Everton",
-     "published": "2026-12-13T12:45:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "James Tarkowski returns to Everton's starting line-up for Sunday's clash with Brighton & Hove Albion at the American Express Stadium (2pm GMT kick-off). Blues captain Tarkowski replaces Michael Keane in defence, as boss David Moyes names an otherwise unchanged side from the one that started the 2-2 draw with Fulham last weekend. Jarrad Branthwaite partners Tarkowski in central defence, while Merli"
     }
    ]
   },
@@ -1349,9 +1351,9 @@
   "Thiago": {
    "player": "Thiago",
    "club": "BRE",
-   "evidence_count": 19,
+   "evidence_count": 20,
    "source_count": 10,
-   "latest_evidence": "2026-12-18T06:29:04+00:00",
+   "latest_evidence": "2026-12-19T08:02:48+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
