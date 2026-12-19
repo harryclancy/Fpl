@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
- "gameweek": 16,
- "ran_at": "2026-12-19T10:49:56+00:00",
- "seconds": 116.8,
+ "gameweek": 17,
+ "ran_at": "2026-12-19T15:56:03+00:00",
+ "seconds": 115.7,
  "sources_attempted": 78,
- "sources_readable": 56,
- "candidates_discovered": 521,
- "substantive_items": 169,
- "duplicates_removed": 19,
- "deeply_analysed": 80,
- "deep_read_failed": 10,
- "corpus_size": 17551,
+ "sources_readable": 58,
+ "candidates_discovered": 578,
+ "substantive_items": 199,
+ "duplicates_removed": 12,
+ "deeply_analysed": 78,
+ "deep_read_failed": 12,
+ "corpus_size": 17568,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "56/78 sources returned 169 articles"
+    "58/78 sources returned 199 articles"
    ]
   },
   "blackout": {
@@ -37,10 +37,8 @@
   }
  },
  "failures": [
-  "Premier League Official Fantasy: HTTP 403 for https://www.premierleague.com/en/sitemap/global.xml",
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
-  "Fantasy Football Geek: HTTP 403 for https://www.fantasyfootballgeek.co.uk/post-sitemap1.xml",
   "FPL Captain: nothing published in the last 10 days",
   "FPL Central: nothing published in the last 10 days",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
@@ -55,7 +53,7 @@
   "Brentford: HTTP 404 for https://www.brentfordfc.com/en/sitemap.xml",
   "Ipswich Town: feed at https://itfc.co.uk/rss.xml parsed to zero entries",
   "Liverpool: sitemap at https://www.liverpoolfc.com/sitemap.xml?page=1 listed no pages",
-  "Tottenham Hotspur: HTTP 401 for https://www.tottenhamhotspur.com/sitemap/news_3.xml",
+  "Tottenham Hotspur: nothing published in the last 10 days",
   "Opta Analyst: HTTP 403 for https://theanalyst.com/feed/",
   "PhysioRoom: nothing published in the last 10 days",
   "CBS Sports Soccer: nothing published in the last 10 days"
@@ -64,7 +62,7 @@
   "Raya": {
    "player": "Raya",
    "club": "ARS",
-   "evidence_count": 40,
+   "evidence_count": 39,
    "source_count": 13,
    "latest_evidence": "2026-12-11T13:18:28+00:00",
    "official_source_found": false,
@@ -198,88 +196,6 @@
      "matched_on": "raya",
      "kind": "team news",
      "excerpt": "Five-time top 1k finisher Tom Freeman answers your questions The post Buy Bruno? Sell Raya? Bench Haaland? Best Free Hit XI? FPL Q&A appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    }
-   ]
-  },
-  "Kayode": {
-   "player": "Kayode",
-   "club": "BRE",
-   "evidence_count": 6,
-   "source_count": 5,
-   "latest_evidence": "2026-12-12T06:47:40+00:00",
-   "official_source_found": true,
-   "fpl_source_found": true,
-   "team_news_found": true,
-   "starting_status_assessed": true,
-   "injury_status_assessed": true,
-   "transfer_status_assessed": true,
-   "role_assessed": true,
-   "fixtures_assessed": true,
-   "dimensions_covered": [
-    "fixtures",
-    "injury",
-    "statistics",
-    "tactics",
-    "team news",
-    "transfer"
-   ],
-   "strength": "good",
-   "priority": "normal",
-   "researched": true,
-   "items": [
-    {
-     "title": "Watch Brentford vs Everton: FREE stream",
-     "url": "https://www.fourfourtwo.com/competition/watch-brentford-vs-everton-premier-league-2026-27-free",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-23T17:00:00+00:00",
-     "matched_on": "kayode",
-     "kind": "team news",
-     "excerpt": "Watch Brentford vs Everton for free in the Premier League from anywhere in the world as Monday Night Football takes us to West London. Brentford vs Everton: Live Streams & TV Channels Match Detail Information Kick-off Time 8:00pm GMT / 3:00pm ET / 7:00am AEDT (Tue) Free Stream Idman TV (Azerbaijan) / USA Network via YouTube TV's 10-day free trial (US) TV & Streaming Sky Sports (UK) / Stan Sport (A"
-    },
-    {
-     "title": "Chargers kayode awosika sidelined for week 3",
-     "url": "https://www.cbssports.com/fantasy/football/news/chargers-kayode-awosika-sidelined-for-week-3/",
-     "source": "CBS Sports Soccer",
-     "published": "",
-     "matched_on": "kayode",
-     "kind": "team news",
-     "excerpt": ""
-    },
-    {
-     "title": "First team confirmed team news brentford v chelsea premier league michael kayode mikkel damsgaard",
-     "url": "https://www.brentfordfc.com/en/news/article/first-team-confirmed-team-news-brentford-v-chelsea-premier-league-michael-kayode-mikkel-damsgaard-",
-     "source": "Brentford",
-     "published": "",
-     "matched_on": "kayode",
-     "kind": "team news",
-     "excerpt": ""
-    },
-    {
-     "title": "Liverpool transfer news: Reds 'battle' Man City for £50m Brentford defender",
-     "url": "https://www.sportsmole.co.uk/football/liverpool/transfer-talk/news/liverpool-man-city-battle-for-gbp50m-pl-defender_611060.html",
-     "source": "Sports Mole",
-     "published": "2026-12-12T06:47:40+00:00",
-     "matched_on": "kayode",
-     "kind": "transfer",
-     "excerpt": "Liverpool and Manchester City are reportedly in race to sign Brentford defender Michael Kayode in the January transfer window."
-    },
-    {
-     "title": "Liverpool: PL club decide on selling Reds their DREAM Frimpong replacement in January",
-     "url": "https://www.football365.com/news/liverpool-brentford-decision-kayode-sale-dream-frimpong-replacement",
-     "source": "Football365",
-     "published": "2026-12-11T15:17:36+00:00",
-     "matched_on": "kayode",
-     "kind": "transfer",
-     "excerpt": "Liverpool are exploring a possible move to sign Brentford right-back Michael Kayode but face competition from Man City, according to reports."
-    },
-    {
-     "title": "Chargers kayode awosika set to miss time",
-     "url": "https://www.cbssports.com/fantasy/football/news/chargers-kayode-awosika-set-to-miss-time/",
-     "source": "CBS Sports Soccer",
-     "published": "",
-     "matched_on": "kayode",
-     "kind": "general",
-     "excerpt": ""
     }
    ]
   },
@@ -423,6 +339,88 @@
     }
    ]
   },
+  "Kayode": {
+   "player": "Kayode",
+   "club": "BRE",
+   "evidence_count": 6,
+   "source_count": 5,
+   "latest_evidence": "2026-12-12T06:47:40+00:00",
+   "official_source_found": true,
+   "fpl_source_found": true,
+   "team_news_found": true,
+   "starting_status_assessed": true,
+   "injury_status_assessed": true,
+   "transfer_status_assessed": true,
+   "role_assessed": true,
+   "fixtures_assessed": true,
+   "dimensions_covered": [
+    "fixtures",
+    "injury",
+    "statistics",
+    "tactics",
+    "team news",
+    "transfer"
+   ],
+   "strength": "good",
+   "priority": "normal",
+   "researched": true,
+   "items": [
+    {
+     "title": "Watch Brentford vs Everton: FREE stream",
+     "url": "https://www.fourfourtwo.com/competition/watch-brentford-vs-everton-premier-league-2026-27-free",
+     "source": "FourFourTwo FPL",
+     "published": "2026-11-23T17:00:00+00:00",
+     "matched_on": "kayode",
+     "kind": "team news",
+     "excerpt": "Watch Brentford vs Everton for free in the Premier League from anywhere in the world as Monday Night Football takes us to West London. Brentford vs Everton: Live Streams & TV Channels Match Detail Information Kick-off Time 8:00pm GMT / 3:00pm ET / 7:00am AEDT (Tue) Free Stream Idman TV (Azerbaijan) / USA Network via YouTube TV's 10-day free trial (US) TV & Streaming Sky Sports (UK) / Stan Sport (A"
+    },
+    {
+     "title": "Chargers kayode awosika sidelined for week 3",
+     "url": "https://www.cbssports.com/fantasy/football/news/chargers-kayode-awosika-sidelined-for-week-3/",
+     "source": "CBS Sports Soccer",
+     "published": "",
+     "matched_on": "kayode",
+     "kind": "team news",
+     "excerpt": ""
+    },
+    {
+     "title": "First team confirmed team news brentford v chelsea premier league michael kayode mikkel damsgaard",
+     "url": "https://www.brentfordfc.com/en/news/article/first-team-confirmed-team-news-brentford-v-chelsea-premier-league-michael-kayode-mikkel-damsgaard-",
+     "source": "Brentford",
+     "published": "",
+     "matched_on": "kayode",
+     "kind": "team news",
+     "excerpt": ""
+    },
+    {
+     "title": "Liverpool transfer news: Reds 'battle' Man City for £50m Brentford defender",
+     "url": "https://www.sportsmole.co.uk/football/liverpool/transfer-talk/news/liverpool-man-city-battle-for-gbp50m-pl-defender_611060.html",
+     "source": "Sports Mole",
+     "published": "2026-12-12T06:47:40+00:00",
+     "matched_on": "kayode",
+     "kind": "transfer",
+     "excerpt": "Liverpool and Manchester City are reportedly in race to sign Brentford defender Michael Kayode in the January transfer window."
+    },
+    {
+     "title": "Liverpool: PL club decide on selling Reds their DREAM Frimpong replacement in January",
+     "url": "https://www.football365.com/news/liverpool-brentford-decision-kayode-sale-dream-frimpong-replacement",
+     "source": "Football365",
+     "published": "2026-12-11T15:17:36+00:00",
+     "matched_on": "kayode",
+     "kind": "transfer",
+     "excerpt": "Liverpool are exploring a possible move to sign Brentford right-back Michael Kayode but face competition from Man City, according to reports."
+    },
+    {
+     "title": "Chargers kayode awosika set to miss time",
+     "url": "https://www.cbssports.com/fantasy/football/news/chargers-kayode-awosika-set-to-miss-time/",
+     "source": "CBS Sports Soccer",
+     "published": "",
+     "matched_on": "kayode",
+     "kind": "general",
+     "excerpt": ""
+    }
+   ]
+  },
   "Muharemović": {
    "player": "Muharemović",
    "club": "LEE",
@@ -563,13 +561,13 @@
     }
    ]
   },
-  "Tavernier": {
-   "player": "Tavernier",
-   "club": "BOU",
-   "evidence_count": 17,
-   "source_count": 6,
-   "latest_evidence": "2026-12-16T15:01:36+00:00",
-   "official_source_found": true,
+  "Groß": {
+   "player": "Groß",
+   "club": "BHA",
+   "evidence_count": 6,
+   "source_count": 4,
+   "latest_evidence": "2026-12-19T03:43:08+00:00",
+   "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
    "starting_status_assessed": true,
@@ -589,397 +587,63 @@
     "team news",
     "transfer"
    ],
-   "strength": "strong",
-   "priority": "low",
+   "strength": "good",
+   "priority": "normal",
    "researched": true,
    "items": [
     {
-     "title": "Every player set to miss Premier League Boxing Day fixture if they pick up a yellow card this weekend",
-     "url": "https://www.fourfourtwo.com/team/every-player-set-to-miss-premier-league-boxing-day-fixture-if-they-pick-up-a-yellow-card-this-weekend",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-16T15:01:36+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "As many as 27 Premier League players knows that a single booking this weekend will rule them out of their club’s traditional Boxing Day clash. Under Premier League disciplinary rules, any player who accumulates five yellow cards across their team’s opening 19 league matches receives an automatic one-match suspension. With the festive schedule almost here, head coaches - and FPL managers - across t"
-    },
-    {
-     "title": "Team news: Cherries unchanged against Gunners",
-     "url": "https://www.afcb.co.uk/news/2026/december/13/team-news--v-arsenal/",
-     "source": "AFC Bournemouth",
-     "published": "2026-12-13T12:45:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "Head coach Marco Rose names an unchanged starting line-up for AFC Bournemouth’s Premier League encounter with Arsenal at Emirates Stadium today (2pm kick-off). Rose, who made nine changes for the UEFA Europa League game against Viktoria Plzeň on Thursday, reverts back to the team which started against Hull City eight days ago. The Cherries will be bidding to register an unprecedented hat-trick of "
-    },
-    {
-     "title": "FPL: Cherries Gameweek 15 Preview",
-     "url": "https://www.afcb.co.uk/news/2026/december/11/fpl--cherries-gameweek-15-preview-/",
-     "source": "AFC Bournemouth",
-     "published": "2026-12-11T15:29:23+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "AFC Bournemouth have teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026/27 Fantasy Premier League (FPL) season. Scout will be using their expertise to provide advice and gameweek tips which should prove useful in ensuring you win your mini-leagues. Best of the Cherries Marcus Tavernier (£7.0m) took a team-high five shots in Gameweek 14 as the Cherries pe"
-    },
-    {
-     "title": "Tigers end Cherries' record-breaking unbeaten run",
-     "url": "https://www.afcb.co.uk/news/2026/december/05/match-report-v-hull-city/",
-     "source": "AFC Bournemouth",
-     "published": "2026-12-05T16:55:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "AFC Bournemouth’s record-breaking 12-match unbeaten run came to an end when they suffered a 2-0 defeat at the hands of Premier League newcomers Hull City on Saturday. The Tigers, promoted after winning the Championship play-off last season, triumphed thanks to goals in either half from Lucas Gourna-Douath and substitute Mohamed Belloumi. Marco Rose’s team were thwarted by a string of fine saves fr"
-    },
-    {
-     "title": "3pm team news: Jackson + Tavernier start, Man Utd game delayed",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/05/3pm-team-news-jackson-starts-man-utd-game-delayed",
+     "title": "Brighton v Ipswich predicted line-ups + FPL team news",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/19/brighton-v-ipswich-predicted-line-ups-fpl-team-news",
      "source": "Fantasy Football Scout",
-     "published": "2026-12-05T14:30:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "There were four 3pm matches scheduled today - but one is in doubt The post 3pm team news: Jackson + Tavernier start, Man Utd game delayed appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+     "published": "2026-12-19T03:43:08+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Team form, absentees and our predicted XIs The post Brighton v Ipswich predicted line-ups + FPL team news appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
-     "title": "Team news: Great Scott reports for century duty",
-     "url": "https://www.afcb.co.uk/news/2026/december/05/team-news--great-scott-reports-for-century-duty/",
-     "source": "AFC Bournemouth",
-     "published": "2026-12-05T13:45:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "Alex Scott is set to make his 100th appearance for AFC Bournemouth in today’s Premier League encounter with Hull City at Vitality Stadium (3pm kick-off). Scott has shaken off a dead leg and keeps his place in the Cherries starting line-up as they lock horns with the Tigers for the first time since 2021/22 in the Championship. The Guernsey-born midfielder has been a cornerstone of the Cherries’ suc"
+     "title": "Brighton & Hove Albion vs. Ipswich Town - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/top-four-race/preview/brighton-vs-ipswich-prediction-team-news-lineups_611498.html",
+     "source": "Sports Mole",
+     "published": "2026-12-18T21:42:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole previews Sunday's Premier League clash between Brighton & Hove Albion and Ipswich Town, including predictions, team news and possible lineups."
     },
     {
-     "title": "FPL notes: De Cuyper nears ban + why Tavernier was benched",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-de-cuyper-nears-ban-why-tavernier-was-benched",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-03T01:55:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "The two south coast high fliers cancel each other out The post FPL notes: De Cuyper nears ban + why Tavernier was benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Weds team news: Isak + Vuskovic start, Konsa, Calafiori + Tavernier benched",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/02/weds-team-news-isak-vuskovic-start-konsa-calafiori-tavernier-benched",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-02T19:20:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "Eight Premier League matches take place tonight The post Weds team news: Isak + Vuskovic start, Konsa, Calafiori + Tavernier benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "AFC Bournemouth FPL Preview – Gameweek 13",
-     "url": "https://www.afcb.co.uk/news/2026/november/30/afc-bournemouth-fpl-preview---gameweek-13/",
-     "source": "AFC Bournemouth",
-     "published": "2026-11-30T15:44:31+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "AFC Bournemouth have teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026/27 Fantasy Premier League (FPL) season. Scout will be using their expertise to provide advice and gameweek tips which should prove useful in ensuring you win your mini-leagues. Best of the Cherries Marcus Tavernier (£6.8m) continued his fine form with his sixth league goal of the sea"
-    },
-    {
-     "title": "FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-tavernier-evanilson-again-kluivert-ban-kroupi-start",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-30T08:30:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "We pick out the biggest FPL talking points from Bournemouth’s 2-1 The post FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Match gallery: Pictures from win against Fulham",
-     "url": "https://www.afcb.co.uk/news/2026/november/29/match-gallery--pictures-from-win-against-fulham/",
-     "source": "AFC Bournemouth",
-     "published": "2026-11-29T17:30:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "Substitutes Alex Scott and Justin Kluivert combined to create a decisive goal which saw AFC Bournemouth extend to 11 games their club-record winning run on Sunday. Scott’s neat skills teed up Kluivert to convert the Cherries’ second-half winner in their 2-1 victory over Premier League counterparts Fulham on Sunday. Marcus Tavernier drew first blood when he netted his seventh goal of the season and"
-    },
-    {
-     "title": "Cherries subs combine to torpedo Fulham at Craven Cottage",
-     "url": "https://www.afcb.co.uk/news/2026/november/29/match-report-v-fulham/",
-     "source": "AFC Bournemouth",
-     "published": "2026-11-29T16:10:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "An inspired double substitution by Marco Rose paved the way for AFC Bournemouth to extend their club-record winning run to 11 games in all competitions thanks to a 2-1 victory over Fulham on Sunday. The Cherries head coach brought on Alex Scott and Justin Kluivert on the hour – the pair combining for the decisive goal just 107 seconds after replacing Ryan Christie and Junior Kroupi at Craven Cotta"
-    }
-   ]
-  },
-  "Wirtz": {
-   "player": "Wirtz",
-   "club": "LIV",
-   "evidence_count": 45,
-   "source_count": 12,
-   "latest_evidence": "2026-12-18T11:45:43+00:00",
-   "official_source_found": true,
-   "fpl_source_found": true,
-   "team_news_found": true,
-   "starting_status_assessed": true,
-   "injury_status_assessed": true,
-   "transfer_status_assessed": true,
-   "role_assessed": true,
-   "fixtures_assessed": true,
-   "dimensions_covered": [
-    "fixtures",
-    "fpl advice",
-    "injury",
-    "match report",
-    "press conference",
-    "set pieces",
-    "statistics",
-    "tactics",
-    "team news",
-    "transfer"
-   ],
-   "strength": "strong",
-   "priority": "low",
-   "researched": true,
-   "items": [
-    {
-     "title": "Liverpool vs Tottenham prediction: Wirtz can help Reds outscore Spurs",
-     "url": "https://www.football365.com/match-preview/liverpool-vs-tottenham-prediction-wirtz-can-help-reds-outscore-spurs",
+     "title": "Brighton vs Ipswich prediction: Seagulls can rack up the goals against toiling visitors",
+     "url": "https://www.football365.com/match-preview/brighton-vs-ipswich-prediction-seagulls-can-rack-up-the-goals-against-toiling-visitors",
      "source": "Football365",
-     "published": "2026-12-18T11:45:43+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "All the team news and predictions ahead of the Premier League clash between Liverpool and Tottenham."
+     "published": "2026-12-18T16:15:27+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Brighton and Ipswich."
     },
     {
-     "title": "FPL notes: van Dijk injury latest, Wirtz unlucky + Isak poor again",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/fpl-notes-van-dijk-injury-latest-wirtz-unlucky-isak-poor-again",
+     "title": "Brighton + Everton: Latest FPL team news ahead of Thursday’s ties",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/16/brighton-everton-latest-fpl-team-news-ahead-of-thursdays-ties",
      "source": "Fantasy Football Scout",
-     "published": "2026-12-12T22:55:00+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "Leeds' defence impress again in an Anfield stalemate The post FPL notes: van Dijk injury latest, Wirtz unlucky + Isak poor again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+     "published": "2026-12-16T22:25:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Brighton's Fabian Hurzeler and Everton's Alan Irvine faced the media on Wednesday The post Brighton + Everton: Latest FPL team news ahead of Thursday’s ties appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
-     "title": "Watch Chelsea vs Liverpool: FREE streams and TV channels",
-     "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-liverpool-premier-league-2026-27-free",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-05T09:30:00+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "Watch Chelsea vs Liverpool for free from anywhere, in a meeting of two clubs who left it late to beat Premier League strugglers in midweek. Blues manager Xabi Alonso was staring down the barrel of a fourth successive defeat on Wednesday night, only for Levi Colwill and Estevao to strike deep in stoppage time to snatch a 2-1 victory over rock-bottom Crystal Palace. Will it be a false dawn for the S"
+     "title": "Panathinaikos vs Brighton & Hove Albion - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html",
+     "source": "Sports Mole",
+     "published": "2026-12-15T18:15:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole previews Thursday's Conference League clash between Panathinaikos and Brighton & Hove Albion, including predictions, team news and possible lineups."
     },
     {
-     "title": "FPL notes: Another Wirtz haul, Isak defies rotation but leggy",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-another-wirtz-haul-isak-defies-rotation-but-leggy",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-03T19:00:00+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "Notes from Liverpool 2-1 Sunderland The post FPL notes: Another Wirtz haul, Isak defies rotation but leggy appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Watch Liverpool vs Sunderland for FREE: Live streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-sunderland-premier-league-2026-27-free",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-02T16:25:00+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "Watch Liverpool vs Sunderland in the Premier League for free from anywhere, with both teams looking to bounce back from disappointing results last Sunday. The Reds were held 1-1 by Everton in the Merseyside Derby as they missed the chance to move second in the table. Sunderland slumped to a 2-0 home defeat against Tottenham Hotspur, which kept them in the relegation zone ahead of the trip to Anfie"
-    },
-    {
-     "title": "Liverpool vs Sunderland prediction: Wirtz to star against depleted Black Cats",
-     "url": "https://www.football365.com/match-preview/liverpool-vs-sunderland-prediction-wirtz-to-star-against-depleted-black-cats",
-     "source": "Football365",
-     "published": "2026-11-30T21:26:46+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "All the team news and predictions ahead of the Premier League clash between Liverpool and Sunderland."
-    },
-    {
-     "title": "FPL notes: Another Wirtz return + why Araujo was benched",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/29/fpl-notes-another-wirtz-return-why-araujo-was-benched",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-29T21:45:00+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "Plus, Barry + Isak quiet, Dewsbury-Hall superb The post FPL notes: Another Wirtz return + why Araujo was benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Wirtz v Szoboszlai: Which Liverpool midfielder to buy in FPL?",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/27/wirtz-v-szoboszlai-which-liverpool-midfielder-to-buy-in-fpl",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-27T05:00:00+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "Liverpool have hit an excellent run of form with some great fixtures on the horizon The post Wirtz v Szoboszlai: Which Liverpool midfielder to buy in FPL? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Club Brugge vs Liverpool prediction: Reds to win with Florian Wirtz assist",
-     "url": "https://www.football365.com/match-preview/club-brugge-vs-liverpool-prediction-reds-to-win-with-florian-wirtz-assist",
-     "source": "Football365",
-     "published": "2026-11-24T11:40:17+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "We have all the team news, how to watch and prediction from Club Brugge v Liverpool."
-    },
-    {
-     "title": "Bayern Munich want £176m Liverpool duo as major question marks hang over £397m pair",
-     "url": "https://www.football365.com/news/liverpool-bayern-munich-ngumoha-wirtz-transfer-olise-musiala-sale",
-     "source": "Football365",
-     "published": "2026-11-24T11:29:27+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "Bayern Munich are interested in signing Liverpool duo Florian Wirtz and Rio Ngumoha as doubts emerge over Michael Olise and Jamal Musiala."
-    },
-    {
-     "title": "Wirtz, Cherki, Haaland, Palmer: Buy, keep or sell in Gameweek 12?",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-23T16:30:00+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "Five-time top 1k finisher Tom Freeman recommends who to buy, keep and sell The post Wirtz, Cherki, Haaland, Palmer: Buy, keep or sell in Gameweek 12? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "FPL notes: Gakpo injury, Wirtz in demand + Barcola nears ban",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-notes-gakpo-injury-wirtz-in-demand-barcola-nears-ban",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-23T01:15:00+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "Plus, United thrashed in nightmare start for Pochettino The post FPL notes: Gakpo injury, Wirtz in demand + Barcola nears ban appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    }
-   ]
-  },
-  "Gibbs-White": {
-   "player": "Gibbs-White",
-   "club": "NFO",
-   "evidence_count": 60,
-   "source_count": 14,
-   "latest_evidence": "2026-12-18T23:58:00+00:00",
-   "official_source_found": true,
-   "fpl_source_found": true,
-   "team_news_found": true,
-   "starting_status_assessed": true,
-   "injury_status_assessed": true,
-   "transfer_status_assessed": true,
-   "role_assessed": true,
-   "fixtures_assessed": true,
-   "dimensions_covered": [
-    "fixtures",
-    "fpl advice",
-    "injury",
-    "match report",
-    "press conference",
-    "set pieces",
-    "statistics",
-    "tactics",
-    "team news",
-    "transfer"
-   ],
-   "strength": "strong",
-   "priority": "low",
-   "researched": true,
-   "items": [
-    {
-     "title": "NFL Injury Report Friday Updates: Gibbs Returns, Bucky Officially Out",
-     "url": "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-gibbs-returns-bucky-officially-out-152389",
-     "source": "RotoWire Soccer",
-     "published": "2026-12-18T23:58:00+00:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
+     "title": "Brighton reignite bid for top-four finish after battling victory against Everton",
+     "url": "https://www.soccerway.com/news/brighton-everton-match-report-premier-league-december-13-2026/rVtqiJxp/",
+     "source": "Soccerway",
+     "published": "2026-12-13T17:12:55+01:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
      "excerpt": ""
-    },
-    {
-     "title": "Jahmyr Gibbs listed as limited on Wednesday injury report",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-listed-as-limited-on-wednesday-injury-report",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-12-16T16:33:04-05:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
-     "excerpt": ""
-    },
-    {
-     "title": "TEAM NEWS | DELAP RETURNS AT SUNDERLAND",
-     "url": "https://www.nottinghamforest.co.uk/news/2026/december/13/team-news---delap-returns-at-sunderland/",
-     "source": "Nottingham Forest",
-     "published": "2026-12-13T12:45:00+00:00",
-     "matched_on": "gibbs white",
-     "kind": "team news",
-     "excerpt": "Forest XI announced One change from Brighton result Listen live on Forest TV The Nottingham Forest side to take on Sunderland has been confirmed, with Oliver Glasner making one change from our draw with Brighton & Hove Albion. Liam Delap returns to the starting XI in place of Igor Jesus, who misses out on the matchday squad after suffering from illness this week. Otherwise, Forest are unchanged as"
-    },
-    {
-     "title": "NFL Week 14 Injury Report: Jahmyr Gibbs, D'Andre Swift, Brock Bowers questionable for Week 14",
-     "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-12-12T18:00:00-05:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
-     "excerpt": ""
-    },
-    {
-     "title": "NFL Injury Report Friday Updates: Gibbs Trending Up, Judkins Ruled Out",
-     "url": "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-week-14-151163",
-     "source": "RotoWire Soccer",
-     "published": "2026-12-12T00:15:00+00:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
-     "excerpt": ""
-    },
-    {
-     "title": "Sunderland vs Nottingham Forest prediction: Gibbs-White to hit heights at the Light",
-     "url": "https://www.football365.com/match-preview/sunderland-vs-nottingham-forest-prediction-gibbs-white-to-hit-heights-at-the-light",
-     "source": "Football365",
-     "published": "2026-12-11T20:43:50+00:00",
-     "matched_on": "gibbs white",
-     "kind": "team news",
-     "excerpt": "All the team news and predictions ahead of the Premier League clash between Sunderland and Nottingham Forest."
-    },
-    {
-     "title": "With Jahmyr Gibbs sidelined, Isiah Pacheco listed as full participant",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-jahmyr-gibbs-sidelined-isiah-pacheco-listed-as-full-participant",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-12-09T16:35:26-05:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
-     "excerpt": ""
-    },
-    {
-     "title": "Is Isiah Pacheco worth a stash heading into Week 14 with Jahmyr Gibbs injured?",
-     "url": "https://dknetwork.draftkings.com/2026/12/09/is-isiah-pacheco-worth-a-stash-heading-into-week-14-with-jahmyr-gibbs-injured/",
-     "source": "DraftKings Network Soccer",
-     "published": "2026-12-09T17:29:36+00:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
-     "excerpt": "Alex Hunter discusses the fantasy football value of Lions' RB Isiah Pacheco for Week 14 with Jahmyr Gibbs injured. The post Is Isiah Pacheco worth a stash heading into Week 14 with Jahmyr Gibbs injured? appeared first on DraftKings Network ."
-    },
-    {
-     "title": "Will Jahmyr Gibbs play in Week 14? Fantasy football injury update",
-     "url": "https://dknetwork.draftkings.com/2026/12/08/will-jahmyr-gibbs-play-in-week-14-fantasty-football-injury-update/",
-     "source": "DraftKings Network Soccer",
-     "published": "2026-12-09T00:50:21+00:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
-     "excerpt": "Charlie Cummings breaks down what we know about Lions running back Jahmyr Gibbs' injury and his fantasy starting status for Week 14. The post Will Jahmyr Gibbs play in Week 14? Fantasy football injury update appeared first on DraftKings Network ."
-    },
-    {
-     "title": "FPL notes: De Cuyper, Gross + Gibbs-White blank but threaten",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-de-cuyper-gross-gibbs-white-blank-but-threaten",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-07T18:00:00+00:00",
-     "matched_on": "gibbs white",
-     "kind": "team news",
-     "excerpt": "It's four games without a goal for Brighton - but a league-best nine clean sheets The post FPL notes: De Cuyper, Gross + Gibbs-White blank but threaten appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "What happened to Jahmyr Gibbs? Live injury updates for Lions vs. Falcons on Sunday 12/6/26",
-     "url": "https://dknetwork.draftkings.com/2026/12/06/what-happened-to-jahmyr-gibbs-live-injury-updates-for-lions-vs-falcons-on-sunday-12-6-26/",
-     "source": "DraftKings Network Soccer",
-     "published": "2026-12-06T20:56:34+00:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
-     "excerpt": "Alex Hunter provides the latest injury update for Lions' running back Jahmyr Gibbs on Sunday, December 6. The post What happened to Jahmyr Gibbs? Live injury updates for Lions vs. Falcons on Sunday 12/6/26 appeared first on DraftKings Network ."
-    },
-    {
-     "title": "TEAM NEWS | NDOYE COMES INTO THE SIDE AGAINST BRIGHTON",
-     "url": "https://www.nottinghamforest.co.uk/news/2026/december/05/team-news---ndoye-comes-into-the-side-against-brighton/",
-     "source": "Nottingham Forest",
-     "published": "2026-12-05T16:15:00+00:00",
-     "matched_on": "gibbs white",
-     "kind": "team news",
-     "excerpt": "Forest team confirmed One change from side that started against Hull Milenković returns to the squad The Nottingham Forest line-up shows one change for the visit of Brighton & Hove Albion, with Dan Ndoye taking the place of the suspended Liam Delap. Ryan Yates continues in the middle of the park after opening the scoring against Hull City in midweek, when the Forest skipper replaced James McAtee a"
     }
    ]
   },
@@ -1123,97 +787,12 @@
     }
    ]
   },
-  "Groß": {
-   "player": "Groß",
-   "club": "BHA",
-   "evidence_count": 6,
-   "source_count": 5,
-   "latest_evidence": "2026-12-18T21:42:00+00:00",
-   "official_source_found": true,
-   "fpl_source_found": true,
-   "team_news_found": true,
-   "starting_status_assessed": true,
-   "injury_status_assessed": true,
-   "transfer_status_assessed": true,
-   "role_assessed": true,
-   "fixtures_assessed": true,
-   "dimensions_covered": [
-    "fixtures",
-    "fpl advice",
-    "injury",
-    "match report",
-    "set pieces",
-    "statistics",
-    "tactics",
-    "team news",
-    "transfer"
-   ],
-   "strength": "good",
-   "priority": "normal",
-   "researched": true,
-   "items": [
-    {
-     "title": "Brighton & Hove Albion vs. Ipswich Town - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/top-four-race/preview/brighton-vs-ipswich-prediction-team-news-lineups_611498.html",
-     "source": "Sports Mole",
-     "published": "2026-12-18T21:42:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole previews Sunday's Premier League clash between Brighton & Hove Albion and Ipswich Town, including predictions, team news and possible lineups."
-    },
-    {
-     "title": "Brighton vs Ipswich prediction: Seagulls can rack up the goals against toiling visitors",
-     "url": "https://www.football365.com/match-preview/brighton-vs-ipswich-prediction-seagulls-can-rack-up-the-goals-against-toiling-visitors",
-     "source": "Football365",
-     "published": "2026-12-18T16:15:27+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "All the team news and predictions ahead of the Premier League clash between Brighton and Ipswich."
-    },
-    {
-     "title": "Brighton + Everton: Latest FPL team news ahead of Thursday’s ties",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/16/brighton-everton-latest-fpl-team-news-ahead-of-thursdays-ties",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-16T22:25:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Brighton's Fabian Hurzeler and Everton's Alan Irvine faced the media on Wednesday The post Brighton + Everton: Latest FPL team news ahead of Thursday’s ties appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Panathinaikos vs Brighton & Hove Albion - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html",
-     "source": "Sports Mole",
-     "published": "2026-12-15T18:15:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole previews Thursday's Conference League clash between Panathinaikos and Brighton & Hove Albion, including predictions, team news and possible lineups."
-    },
-    {
-     "title": "Brighton reignite bid for top-four finish after battling victory against Everton",
-     "url": "https://www.soccerway.com/news/brighton-everton-match-report-premier-league-december-13-2026/rVtqiJxp/",
-     "source": "Soccerway",
-     "published": "2026-12-13T17:12:55+01:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": ""
-    },
-    {
-     "title": "Everton Consigned To Defeat At Brighton Despite Late Onslaught",
-     "url": "https://www.evertonfc.com/news/2026/december/13/report-brighton-everton/",
-     "source": "Everton",
-     "published": "2026-12-13T15:55:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Tyler Dibling's first Everton goal proved not to be enough as the Blues fell to a 2-1 defeat at Brighton & Hove Albion. Pascal Gross opened the scoring midway through the first period, before Charalampos Kostoulas doubled the Seagulls' advantage after half-time. But, following an impactful triple substitution involving Harrison Armstrong, Tyrique George and Charly Alcaraz, the Toffees hit back thr"
-    }
-   ]
-  },
-  "Haaland": {
-   "player": "Haaland",
-   "club": "MCI",
-   "evidence_count": 89,
-   "source_count": 18,
-   "latest_evidence": "2026-12-18T19:00:00+00:00",
+  "Gibbs-White": {
+   "player": "Gibbs-White",
+   "club": "NFO",
+   "evidence_count": 60,
+   "source_count": 14,
+   "latest_evidence": "2026-12-18T23:58:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1239,112 +818,392 @@
    "researched": true,
    "items": [
     {
-     "title": "Is Haaland v Hull really the best remaining Triple Captain option?",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/17/is-haaland-v-hull-really-the-best-remaining-triple-captain-option",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-17T20:10:00+00:00",
-     "matched_on": "haaland",
+     "title": "NFL Injury Report Friday Updates: Gibbs Returns, Bucky Officially Out",
+     "url": "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-gibbs-returns-bucky-officially-out-152389",
+     "source": "RotoWire Soccer",
+     "published": "2026-12-18T23:58:00+00:00",
+     "matched_on": "gibbs",
      "kind": "team news",
-     "excerpt": "The Tigers keep being underestimated The post Is Haaland v Hull really the best remaining Triple Captain option? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+     "excerpt": ""
     },
     {
-     "title": "Man City vs. Bradford confirmed lineups: Haaland among absent stars as Maresca makes eight changes for EFL Cup tie",
-     "url": "https://www.sportsmole.co.uk/football/man-city/league-cup/news/man-city-bradford-confirmed-lineups-haaland-among-absent-stars-as-maresca-makes-eight-changes_611262.html",
-     "source": "Sports Mole",
-     "published": "2026-12-15T18:49:00+00:00",
-     "matched_on": "haaland",
+     "title": "Jahmyr Gibbs listed as limited on Wednesday injury report",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-listed-as-limited-on-wednesday-injury-report",
+     "source": "NBC Sports Rotoworld PL",
+     "published": "2026-12-16T16:33:04-05:00",
+     "matched_on": "gibbs",
      "kind": "team news",
-     "excerpt": "Manchester City and Bradford City confirm their starting lineups for tonight’s EFL Cup quarter-final clash at the Etihad Stadium."
+     "excerpt": ""
     },
     {
-     "title": "FPL notes: Emegha injury, why Semenyo was subbed + chances aplenty for Haaland",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/13/fpl-notes-emegha-injury-why-semenyo-was-subbed-chances-aplenty-for-haaland",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-13T12:20:00+00:00",
-     "matched_on": "haaland",
+     "title": "TEAM NEWS | DELAP RETURNS AT SUNDERLAND",
+     "url": "https://www.nottinghamforest.co.uk/news/2026/december/13/team-news---delap-returns-at-sunderland/",
+     "source": "Nottingham Forest",
+     "published": "2026-12-13T12:45:00+00:00",
+     "matched_on": "gibbs white",
      "kind": "team news",
-     "excerpt": "FPL takeaways from the six-goal thriller at the Etihad The post FPL notes: Emegha injury, why Semenyo was subbed + chances aplenty for Haaland appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+     "excerpt": "Forest XI announced One change from Brighton result Listen live on Forest TV The Nottingham Forest side to take on Sunderland has been confirmed, with Oliver Glasner making one change from our draw with Brighton & Hove Albion. Liam Delap returns to the starting XI in place of Igor Jesus, who misses out on the matchday squad after suffering from illness this week. Otherwise, Forest are unchanged as"
     },
     {
-     "title": "Erling Haaland to Barcelona: How Hansi Flick could play Norwegian superstar with Lamine Yamal, Raphinha",
-     "url": "https://www.sportsmole.co.uk/football/barcelona/feature/how-barcelona-could-line-up-with-haaland-raphinha-and-lamine-yamal_610940.html",
-     "source": "Sports Mole",
-     "published": "2026-12-10T18:33:51+00:00",
-     "matched_on": "haaland",
+     "title": "NFL Week 14 Injury Report: Jahmyr Gibbs, D'Andre Swift, Brock Bowers questionable for Week 14",
+     "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring",
+     "source": "NBC Sports Rotoworld PL",
+     "published": "2026-12-12T18:00:00-05:00",
+     "matched_on": "gibbs",
      "kind": "team news",
-     "excerpt": "Sports Mole looks at how Barcelona could line up if they bring Manchester City striker Erling Haaland to Camp Nou in 2027."
+     "excerpt": ""
     },
     {
-     "title": "Man City vs Chelsea prediction: Erling Haaland to score in a draw",
-     "url": "https://www.football365.com/match-preview/man-city-chelsea-prediction",
+     "title": "NFL Injury Report Friday Updates: Gibbs Trending Up, Judkins Ruled Out",
+     "url": "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-week-14-151163",
+     "source": "RotoWire Soccer",
+     "published": "2026-12-12T00:15:00+00:00",
+     "matched_on": "gibbs",
+     "kind": "team news",
+     "excerpt": ""
+    },
+    {
+     "title": "Sunderland vs Nottingham Forest prediction: Gibbs-White to hit heights at the Light",
+     "url": "https://www.football365.com/match-preview/sunderland-vs-nottingham-forest-prediction-gibbs-white-to-hit-heights-at-the-light",
      "source": "Football365",
-     "published": "2026-12-10T14:25:39+00:00",
-     "matched_on": "haaland",
+     "published": "2026-12-11T20:43:50+00:00",
+     "matched_on": "gibbs white",
      "kind": "team news",
-     "excerpt": "Erling Haaland usually scores even if Man City do not win. We have all the team news and predictions for Man City vs Chelsea."
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Sunderland and Nottingham Forest."
     },
     {
-     "title": "Erling Haaland agrees deal with his next club in the wake of Manchester City guilty verdict: report",
-     "url": "https://www.fourfourtwo.com/transfer/erling-haaland-agrees-deal-with-his-next-club-in-the-wake-of-manchester-city-guilty-verdict-report",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-10T12:25:08+00:00",
-     "matched_on": "haaland",
+     "title": "With Jahmyr Gibbs sidelined, Isiah Pacheco listed as full participant",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-jahmyr-gibbs-sidelined-isiah-pacheco-listed-as-full-participant",
+     "source": "NBC Sports Rotoworld PL",
+     "published": "2026-12-09T16:35:26-05:00",
+     "matched_on": "gibbs",
      "kind": "team news",
-     "excerpt": "Manchester City are eager to exude confidence with regards to their imminent appeal against 114 Premier League charges, but there's no denying they face an uncertain immediate future. Man City could be slapped with a range of possible sanctions if the guilty verdicts are upheld on appeal, with many potential outcomes likely to come with the knock-on effect of losing key players. Erling Haaland is "
+     "excerpt": ""
     },
     {
-     "title": "FPL notes: Haaland scores again + why Anderson was subbed",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/09/fpl-notes-haaland-scores-again-why-anderson-was-subbed",
+     "title": "Is Isiah Pacheco worth a stash heading into Week 14 with Jahmyr Gibbs injured?",
+     "url": "https://dknetwork.draftkings.com/2026/12/09/is-isiah-pacheco-worth-a-stash-heading-into-week-14-with-jahmyr-gibbs-injured/",
+     "source": "DraftKings Network Soccer",
+     "published": "2026-12-09T17:29:36+00:00",
+     "matched_on": "gibbs",
+     "kind": "team news",
+     "excerpt": "Alex Hunter discusses the fantasy football value of Lions' RB Isiah Pacheco for Week 14 with Jahmyr Gibbs injured. The post Is Isiah Pacheco worth a stash heading into Week 14 with Jahmyr Gibbs injured? appeared first on DraftKings Network ."
+    },
+    {
+     "title": "Will Jahmyr Gibbs play in Week 14? Fantasy football injury update",
+     "url": "https://dknetwork.draftkings.com/2026/12/08/will-jahmyr-gibbs-play-in-week-14-fantasty-football-injury-update/",
+     "source": "DraftKings Network Soccer",
+     "published": "2026-12-09T00:50:21+00:00",
+     "matched_on": "gibbs",
+     "kind": "team news",
+     "excerpt": "Charlie Cummings breaks down what we know about Lions running back Jahmyr Gibbs' injury and his fantasy starting status for Week 14. The post Will Jahmyr Gibbs play in Week 14? Fantasy football injury update appeared first on DraftKings Network ."
+    },
+    {
+     "title": "FPL notes: De Cuyper, Gross + Gibbs-White blank but threaten",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-de-cuyper-gross-gibbs-white-blank-but-threaten",
      "source": "Fantasy Football Scout",
-     "published": "2026-12-09T16:40:00+00:00",
-     "matched_on": "haaland",
+     "published": "2026-12-07T18:00:00+00:00",
+     "matched_on": "gibbs white",
      "kind": "team news",
-     "excerpt": "Champions League notes from Barcelona 2-1 Man City The post FPL notes: Haaland scores again + why Anderson was subbed appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+     "excerpt": "It's four games without a goal for Brighton - but a league-best nine clean sheets The post FPL notes: De Cuyper, Gross + Gibbs-White blank but threaten appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
-     "title": "FPL notes: Thiago risk v reward, 1,000 FPL points for Haaland",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-thiago-risk-v-reward-1000-fpl-points-for-haaland",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-07T16:30:00+00:00",
-     "matched_on": "haaland",
+     "title": "What happened to Jahmyr Gibbs? Live injury updates for Lions vs. Falcons on Sunday 12/6/26",
+     "url": "https://dknetwork.draftkings.com/2026/12/06/what-happened-to-jahmyr-gibbs-live-injury-updates-for-lions-vs-falcons-on-sunday-12-6-26/",
+     "source": "DraftKings Network Soccer",
+     "published": "2026-12-06T20:56:34+00:00",
+     "matched_on": "gibbs",
      "kind": "team news",
-     "excerpt": "A look at Brentford 1-1 Man City The post FPL notes: Thiago risk v reward, 1,000 FPL points for Haaland appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+     "excerpt": "Alex Hunter provides the latest injury update for Lions' running back Jahmyr Gibbs on Sunday, December 6. The post What happened to Jahmyr Gibbs? Live injury updates for Lions vs. Falcons on Sunday 12/6/26 appeared first on DraftKings Network ."
     },
     {
-     "title": "FF247 Site Team News GW14",
-     "url": "https://fantasyfootball247.co.uk/ff247-site-team-news-gw14-2/",
-     "source": "Fantasy Football 247",
-     "published": "2026-12-04T17:50:36+00:00",
-     "matched_on": "haaland",
+     "title": "TEAM NEWS | NDOYE COMES INTO THE SIDE AGAINST BRIGHTON",
+     "url": "https://www.nottinghamforest.co.uk/news/2026/december/05/team-news---ndoye-comes-into-the-side-against-brighton/",
+     "source": "Nottingham Forest",
+     "published": "2026-12-05T16:15:00+00:00",
+     "matched_on": "gibbs white",
      "kind": "team news",
-     "excerpt": "FF247 Site Team News GW14 Free Hit? Yes. Template? Not Quite Welcome to FF247 Site Team GW14. Well, GW13 wasn’t too bad in the end. We managed 59 points against an average of 43, giving us a respectable GW rank of 877k. After a couple of disappointing weeks we’ll certainly take that. Haaland did his […] The post FF247 Site Team News GW14 appeared first on Fantasy Football 247 - Premier League Tips"
+     "excerpt": "Forest team confirmed One change from side that started against Hull Milenković returns to the squad The Nottingham Forest line-up shows one change for the visit of Brighton & Hove Albion, with Dan Ndoye taking the place of the suspended Liam Delap. Ryan Yates continues in the middle of the park after opening the scoring against Hull City in midweek, when the Forest skipper replaced James McAtee a"
+    }
+   ]
+  },
+  "Tavernier": {
+   "player": "Tavernier",
+   "club": "BOU",
+   "evidence_count": 18,
+   "source_count": 6,
+   "latest_evidence": "2026-12-19T13:45:00+00:00",
+   "official_source_found": true,
+   "fpl_source_found": true,
+   "team_news_found": true,
+   "starting_status_assessed": true,
+   "injury_status_assessed": true,
+   "transfer_status_assessed": true,
+   "role_assessed": true,
+   "fixtures_assessed": true,
+   "dimensions_covered": [
+    "fixtures",
+    "fpl advice",
+    "injury",
+    "match report",
+    "press conference",
+    "set pieces",
+    "statistics",
+    "tactics",
+    "team news",
+    "transfer"
+   ],
+   "strength": "strong",
+   "priority": "low",
+   "researched": true,
+   "items": [
+    {
+     "title": "Team news: Adli starts against Sky Blues",
+     "url": "https://www.afcb.co.uk/news/2026/december/19/team-news--/",
+     "source": "AFC Bournemouth",
+     "published": "2026-12-19T13:45:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "Amine Adli is restored to the AFC Bournemouth starting line-up for today’s Premier League encounter with Coventry City at Vitality Stadium (3pm kick-off). Adli is drafted in as Cherries head coach Marco Rose makes one change from the defeat at Arsenal six days ago, the 26-year-old replacing Rayan. Morocco international Adli has been in fine form since returning from an injury layoff in October, ne"
     },
     {
-     "title": "Brentford vs Manchester City Predictions, Team News and Betting Tips",
-     "url": "https://statz.ai/news/19722071-brentford-vs-man-city-predictions-betting-tips",
-     "source": "Statz.ai FPL",
-     "published": "2026-12-03T07:03:35+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Brentford host Manchester City in the Premier League on Saturday 5 December, with the 6th-placed side facing the 2nd-placed one. We predict a 1-1 draw, though City are the likelier winner, and Erling Haaland's shooting run is the player story."
-    },
-    {
-     "title": "Manchester City 2-0 Leeds: Haaland makes history as Maresca’s men return to winning ways",
-     "url": "https://www.101greatgoals.com/match-reports/manchester-city-2-0-leeds-report-result-goals/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-02T21:30:33+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Catch up with all the action from Manchester City vs Leeds in the Premier League."
-    },
-    {
-     "title": "How to watch Manchester City vs Leeds United: Live streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-manchester-city-vs-leeds-united-premier-league-2026-27",
+     "title": "Every player set to miss Premier League Boxing Day fixture if they pick up a yellow card this weekend",
+     "url": "https://www.fourfourtwo.com/team/every-player-set-to-miss-premier-league-boxing-day-fixture-if-they-pick-up-a-yellow-card-this-weekend",
      "source": "FourFourTwo FPL",
-     "published": "2026-12-02T16:30:00+00:00",
-     "matched_on": "haaland",
+     "published": "2026-12-16T15:01:36+00:00",
+     "matched_on": "tavernier",
      "kind": "team news",
-     "excerpt": "Watch Manchester City vs Leeds United from anywhere as Enzo Maresca's side attempt to end their five-match winless run in the Premier League against Daniel Farke's in-form Whites. City were fuming after their 2-2 draw at title rivals Arsenal on Sunday, when a late handball by Viktor Gyokeres in the penalty area went unpunished. They will need to stay cool against a Leeds side who would go above th"
+     "excerpt": "As many as 27 Premier League players knows that a single booking this weekend will rule them out of their club’s traditional Boxing Day clash. Under Premier League disciplinary rules, any player who accumulates five yellow cards across their team’s opening 19 league matches receives an automatic one-match suspension. With the festive schedule almost here, head coaches - and FPL managers - across t"
+    },
+    {
+     "title": "Team news: Cherries unchanged against Gunners",
+     "url": "https://www.afcb.co.uk/news/2026/december/13/team-news--v-arsenal/",
+     "source": "AFC Bournemouth",
+     "published": "2026-12-13T12:45:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "Head coach Marco Rose names an unchanged starting line-up for AFC Bournemouth’s Premier League encounter with Arsenal at Emirates Stadium today (2pm kick-off). Rose, who made nine changes for the UEFA Europa League game against Viktoria Plzeň on Thursday, reverts back to the team which started against Hull City eight days ago. The Cherries will be bidding to register an unprecedented hat-trick of "
+    },
+    {
+     "title": "FPL: Cherries Gameweek 15 Preview",
+     "url": "https://www.afcb.co.uk/news/2026/december/11/fpl--cherries-gameweek-15-preview-/",
+     "source": "AFC Bournemouth",
+     "published": "2026-12-11T15:29:23+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "AFC Bournemouth have teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026/27 Fantasy Premier League (FPL) season. Scout will be using their expertise to provide advice and gameweek tips which should prove useful in ensuring you win your mini-leagues. Best of the Cherries Marcus Tavernier (£7.0m) took a team-high five shots in Gameweek 14 as the Cherries pe"
+    },
+    {
+     "title": "Tigers end Cherries' record-breaking unbeaten run",
+     "url": "https://www.afcb.co.uk/news/2026/december/05/match-report-v-hull-city/",
+     "source": "AFC Bournemouth",
+     "published": "2026-12-05T16:55:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "AFC Bournemouth’s record-breaking 12-match unbeaten run came to an end when they suffered a 2-0 defeat at the hands of Premier League newcomers Hull City on Saturday. The Tigers, promoted after winning the Championship play-off last season, triumphed thanks to goals in either half from Lucas Gourna-Douath and substitute Mohamed Belloumi. Marco Rose’s team were thwarted by a string of fine saves fr"
+    },
+    {
+     "title": "3pm team news: Jackson + Tavernier start, Man Utd game delayed",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/05/3pm-team-news-jackson-starts-man-utd-game-delayed",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-05T14:30:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "There were four 3pm matches scheduled today - but one is in doubt The post 3pm team news: Jackson + Tavernier start, Man Utd game delayed appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Team news: Great Scott reports for century duty",
+     "url": "https://www.afcb.co.uk/news/2026/december/05/team-news--great-scott-reports-for-century-duty/",
+     "source": "AFC Bournemouth",
+     "published": "2026-12-05T13:45:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "Alex Scott is set to make his 100th appearance for AFC Bournemouth in today’s Premier League encounter with Hull City at Vitality Stadium (3pm kick-off). Scott has shaken off a dead leg and keeps his place in the Cherries starting line-up as they lock horns with the Tigers for the first time since 2021/22 in the Championship. The Guernsey-born midfielder has been a cornerstone of the Cherries’ suc"
+    },
+    {
+     "title": "FPL notes: De Cuyper nears ban + why Tavernier was benched",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-de-cuyper-nears-ban-why-tavernier-was-benched",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-03T01:55:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "The two south coast high fliers cancel each other out The post FPL notes: De Cuyper nears ban + why Tavernier was benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Weds team news: Isak + Vuskovic start, Konsa, Calafiori + Tavernier benched",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/02/weds-team-news-isak-vuskovic-start-konsa-calafiori-tavernier-benched",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-02T19:20:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "Eight Premier League matches take place tonight The post Weds team news: Isak + Vuskovic start, Konsa, Calafiori + Tavernier benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "AFC Bournemouth FPL Preview – Gameweek 13",
+     "url": "https://www.afcb.co.uk/news/2026/november/30/afc-bournemouth-fpl-preview---gameweek-13/",
+     "source": "AFC Bournemouth",
+     "published": "2026-11-30T15:44:31+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "AFC Bournemouth have teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026/27 Fantasy Premier League (FPL) season. Scout will be using their expertise to provide advice and gameweek tips which should prove useful in ensuring you win your mini-leagues. Best of the Cherries Marcus Tavernier (£6.8m) continued his fine form with his sixth league goal of the sea"
+    },
+    {
+     "title": "FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-tavernier-evanilson-again-kluivert-ban-kroupi-start",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-30T08:30:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "We pick out the biggest FPL talking points from Bournemouth’s 2-1 The post FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Match gallery: Pictures from win against Fulham",
+     "url": "https://www.afcb.co.uk/news/2026/november/29/match-gallery--pictures-from-win-against-fulham/",
+     "source": "AFC Bournemouth",
+     "published": "2026-11-29T17:30:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "Substitutes Alex Scott and Justin Kluivert combined to create a decisive goal which saw AFC Bournemouth extend to 11 games their club-record winning run on Sunday. Scott’s neat skills teed up Kluivert to convert the Cherries’ second-half winner in their 2-1 victory over Premier League counterparts Fulham on Sunday. Marcus Tavernier drew first blood when he netted his seventh goal of the season and"
+    }
+   ]
+  },
+  "Wirtz": {
+   "player": "Wirtz",
+   "club": "LIV",
+   "evidence_count": 46,
+   "source_count": 12,
+   "latest_evidence": "2026-12-19T12:13:46+00:00",
+   "official_source_found": true,
+   "fpl_source_found": true,
+   "team_news_found": true,
+   "starting_status_assessed": true,
+   "injury_status_assessed": true,
+   "transfer_status_assessed": true,
+   "role_assessed": true,
+   "fixtures_assessed": true,
+   "dimensions_covered": [
+    "fixtures",
+    "fpl advice",
+    "injury",
+    "match report",
+    "press conference",
+    "set pieces",
+    "statistics",
+    "tactics",
+    "team news",
+    "transfer"
+   ],
+   "strength": "strong",
+   "priority": "low",
+   "researched": true,
+   "items": [
+    {
+     "title": "Liverpool vs Tottenham prediction: Wirtz can help Reds outscore Spurs",
+     "url": "https://www.football365.com/match-preview/liverpool-vs-tottenham-prediction-wirtz-can-help-reds-outscore-spurs",
+     "source": "Football365",
+     "published": "2026-12-18T11:45:43+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Liverpool and Tottenham."
+    },
+    {
+     "title": "FPL notes: van Dijk injury latest, Wirtz unlucky + Isak poor again",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/fpl-notes-van-dijk-injury-latest-wirtz-unlucky-isak-poor-again",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-12T22:55:00+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "Leeds' defence impress again in an Anfield stalemate The post FPL notes: van Dijk injury latest, Wirtz unlucky + Isak poor again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Watch Chelsea vs Liverpool: FREE streams and TV channels",
+     "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-liverpool-premier-league-2026-27-free",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-05T09:30:00+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "Watch Chelsea vs Liverpool for free from anywhere, in a meeting of two clubs who left it late to beat Premier League strugglers in midweek. Blues manager Xabi Alonso was staring down the barrel of a fourth successive defeat on Wednesday night, only for Levi Colwill and Estevao to strike deep in stoppage time to snatch a 2-1 victory over rock-bottom Crystal Palace. Will it be a false dawn for the S"
+    },
+    {
+     "title": "FPL notes: Another Wirtz haul, Isak defies rotation but leggy",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-another-wirtz-haul-isak-defies-rotation-but-leggy",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-03T19:00:00+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "Notes from Liverpool 2-1 Sunderland The post FPL notes: Another Wirtz haul, Isak defies rotation but leggy appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Watch Liverpool vs Sunderland for FREE: Live streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-sunderland-premier-league-2026-27-free",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-02T16:25:00+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "Watch Liverpool vs Sunderland in the Premier League for free from anywhere, with both teams looking to bounce back from disappointing results last Sunday. The Reds were held 1-1 by Everton in the Merseyside Derby as they missed the chance to move second in the table. Sunderland slumped to a 2-0 home defeat against Tottenham Hotspur, which kept them in the relegation zone ahead of the trip to Anfie"
+    },
+    {
+     "title": "Liverpool vs Sunderland prediction: Wirtz to star against depleted Black Cats",
+     "url": "https://www.football365.com/match-preview/liverpool-vs-sunderland-prediction-wirtz-to-star-against-depleted-black-cats",
+     "source": "Football365",
+     "published": "2026-11-30T21:26:46+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Liverpool and Sunderland."
+    },
+    {
+     "title": "FPL notes: Another Wirtz return + why Araujo was benched",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/29/fpl-notes-another-wirtz-return-why-araujo-was-benched",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-29T21:45:00+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "Plus, Barry + Isak quiet, Dewsbury-Hall superb The post FPL notes: Another Wirtz return + why Araujo was benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Wirtz v Szoboszlai: Which Liverpool midfielder to buy in FPL?",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/27/wirtz-v-szoboszlai-which-liverpool-midfielder-to-buy-in-fpl",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-27T05:00:00+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "Liverpool have hit an excellent run of form with some great fixtures on the horizon The post Wirtz v Szoboszlai: Which Liverpool midfielder to buy in FPL? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Club Brugge vs Liverpool prediction: Reds to win with Florian Wirtz assist",
+     "url": "https://www.football365.com/match-preview/club-brugge-vs-liverpool-prediction-reds-to-win-with-florian-wirtz-assist",
+     "source": "Football365",
+     "published": "2026-11-24T11:40:17+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "We have all the team news, how to watch and prediction from Club Brugge v Liverpool."
+    },
+    {
+     "title": "Bayern Munich want £176m Liverpool duo as major question marks hang over £397m pair",
+     "url": "https://www.football365.com/news/liverpool-bayern-munich-ngumoha-wirtz-transfer-olise-musiala-sale",
+     "source": "Football365",
+     "published": "2026-11-24T11:29:27+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "Bayern Munich are interested in signing Liverpool duo Florian Wirtz and Rio Ngumoha as doubts emerge over Michael Olise and Jamal Musiala."
+    },
+    {
+     "title": "Wirtz, Cherki, Haaland, Palmer: Buy, keep or sell in Gameweek 12?",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-23T16:30:00+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "Five-time top 1k finisher Tom Freeman recommends who to buy, keep and sell The post Wirtz, Cherki, Haaland, Palmer: Buy, keep or sell in Gameweek 12? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "FPL notes: Gakpo injury, Wirtz in demand + Barcola nears ban",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-notes-gakpo-injury-wirtz-in-demand-barcola-nears-ban",
+     "source": "Fantasy Football Scout",
+     "published": "2026-11-23T01:15:00+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "Plus, United thrashed in nightmare start for Pochettino The post FPL notes: Gakpo injury, Wirtz in demand + Barcola nears ban appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
@@ -1488,12 +1347,12 @@
     }
    ]
   },
-  "Dubravka": {
-   "player": "Dubravka",
-   "club": "TOT",
-   "evidence_count": 6,
-   "source_count": 5,
-   "latest_evidence": "2026-12-18T17:30:00+00:00",
+  "Haaland": {
+   "player": "Haaland",
+   "club": "MCI",
+   "evidence_count": 89,
+   "source_count": 19,
+   "latest_evidence": "2026-12-19T10:44:00-05:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1514,6 +1373,145 @@
     "team news",
     "transfer"
    ],
+   "strength": "strong",
+   "priority": "low",
+   "researched": true,
+   "items": [
+    {
+     "title": "Is Haaland v Hull really the best remaining Triple Captain option?",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/17/is-haaland-v-hull-really-the-best-remaining-triple-captain-option",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-17T20:10:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "The Tigers keep being underestimated The post Is Haaland v Hull really the best remaining Triple Captain option? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Man City vs. Bradford confirmed lineups: Haaland among absent stars as Maresca makes eight changes for EFL Cup tie",
+     "url": "https://www.sportsmole.co.uk/football/man-city/league-cup/news/man-city-bradford-confirmed-lineups-haaland-among-absent-stars-as-maresca-makes-eight-changes_611262.html",
+     "source": "Sports Mole",
+     "published": "2026-12-15T18:49:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Manchester City and Bradford City confirm their starting lineups for tonight’s EFL Cup quarter-final clash at the Etihad Stadium."
+    },
+    {
+     "title": "FPL notes: Emegha injury, why Semenyo was subbed + chances aplenty for Haaland",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/13/fpl-notes-emegha-injury-why-semenyo-was-subbed-chances-aplenty-for-haaland",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-13T12:20:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "FPL takeaways from the six-goal thriller at the Etihad The post FPL notes: Emegha injury, why Semenyo was subbed + chances aplenty for Haaland appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Erling Haaland to Barcelona: How Hansi Flick could play Norwegian superstar with Lamine Yamal, Raphinha",
+     "url": "https://www.sportsmole.co.uk/football/barcelona/feature/how-barcelona-could-line-up-with-haaland-raphinha-and-lamine-yamal_610940.html",
+     "source": "Sports Mole",
+     "published": "2026-12-10T18:33:51+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Sports Mole looks at how Barcelona could line up if they bring Manchester City striker Erling Haaland to Camp Nou in 2027."
+    },
+    {
+     "title": "Man City vs Chelsea prediction: Erling Haaland to score in a draw",
+     "url": "https://www.football365.com/match-preview/man-city-chelsea-prediction",
+     "source": "Football365",
+     "published": "2026-12-10T14:25:39+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Erling Haaland usually scores even if Man City do not win. We have all the team news and predictions for Man City vs Chelsea."
+    },
+    {
+     "title": "Erling Haaland agrees deal with his next club in the wake of Manchester City guilty verdict: report",
+     "url": "https://www.fourfourtwo.com/transfer/erling-haaland-agrees-deal-with-his-next-club-in-the-wake-of-manchester-city-guilty-verdict-report",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-10T12:25:08+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Manchester City are eager to exude confidence with regards to their imminent appeal against 114 Premier League charges, but there's no denying they face an uncertain immediate future. Man City could be slapped with a range of possible sanctions if the guilty verdicts are upheld on appeal, with many potential outcomes likely to come with the knock-on effect of losing key players. Erling Haaland is "
+    },
+    {
+     "title": "FPL notes: Haaland scores again + why Anderson was subbed",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/09/fpl-notes-haaland-scores-again-why-anderson-was-subbed",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-09T16:40:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Champions League notes from Barcelona 2-1 Man City The post FPL notes: Haaland scores again + why Anderson was subbed appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "FPL notes: Thiago risk v reward, 1,000 FPL points for Haaland",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-thiago-risk-v-reward-1000-fpl-points-for-haaland",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-07T16:30:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "A look at Brentford 1-1 Man City The post FPL notes: Thiago risk v reward, 1,000 FPL points for Haaland appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "FF247 Site Team News GW14",
+     "url": "https://fantasyfootball247.co.uk/ff247-site-team-news-gw14-2/",
+     "source": "Fantasy Football 247",
+     "published": "2026-12-04T17:50:36+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "FF247 Site Team News GW14 Free Hit? Yes. Template? Not Quite Welcome to FF247 Site Team GW14. Well, GW13 wasn’t too bad in the end. We managed 59 points against an average of 43, giving us a respectable GW rank of 877k. After a couple of disappointing weeks we’ll certainly take that. Haaland did his […] The post FF247 Site Team News GW14 appeared first on Fantasy Football 247 - Premier League Tips"
+    },
+    {
+     "title": "Brentford vs Manchester City Predictions, Team News and Betting Tips",
+     "url": "https://statz.ai/news/19722071-brentford-vs-man-city-predictions-betting-tips",
+     "source": "Statz.ai FPL",
+     "published": "2026-12-03T07:03:35+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Brentford host Manchester City in the Premier League on Saturday 5 December, with the 6th-placed side facing the 2nd-placed one. We predict a 1-1 draw, though City are the likelier winner, and Erling Haaland's shooting run is the player story."
+    },
+    {
+     "title": "Manchester City 2-0 Leeds: Haaland makes history as Maresca’s men return to winning ways",
+     "url": "https://www.101greatgoals.com/match-reports/manchester-city-2-0-leeds-report-result-goals/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-12-02T21:30:33+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Catch up with all the action from Manchester City vs Leeds in the Premier League."
+    },
+    {
+     "title": "How to watch Manchester City vs Leeds United: Live streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-manchester-city-vs-leeds-united-premier-league-2026-27",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-02T16:30:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Watch Manchester City vs Leeds United from anywhere as Enzo Maresca's side attempt to end their five-match winless run in the Premier League against Daniel Farke's in-form Whites. City were fuming after their 2-2 draw at title rivals Arsenal on Sunday, when a late handball by Viktor Gyokeres in the penalty area went unpunished. They will need to stay cool against a Leeds side who would go above th"
+    }
+   ]
+  },
+  "Dubravka": {
+   "player": "Dubravka",
+   "club": "TOT",
+   "evidence_count": 6,
+   "source_count": 6,
+   "latest_evidence": "2026-12-19T02:25:28+00:00",
+   "official_source_found": true,
+   "fpl_source_found": true,
+   "team_news_found": true,
+   "starting_status_assessed": true,
+   "injury_status_assessed": true,
+   "transfer_status_assessed": true,
+   "role_assessed": true,
+   "fixtures_assessed": true,
+   "dimensions_covered": [
+    "fixtures",
+    "fpl advice",
+    "injury",
+    "match report",
+    "press conference",
+    "statistics",
+    "tactics",
+    "team news",
+    "transfer"
+   ],
    "strength": "good",
    "priority": "low",
    "researched": true,
@@ -1526,6 +1524,15 @@
      "matched_on": "dubravka",
      "kind": "team news",
      "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
+    },
+    {
+     "title": "What happened to Dylan Harper? Live injury updates for Bulls vs. Spurs on Friday 12/18/26",
+     "url": "https://dknetwork.draftkings.com/2026/12/18/what-happened-to-dylan-harper-live-injury-updates-for-bulls-vs-spurs-on-friday-12-18-26/",
+     "source": "DraftKings Network Soccer",
+     "published": "2026-12-19T02:25:28+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Spurs guard Dylan Harper suffered an injury against the Bulls on Friday. Here is the latest on his status. The post What happened to Dylan Harper? Live injury updates for Bulls vs. Spurs on Friday 12/18/26 appeared first on DraftKings Network ."
     },
     {
      "title": "Liverpool vs. Tottenham Hotspur injury, suspension list, predicted XIs",
@@ -1562,15 +1569,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Spurs have a woeful record at Anfield."
-    },
-    {
-     "title": "Liverpool vs Tottenham Hotspur - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-spurs-prediction-team-news-lineups_611388.html",
-     "source": "Sports Mole",
-     "published": "2026-12-17T16:29:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole previews Saturday's Premier League clash between Liverpool and Tottenham Hotspur, including predictions, team news and possible lineups."
     }
    ]
   },
