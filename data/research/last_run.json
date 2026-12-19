@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 16,
- "ran_at": "2026-12-18T21:11:26+00:00",
- "seconds": 167.5,
+ "ran_at": "2026-12-19T02:16:04+00:00",
+ "seconds": 133.5,
  "sources_attempted": 78,
- "sources_readable": 55,
- "candidates_discovered": 669,
- "substantive_items": 294,
- "duplicates_removed": 27,
- "deeply_analysed": 74,
- "deep_read_failed": 16,
- "corpus_size": 17553,
+ "sources_readable": 58,
+ "candidates_discovered": 527,
+ "substantive_items": 147,
+ "duplicates_removed": 9,
+ "deeply_analysed": 84,
+ "deep_read_failed": 6,
+ "corpus_size": 17541,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "55/78 sources returned 294 articles"
+    "58/78 sources returned 147 articles"
    ]
   },
   "blackout": {
@@ -42,11 +42,9 @@
   "FPL Captain: nothing published in the last 10 days",
   "FPL Central: nothing published in the last 10 days",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
-  "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
   "Premier Fantasy Tools: nothing published in the last 10 days",
   "Draft Fantasy: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
-  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
   "FPL Rotation Planner: nothing published in the last 10 days",
@@ -58,8 +56,7 @@
   "Tottenham Hotspur: nothing published in the last 10 days",
   "Opta Analyst: HTTP 403 for https://theanalyst.com/feed/",
   "PhysioRoom: nothing published in the last 10 days",
-  "CBS Sports Soccer: nothing published in the last 10 days",
-  "The Hard Tackle: nothing published in the last 10 days"
+  "CBS Sports Soccer: nothing published in the last 10 days"
  ],
  "players": {
   "Raya": {
@@ -847,9 +844,9 @@
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 58,
+   "evidence_count": 60,
    "source_count": 14,
-   "latest_evidence": "2026-12-18T12:46:59-05:00",
+   "latest_evidence": "2026-12-18T23:58:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -874,6 +871,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "NFL Injury Report Friday Updates: Gibbs Returns, Bucky Officially Out",
+     "url": "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-gibbs-returns-bucky-officially-out-152389",
+     "source": "RotoWire Soccer",
+     "published": "2026-12-18T23:58:00+00:00",
+     "matched_on": "gibbs",
+     "kind": "team news",
+     "excerpt": ""
+    },
     {
      "title": "Jahmyr Gibbs listed as limited on Wednesday injury report",
      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-listed-as-limited-on-wednesday-injury-report",
@@ -972,22 +978,13 @@
      "matched_on": "gibbs white",
      "kind": "team news",
      "excerpt": "Forest team confirmed One change from side that started against Hull Milenković returns to the squad The Nottingham Forest line-up shows one change for the visit of Brighton & Hove Albion, with Dan Ndoye taking the place of the suspended Liam Delap. Ryan Yates continues in the middle of the park after opening the scoring against Hull City in midweek, when the Forest skipper replaced James McAtee a"
-    },
-    {
-     "title": "COULD WEEK 14 BE THE TIME TO BRING IN YATES?",
-     "url": "https://www.nottinghamforest.co.uk/news/2026/december/04/could-week-14-be-the-time-to-bring-in-yates-/",
-     "source": "Nottingham Forest",
-     "published": "2026-12-04T15:01:37+00:00",
-     "matched_on": "gibbs white",
-     "kind": "team news",
-     "excerpt": "Fantasy Football Scout brings you hints, tips and advice during the 2026/27 Fantasy Premier League (FPL) season, using their expertise to provide advice and Gameweek tips which should prove useful in ensuring you win your mini-leagues. Best of the Reds Forest’s Gameweek 13 goal came from a superb long-distance effort from Ryan Yates (£4.3m), ably assisted by Morgan Gibbs-White (£7.9m). The pair re"
     }
    ]
   },
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 49,
+   "evidence_count": 48,
    "source_count": 14,
    "latest_evidence": "2026-12-17T21:01:03+00:00",
    "official_source_found": true,
@@ -1128,8 +1125,8 @@
    "player": "Groß",
    "club": "BHA",
    "evidence_count": 6,
-   "source_count": 4,
-   "latest_evidence": "2026-12-16T22:25:00+00:00",
+   "source_count": 5,
+   "latest_evidence": "2026-12-18T16:15:27+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1153,6 +1150,15 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "Brighton vs Ipswich prediction: Seagulls can rack up the goals against toiling visitors",
+     "url": "https://www.football365.com/match-preview/brighton-vs-ipswich-prediction-seagulls-can-rack-up-the-goals-against-toiling-visitors",
+     "source": "Football365",
+     "published": "2026-12-18T16:15:27+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Brighton and Ipswich."
+    },
     {
      "title": "Brighton + Everton: Latest FPL team news ahead of Thursday’s ties",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/16/brighton-everton-latest-fpl-team-news-ahead-of-thursdays-ties",
@@ -1197,22 +1203,13 @@
      "matched_on": "BHA team news",
      "kind": "club team news",
      "excerpt": "James Tarkowski returns to Everton's starting line-up for Sunday's clash with Brighton & Hove Albion at the American Express Stadium (2pm GMT kick-off). Blues captain Tarkowski replaces Michael Keane in defence, as boss David Moyes names an otherwise unchanged side from the one that started the 2-2 draw with Fulham last weekend. Jarrad Branthwaite partners Tarkowski in central defence, while Merli"
-    },
-    {
-     "title": "Brighton & Hove Albion vs Everton - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/preview/brighton-vs-everton-prediction-team-news-lineups_611047.html",
-     "source": "Sports Mole",
-     "published": "2026-12-11T19:53:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole previews Sunday's Premier League clash between Brighton & Hove Albion and Everton, including predictions, team news and possible lineups."
     }
    ]
   },
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 90,
+   "evidence_count": 89,
    "source_count": 18,
    "latest_evidence": "2026-12-18T19:00:00+00:00",
    "official_source_found": true,
@@ -1494,7 +1491,7 @@
    "club": "TOT",
    "evidence_count": 6,
    "source_count": 5,
-   "latest_evidence": "2026-12-17T18:13:33+00:00",
+   "latest_evidence": "2026-12-18T17:30:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1529,6 +1526,33 @@
      "excerpt": "Team news has been confirmed for Town's Premier League clash away to Tottenham Hotspur. Gary O'Neil has made three changes to the side which faced AFC Bournemouth before the international break, with Zian Flemming, Darnell Furlong and Saša Lukić all coming into the starting XI in North London. Christian Walton starts in goal for the Blues and the defensive unit consists of Abdoul Ouattara, Furlong"
     },
     {
+     "title": "Liverpool vs. Tottenham Hotspur injury, suspension list, predicted XIs",
+     "url": "https://www.sportsmole.co.uk/football/spurs/team-news/liverpool-vs-tottenham-hotspur-injury-suspension-list-predicted-xis_611368.html",
+     "source": "Sports Mole",
+     "published": "2026-12-18T17:30:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole rounds up all of the latest injury and suspension news ahead of Saturday's Premier League clash between Liverpool and Tottenham Hotspur."
+    },
+    {
+     "title": "Iraola admits Van Dijk doubtful for Tottenham clash and backs Isak after poor form",
+     "url": "https://www.soccerway.com/news/iraola-admits-van-dijk-doubtful-for-tottenham-clash-and-backs-isak-after-poor-form/tEUoK0M9/",
+     "source": "Soccerway",
+     "published": "2026-12-18T15:56:47+01:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": ""
+    },
+    {
+     "title": "Liverpool vs Tottenham prediction: Wirtz can help Reds outscore Spurs",
+     "url": "https://www.football365.com/match-preview/liverpool-vs-tottenham-prediction-wirtz-can-help-reds-outscore-spurs",
+     "source": "Football365",
+     "published": "2026-12-18T11:45:43+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Liverpool and Tottenham."
+    },
+    {
      "title": "Liverpool v Tottenham: Preview, expected line-ups, stats and where to watch",
      "url": "https://www.101greatgoals.com/match-previews/premier-league-matches/liverpool-v-tottenham-preview-expected-line-ups-stats-and-where-to-watch/",
      "source": "101 Great Goals — Fantasy",
@@ -1545,33 +1569,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Sports Mole previews Saturday's Premier League clash between Liverpool and Tottenham Hotspur, including predictions, team news and possible lineups."
-    },
-    {
-     "title": "3 Things the Box Score Won't Tell You About Raptors' Loss to Spurs",
-     "url": "https://www.si.com/nba/raptors/onsi/3-things-the-box-score-won-t-tell-you-about-raptors-loss-to-spurs?utm_source=RSS",
-     "source": "Sports Illustrated FPL",
-     "published": "2026-12-17T11:00:02+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "The Raptors suffered another loss to the Spurs, but Victor Wembanyama's injury, Scottie Barnes' knee scare and Toronto's third-quarter struggles tell a bigger story."
-    },
-    {
-     "title": "Liverpool injury, suspension list and return dates vs. Tottenham: Virgil van Dijk, Ryan Gravenberch, Hugo Ekitike latest",
-     "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-gravenberch-latest-liverpool-injury-suspension-list-vs-tottenham_611325.html",
-     "source": "Sports Mole",
-     "published": "2026-12-17T04:44:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Liverpool will be without Ryan Gravenberch for Saturday's Premier League clash with Tottenham, while Virgil van Dijk is a major doubt. Sports Mole rounds up the Reds' injury and suspension news."
-    },
-    {
-     "title": "What happened to Scottie Barnes? Live injury updates for Spurs vs. Raptors on Wednesday 12/16/26",
-     "url": "https://dknetwork.draftkings.com/2026/12/16/what-happened-to-scottie-barnes-live-injury-updates-for-spurs-vs-raptors-on-wednesday-12-16-26/",
-     "source": "DraftKings Network Soccer",
-     "published": "2026-12-17T02:35:54+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Raptors forward Scottie Barnes suffered an injury against the Spurs on Wednesday. Here is the latest on his status. The post What happened to Scottie Barnes? Live injury updates for Spurs vs. Raptors on Wednesday 12/16/26 appeared first on DraftKings Network ."
     }
    ]
   },
@@ -1839,7 +1836,7 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 20,
+   "evidence_count": 19,
    "source_count": 5,
    "latest_evidence": "2026-12-13T13:30:00+00:00",
    "official_source_found": false,
