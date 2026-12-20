@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 17,
- "ran_at": "2026-12-20T01:58:29+00:00",
- "seconds": 116.3,
+ "ran_at": "2026-12-20T10:53:31+00:00",
+ "seconds": 97.4,
  "sources_attempted": 78,
  "sources_readable": 57,
- "candidates_discovered": 559,
- "substantive_items": 183,
- "duplicates_removed": 16,
- "deeply_analysed": 79,
- "deep_read_failed": 11,
- "corpus_size": 17610,
+ "candidates_discovered": 581,
+ "substantive_items": 201,
+ "duplicates_removed": 13,
+ "deeply_analysed": 83,
+ "deep_read_failed": 7,
+ "corpus_size": 17617,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "57/78 sources returned 183 articles"
+    "57/78 sources returned 201 articles"
    ]
   },
   "blackout": {
@@ -38,6 +38,7 @@
  },
  "failures": [
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
+  "Never Manage Alone: sitemap at https://nevermanagealone.com/sitemaps/google_news listed no pages",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "FPL Captain: nothing published in the last 10 days",
   "FPL Central: nothing published in the last 10 days",
@@ -50,7 +51,6 @@
   "FPL Rotation Planner: nothing published in the last 10 days",
   "FPL Stats: nothing published in the last 10 days",
   "Fantasy Football Reports: nothing published in the last 10 days",
-  "Arsenal: HTTP 503 for https://www.arsenal.com/sitemaps/pages/sitemap.xml",
   "Brentford: HTTP 404 for https://www.brentfordfc.com/en/sitemap.xml",
   "Ipswich Town: feed at https://itfc.co.uk/rss.xml parsed to zero entries",
   "Liverpool: sitemap at https://www.liverpoolfc.com/sitemap.xml?page=1 listed no pages",
@@ -63,7 +63,7 @@
   "Raya": {
    "player": "Raya",
    "club": "ARS",
-   "evidence_count": 38,
+   "evidence_count": 34,
    "source_count": 13,
    "latest_evidence": "2026-12-11T13:18:28+00:00",
    "official_source_found": false,
@@ -1211,9 +1211,9 @@
   "Thiago": {
    "player": "Thiago",
    "club": "BRE",
-   "evidence_count": 20,
+   "evidence_count": 21,
    "source_count": 10,
-   "latest_evidence": "2026-12-19T17:00:00+00:00",
+   "latest_evidence": "2026-12-20T10:30:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1238,6 +1238,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Kelleher ban, Thiago close + more Barnes joy",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/20/fpl-notes-kelleher-ban-thiago-close-more-barnes-joy",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-20T10:30:00+00:00",
+     "matched_on": "thiago",
+     "kind": "team news",
+     "excerpt": "Newcastle United’s resurgence continued with a fourth win in five Gameweeks on Saturday. In beating Brentford 4-1 in ... The post FPL notes: Kelleher ban, Thiago close + more Barnes joy appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Igor Thiago on overcoming setbacks in his early days at Brentford",
      "url": "https://www.fourfourtwo.com/person/player/i-thought-brentford-was-a-club-outside-london-i-knew-nothing-i-had-knee-problems-in-my-first-season-so-played-a-lot-of-pool-with-keith-andrews-he-got-annoyed-with-me-because-i-beat-him-igor-thiago-on-his-early-days-at-brentford",
@@ -1336,15 +1345,6 @@
      "matched_on": "thiago",
      "kind": "transfer",
      "excerpt": "Should you roll your transfer in FPL Gameweek 15? Weigh up Harvey Barnes and Igor Thiago, see when to sell Nicolas Jackson, and compare Erling Haaland and Bruno Fernandes for captaincy."
-    },
-    {
-     "title": "Gameweek 15 Preview – Thiago Troubles, European Takeaways, Transfer Tips, and More!",
-     "url": "https://full90fpl.com/gameweek-15-preview-2026/?utm_source=rss&utm_medium=rss&utm_campaign=gameweek-15-preview-2026",
-     "source": "Full90 FPL",
-     "published": "2026-12-10T14:40:48+00:00",
-     "matched_on": "thiago",
-     "kind": "transfer",
-     "excerpt": "FPL Gameweek 15 Preview – Thiago Troubles, European Takeaways, Transfer Tips, & More! Greetings all, and welcome to your Gameweek 15 preview. Gameweek 14 was a good laugh, wasn’t it? Started a Liverpool defender against Chelsea’s previously terrible attack, or an attacker against their previously terrible defence? You silly sausage! Started Nico Jackson against the […] The post Gameweek 15 Preview"
     }
    ]
   },
@@ -1493,7 +1493,7 @@
    "club": "TOT",
    "evidence_count": 6,
    "source_count": 5,
-   "latest_evidence": "2026-12-19T17:15:00+00:00",
+   "latest_evidence": "2026-12-19T21:06:27+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1518,6 +1518,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Liverpool 2-1 Tottenham: Why Andoni Iraola needs to \"dominate\" at Anfield as Spurs win fuels player doubts",
+     "url": "https://www.sportsmole.co.uk/football/liverpool/feature/why-iraola-must-start-to-dominate-at-anfield-as-player-doubts-emerge_611545.html",
+     "source": "Sports Mole",
+     "published": "2026-12-19T21:06:27+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Liverpool expert David Lynch gives his verdict on the Reds' 2-1 victory against Tottenham Hotspur in the Premier League, live from the Anfield press box."
+    },
     {
      "title": "Roberto De Zerbi reaction: What did Tottenham boss say in interview, post-match press conference?",
      "url": "https://www.nbcsports.com/soccer/news/roberto-de-zerbi-reaction-what-did-spurs-manager-say-after-late-loss-at-liverpool",
@@ -1562,15 +1571,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": ""
-    },
-    {
-     "title": "San Antonio Spurs vs. New Orleans Pelicans: Player props, injury report and prediction | NBA",
-     "url": "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/preview/san-antonio-spurs-vs-new-orleans-pelicans-player-props-injury-report-and-prediction--nba_611524.html",
-     "source": "Sports Mole",
-     "published": "2026-12-19T13:16:10+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Spurs vs Pelicans prediction, player props and injury report for the NBA game in New Orleans, with Fox out and Wembanyama facing a leaky defence."
     }
    ]
   },
