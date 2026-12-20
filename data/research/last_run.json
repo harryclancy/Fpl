@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 17,
- "ran_at": "2026-12-19T20:17:57+00:00",
- "seconds": 119.7,
+ "ran_at": "2026-12-20T01:58:29+00:00",
+ "seconds": 116.3,
  "sources_attempted": 78,
- "sources_readable": 58,
- "candidates_discovered": 596,
- "substantive_items": 221,
- "duplicates_removed": 18,
- "deeply_analysed": 74,
- "deep_read_failed": 16,
- "corpus_size": 17631,
+ "sources_readable": 57,
+ "candidates_discovered": 559,
+ "substantive_items": 183,
+ "duplicates_removed": 16,
+ "deeply_analysed": 79,
+ "deep_read_failed": 11,
+ "corpus_size": 17610,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "58/78 sources returned 221 articles"
+    "57/78 sources returned 183 articles"
    ]
   },
   "blackout": {
@@ -50,6 +50,7 @@
   "FPL Rotation Planner: nothing published in the last 10 days",
   "FPL Stats: nothing published in the last 10 days",
   "Fantasy Football Reports: nothing published in the last 10 days",
+  "Arsenal: HTTP 503 for https://www.arsenal.com/sitemaps/pages/sitemap.xml",
   "Brentford: HTTP 404 for https://www.brentfordfc.com/en/sitemap.xml",
   "Ipswich Town: feed at https://itfc.co.uk/rss.xml parsed to zero entries",
   "Liverpool: sitemap at https://www.liverpoolfc.com/sitemap.xml?page=1 listed no pages",
@@ -62,7 +63,7 @@
   "Raya": {
    "player": "Raya",
    "club": "ARS",
-   "evidence_count": 39,
+   "evidence_count": 38,
    "source_count": 13,
    "latest_evidence": "2026-12-11T13:18:28+00:00",
    "official_source_found": false,
@@ -792,7 +793,7 @@
    "club": "NFO",
    "evidence_count": 58,
    "source_count": 14,
-   "latest_evidence": "2026-12-18T23:58:00+00:00",
+   "latest_evidence": "2026-12-19T22:56:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -821,7 +822,7 @@
      "title": "NFL Injury Report Friday Updates: Gibbs Returns, Bucky Officially Out",
      "url": "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-gibbs-returns-bucky-officially-out-152389",
      "source": "RotoWire Soccer",
-     "published": "2026-12-18T23:58:00+00:00",
+     "published": "2026-12-19T22:56:00+00:00",
      "matched_on": "gibbs",
      "kind": "team news",
      "excerpt": ""
@@ -930,8 +931,8 @@
   "Tavernier": {
    "player": "Tavernier",
    "club": "BOU",
-   "evidence_count": 20,
-   "source_count": 7,
+   "evidence_count": 18,
+   "source_count": 6,
    "latest_evidence": "2026-12-19T18:09:01+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
@@ -1350,9 +1351,9 @@
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 95,
+   "evidence_count": 93,
    "source_count": 18,
-   "latest_evidence": "2026-12-19T18:53:25+00:00",
+   "latest_evidence": "2026-12-19T22:34:07+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1492,9 +1493,9 @@
    "club": "TOT",
    "evidence_count": 6,
    "source_count": 5,
-   "latest_evidence": "2026-12-19T16:44:45+01:00",
+   "latest_evidence": "2026-12-19T17:15:00+00:00",
    "official_source_found": false,
-   "fpl_source_found": false,
+   "fpl_source_found": true,
    "team_news_found": true,
    "starting_status_assessed": true,
    "injury_status_assessed": true,
@@ -1507,6 +1508,7 @@
     "injury",
     "match report",
     "press conference",
+    "set pieces",
     "statistics",
     "tactics",
     "team news",
@@ -1517,19 +1519,46 @@
    "researched": true,
    "items": [
     {
-     "title": "Mudryk meets with injured Ukrainian war veteran at Spurs training ground",
-     "url": "https://www.flashscore.com/news/soccer-premier-league-mudryk-meets-with-ukrainian-war-veteran-at-spurs-training-ground/fJsrp0WI/",
-     "source": "Flashscore",
-     "published": "2026-12-19T16:44:45+01:00",
+     "title": "Roberto De Zerbi reaction: What did Tottenham boss say in interview, post-match press conference?",
+     "url": "https://www.nbcsports.com/soccer/news/roberto-de-zerbi-reaction-what-did-spurs-manager-say-after-late-loss-at-liverpool",
+     "source": "NBC Sports Rotoworld PL",
+     "published": "2026-12-19T14:31:18-05:00",
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": ""
     },
     {
-     "title": "How to watch Liverpool vs Tottenham Hotspur live: Stream, TV, team news, prediction",
-     "url": "https://www.nbcsports.com/soccer/news/how-to-watch-liverpool-vs-tottenham-hotspur-live-stream-tv-team-news-prediction",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-12-19T10:25:20-05:00",
+     "title": "Liverpool v Spurs team news: No van Dijk again",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/19/liverpool-v-spurs-team-news-no-van-dijk-again",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-19T17:15:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Liverpool v Tottenham Hotspur rounds off the day’s Premier League action. Kick-off at Anfield is at 5.30pm GMT. ... The post Liverpool v Spurs team news: No van Dijk again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Liverpool v Tottenham: Confirmed team news and line-ups from Anfield",
+     "url": "https://www.101greatgoals.com/football/premier-league/liverpool-v-tottenham-confirmed-team-news-line-ups-from-anfield/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-12-19T16:19:59+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Liverpool take on Tottenham this evening. Get all the team news from Anfield here..."
+    },
+    {
+     "title": "Liverpool vs. Tottenham lineups confirmed: Dominik Szoboszlai, Virgil van Dijk, Trey Nyoni decisions",
+     "url": "https://www.sportsmole.co.uk/football/liverpool/news/szoboszlai-van-dijk-nyoni-decisions-liverpool-vs-spurs-team-news-confirmed_611536.html",
+     "source": "Sports Mole",
+     "published": "2026-12-19T16:19:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Liverpool and Tottenham Hotspur reveal their starting XIs for their Premier League battle at Anfield on Saturday."
+    },
+    {
+     "title": "Mudryk meets with injured Ukrainian war veteran at Spurs training ground",
+     "url": "https://www.flashscore.com/news/soccer-premier-league-mudryk-meets-with-ukrainian-war-veteran-at-spurs-training-ground/fJsrp0WI/",
+     "source": "Flashscore",
+     "published": "2026-12-19T16:44:45+01:00",
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": ""
@@ -1542,33 +1571,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Spurs vs Pelicans prediction, player props and injury report for the NBA game in New Orleans, with Fox out and Wembanyama facing a leaky defence."
-    },
-    {
-     "title": "What happened to Dylan Harper? Live injury updates for Bulls vs. Spurs on Friday 12/18/26",
-     "url": "https://dknetwork.draftkings.com/2026/12/18/what-happened-to-dylan-harper-live-injury-updates-for-bulls-vs-spurs-on-friday-12-18-26/",
-     "source": "DraftKings Network Soccer",
-     "published": "2026-12-19T02:25:28+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Spurs guard Dylan Harper suffered an injury against the Bulls on Friday. Here is the latest on his status. The post What happened to Dylan Harper? Live injury updates for Bulls vs. Spurs on Friday 12/18/26 appeared first on DraftKings Network ."
-    },
-    {
-     "title": "Liverpool vs. Tottenham Hotspur injury, suspension list, predicted XIs",
-     "url": "https://www.sportsmole.co.uk/football/spurs/team-news/liverpool-vs-tottenham-hotspur-injury-suspension-list-predicted-xis_611368.html",
-     "source": "Sports Mole",
-     "published": "2026-12-18T17:30:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole rounds up all of the latest injury and suspension news ahead of Saturday's Premier League clash between Liverpool and Tottenham Hotspur."
-    },
-    {
-     "title": "Iraola admits Van Dijk doubtful for Tottenham clash and backs Isak after poor form",
-     "url": "https://www.soccerway.com/news/iraola-admits-van-dijk-doubtful-for-tottenham-clash-and-backs-isak-after-poor-form/tEUoK0M9/",
-     "source": "Soccerway",
-     "published": "2026-12-18T15:56:47+01:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": ""
     }
    ]
   },
@@ -1827,7 +1829,7 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 19,
+   "evidence_count": 18,
    "source_count": 5,
    "latest_evidence": "2026-12-13T13:30:00+00:00",
    "official_source_found": false,
