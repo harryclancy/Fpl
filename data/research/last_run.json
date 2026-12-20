@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 17,
- "ran_at": "2026-12-20T16:12:05+00:00",
- "seconds": 102.0,
+ "ran_at": "2026-12-20T20:35:34+00:00",
+ "seconds": 112.9,
  "sources_attempted": 78,
- "sources_readable": 55,
- "candidates_discovered": 589,
- "substantive_items": 235,
- "duplicates_removed": 25,
- "deeply_analysed": 73,
- "deep_read_failed": 17,
- "corpus_size": 17668,
+ "sources_readable": 57,
+ "candidates_discovered": 607,
+ "substantive_items": 227,
+ "duplicates_removed": 17,
+ "deeply_analysed": 72,
+ "deep_read_failed": 18,
+ "corpus_size": 17733,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "55/78 sources returned 235 articles"
+    "57/78 sources returned 227 articles"
    ]
   },
   "blackout": {
@@ -43,11 +43,9 @@
   "FPL Captain: nothing published in the last 10 days",
   "FPL Central: nothing published in the last 10 days",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
-  "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
   "Premier Fantasy Tools: nothing published in the last 10 days",
   "Draft Fantasy: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
-  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
   "FPL Rotation Planner: nothing published in the last 10 days",
@@ -1073,7 +1071,7 @@
   "Wirtz": {
    "player": "Wirtz",
    "club": "LIV",
-   "evidence_count": 47,
+   "evidence_count": 46,
    "source_count": 12,
    "latest_evidence": "2026-12-20T12:40:36+00:00",
    "official_source_found": true,
@@ -1691,7 +1689,7 @@
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 43,
+   "evidence_count": 42,
    "source_count": 12,
    "latest_evidence": "2026-12-20T12:45:00+00:00",
    "official_source_found": true,
@@ -1831,9 +1829,9 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 18,
+   "evidence_count": 19,
    "source_count": 5,
-   "latest_evidence": "2026-12-13T13:30:00+00:00",
+   "latest_evidence": "2026-12-20T16:15:00+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1858,6 +1856,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Arsenal v Man Utd team news: Konsa starts, Saliba + Calafiori benched",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/20/arsenal-v-man-utd-team-news-konsa-starts-saliba-calafiori-benched",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-20T16:15:00+00:00",
+     "matched_on": "konsa",
+     "kind": "team news",
+     "excerpt": "Two changes for Arsenal, three for United The post Arsenal v Man Utd team news: Konsa starts, Saliba + Calafiori benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "2pm team news: Konsa + Timber benched, Calafiori + Hinshelwood start",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/13/2pm-team-news-konsa-timber-benched-calafiori-hinshelwood-start",
@@ -1956,15 +1963,6 @@
      "matched_on": "konsa",
      "kind": "team news",
      "excerpt": "Arsenal could lose a first-team defender who has fallen out of favour with manager Mikel Arteta. The Gunners boast arguably the best backline in Europe at the moment, having conceded the fewest goals in the Premier League this term (just seven), and goalkeeper David Raya has already kept seven clean sheets in 11 fixtures. Part of Arsenal's strength at the back is in their depth – but that could be"
-    },
-    {
-     "title": "Arsenal dealt major transfer headache with ACL injury",
-     "url": "https://www.fourfourtwo.com/transfer/arsenal-dealt-major-transfer-headache-with-acl-injury",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-23T11:19:35+00:00",
-     "matched_on": "konsa",
-     "kind": "team news",
-     "excerpt": "Arsenal's January transfer plans have been thrown into chaos following an anterior cruciate ligament injury. The Gunners strengthened over the summer to bring in Ezri Konsa and Bruno Guimaraes in defence and midfield respectively, but with Gabriel Jesus, Gabriel Martinelli and Leandro Trossard all leaving in attack, only Christos Tzolis came into replace the trio. With Arsenal manager Mikel Arteta"
     }
    ]
   }
