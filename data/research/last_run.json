@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 17,
- "ran_at": "2026-12-20T10:53:31+00:00",
- "seconds": 97.4,
+ "ran_at": "2026-12-20T16:12:05+00:00",
+ "seconds": 102.0,
  "sources_attempted": 78,
- "sources_readable": 57,
- "candidates_discovered": 581,
- "substantive_items": 201,
- "duplicates_removed": 13,
- "deeply_analysed": 83,
- "deep_read_failed": 7,
- "corpus_size": 17617,
+ "sources_readable": 55,
+ "candidates_discovered": 589,
+ "substantive_items": 235,
+ "duplicates_removed": 25,
+ "deeply_analysed": 73,
+ "deep_read_failed": 17,
+ "corpus_size": 17668,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "57/78 sources returned 201 articles"
+    "55/78 sources returned 235 articles"
    ]
   },
   "blackout": {
@@ -43,9 +43,11 @@
   "FPL Captain: nothing published in the last 10 days",
   "FPL Central: nothing published in the last 10 days",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
+  "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
   "Premier Fantasy Tools: nothing published in the last 10 days",
   "Draft Fantasy: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
+  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
   "FPL Rotation Planner: nothing published in the last 10 days",
@@ -63,7 +65,7 @@
   "Raya": {
    "player": "Raya",
    "club": "ARS",
-   "evidence_count": 34,
+   "evidence_count": 32,
    "source_count": 13,
    "latest_evidence": "2026-12-11T13:18:28+00:00",
    "official_source_found": false,
@@ -791,9 +793,9 @@
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 58,
+   "evidence_count": 59,
    "source_count": 14,
-   "latest_evidence": "2026-12-19T22:56:00+00:00",
+   "latest_evidence": "2026-12-20T12:45:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -818,6 +820,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "TEAM NEWS | NETZ, SANGARÉ & MILENKOVIĆ START AGAINST TOFFEES",
+     "url": "https://www.nottinghamforest.co.uk/news/2026/december/20/team-news---netz--sangar----milenkovi--start-against-toffees/",
+     "source": "Nottingham Forest",
+     "published": "2026-12-20T12:45:00+00:00",
+     "matched_on": "gibbs white",
+     "kind": "team news",
+     "excerpt": "Forest line-up revealed Three changes from Sunderland draw Netz makes first Premier League start of season The Nottingham Forest starting XI for the Reds’ final home game of 2026 against Everton has been revealed. Oliver Glasner has made three changes from the side which picked up a point against Sunderland, with Luca Netz, Nikola Milenković and Ibrahim Sangaré all starting against the Toffees. Mu"
+    },
     {
      "title": "NFL Injury Report Friday Updates: Gibbs Returns, Bucky Officially Out",
      "url": "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-gibbs-returns-bucky-officially-out-152389",
@@ -916,15 +927,6 @@
      "matched_on": "gibbs",
      "kind": "team news",
      "excerpt": "Alex Hunter provides the latest injury update for Lions' running back Jahmyr Gibbs on Sunday, December 6. The post What happened to Jahmyr Gibbs? Live injury updates for Lions vs. Falcons on Sunday 12/6/26 appeared first on DraftKings Network ."
-    },
-    {
-     "title": "TEAM NEWS | NDOYE COMES INTO THE SIDE AGAINST BRIGHTON",
-     "url": "https://www.nottinghamforest.co.uk/news/2026/december/05/team-news---ndoye-comes-into-the-side-against-brighton/",
-     "source": "Nottingham Forest",
-     "published": "2026-12-05T16:15:00+00:00",
-     "matched_on": "gibbs white",
-     "kind": "team news",
-     "excerpt": "Forest team confirmed One change from side that started against Hull Milenković returns to the squad The Nottingham Forest line-up shows one change for the visit of Brighton & Hove Albion, with Dan Ndoye taking the place of the suspended Liam Delap. Ryan Yates continues in the middle of the park after opening the scoring against Hull City in midweek, when the Forest skipper replaced James McAtee a"
     }
    ]
   },
@@ -1071,9 +1073,9 @@
   "Wirtz": {
    "player": "Wirtz",
    "club": "LIV",
-   "evidence_count": 46,
+   "evidence_count": 47,
    "source_count": 12,
-   "latest_evidence": "2026-12-19T12:13:46+00:00",
+   "latest_evidence": "2026-12-20T12:40:36+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1211,7 +1213,7 @@
   "Thiago": {
    "player": "Thiago",
    "club": "BRE",
-   "evidence_count": 21,
+   "evidence_count": 20,
    "source_count": 10,
    "latest_evidence": "2026-12-20T10:30:00+00:00",
    "official_source_found": true,
@@ -1302,15 +1304,6 @@
      "excerpt": "Sports Mole takes an in-depth look at how Brentford could line up for Wednesday's Premier League game against Arsenal."
     },
     {
-     "title": "Brentford vs Everton prediction: Thiago Barry to score again as team news confirmed",
-     "url": "https://www.football365.com/match-preview/brentford-vs-everton-prediction-preview",
-     "source": "Football365",
-     "published": "2026-11-22T10:02:19+00:00",
-     "matched_on": "thiago",
-     "kind": "team news",
-     "excerpt": "All the team news and predictions ahead of the Premier League clash between Brentford and Everton."
-    },
-    {
      "title": "Match reports brentford 3 chelsea 0 premier league jaidon anthony igor thiago fabio carvalho",
      "url": "https://www.brentfordfc.com/en/news/article/match-reports-brentford-3-chelsea-0-premier-league-jaidon-anthony-igor-thiago-fabio-carvalho",
      "source": "Brentford",
@@ -1345,15 +1338,24 @@
      "matched_on": "thiago",
      "kind": "transfer",
      "excerpt": "Should you roll your transfer in FPL Gameweek 15? Weigh up Harvey Barnes and Igor Thiago, see when to sell Nicolas Jackson, and compare Erling Haaland and Bruno Fernandes for captaincy."
+    },
+    {
+     "title": "Gameweek 15 Preview – Thiago Troubles, European Takeaways, Transfer Tips, and More!",
+     "url": "https://full90fpl.com/gameweek-15-preview-2026/?utm_source=rss&utm_medium=rss&utm_campaign=gameweek-15-preview-2026",
+     "source": "Full90 FPL",
+     "published": "2026-12-10T14:40:48+00:00",
+     "matched_on": "thiago",
+     "kind": "transfer",
+     "excerpt": "FPL Gameweek 15 Preview – Thiago Troubles, European Takeaways, Transfer Tips, & More! Greetings all, and welcome to your Gameweek 15 preview. Gameweek 14 was a good laugh, wasn’t it? Started a Liverpool defender against Chelsea’s previously terrible attack, or an attacker against their previously terrible defence? You silly sausage! Started Nico Jackson against the […] The post Gameweek 15 Preview"
     }
    ]
   },
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 93,
+   "evidence_count": 92,
    "source_count": 18,
-   "latest_evidence": "2026-12-19T22:34:07+00:00",
+   "latest_evidence": "2026-12-20T12:47:07+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1492,8 +1494,8 @@
    "player": "Dubravka",
    "club": "TOT",
    "evidence_count": 6,
-   "source_count": 5,
-   "latest_evidence": "2026-12-19T21:06:27+00:00",
+   "source_count": 4,
+   "latest_evidence": "2026-12-20T02:00:07+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1519,6 +1521,15 @@
    "researched": true,
    "items": [
     {
+     "title": "Liverpool injury news: Virgil van Dijk injury update as Andoni Iraola provides latest on \"recovering\" star after Spurs win",
+     "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/news/return-date-iraola-on-recovering-van-dijk-after-reds-beat-spurs-at-anfield_611549.html",
+     "source": "Sports Mole",
+     "published": "2026-12-20T02:00:07+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Liverpool boss Andoni Iraola delivers an update on the timeline of Virgil van Dijk's recovery from injury following his side's win against Tottenham on Saturday."
+    },
+    {
      "title": "Liverpool 2-1 Tottenham: Why Andoni Iraola needs to \"dominate\" at Anfield as Spurs win fuels player doubts",
      "url": "https://www.sportsmole.co.uk/football/liverpool/feature/why-iraola-must-start-to-dominate-at-anfield-as-player-doubts-emerge_611545.html",
      "source": "Sports Mole",
@@ -1526,15 +1537,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Liverpool expert David Lynch gives his verdict on the Reds' 2-1 victory against Tottenham Hotspur in the Premier League, live from the Anfield press box."
-    },
-    {
-     "title": "Roberto De Zerbi reaction: What did Tottenham boss say in interview, post-match press conference?",
-     "url": "https://www.nbcsports.com/soccer/news/roberto-de-zerbi-reaction-what-did-spurs-manager-say-after-late-loss-at-liverpool",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-12-19T14:31:18-05:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": ""
     },
     {
      "title": "Liverpool v Spurs team news: No van Dijk again",
@@ -1691,7 +1693,7 @@
    "club": "EVE",
    "evidence_count": 43,
    "source_count": 12,
-   "latest_evidence": "2026-12-18T17:05:46+00:00",
+   "latest_evidence": "2026-12-20T12:45:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1716,6 +1718,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Everton XI Revealed For Nottingham Forest Test",
+     "url": "https://www.evertonfc.com/news/2026/december/20/everton-xi-revealed-for-nottingham-forest-test/",
+     "source": "Everton",
+     "published": "2026-12-20T12:45:00+00:00",
+     "matched_on": "barry",
+     "kind": "team news",
+     "excerpt": "Jarrad Branthwaite and Hayden Hackney return to the Everton starting XI for today's Premier League clash at Nottingham Forest (2pm GMT). Blues boss David Moyes makes two changes to the side that beat Fleetwood Town 4-0 in the Carabao Cup quarter-final on Thursday night. That sees Branthwaite come back into central defence alongside captain James Tarkowski ahead of Michael Keane, while Hackney is p"
+    },
     {
      "title": "FPL notes: Munoz OOP, Isak rested + Barry brace",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/18/fpl-notes-munoz-oop-isak-rested-barry-brace",
@@ -1814,15 +1825,6 @@
      "matched_on": "barry",
      "kind": "team news",
      "excerpt": "Everton were made to pay for missed chances as they let slip a first-half lead to fall to a 2-1 defeat at Aston Villa. The Blues made the perfect start on seven minutes when Thierno Barry flicked James Garner’s corner on for Jake O’Brien to head home from close range. But despite creating a host of opportunities to extend their advantage – Barry going closest with a header from Jack Grealish’s cro"
-    },
-    {
-     "title": "Everton Make Two Changes For Villa Clash",
-     "url": "https://www.evertonfc.com/news/2026/december/02/villa-team-news/",
-     "source": "Everton",
-     "published": "2026-12-02T18:59:00+00:00",
-     "matched_on": "barry",
-     "kind": "team news",
-     "excerpt": "Merlin Röhl and Ainsley Maitland-Niles start as David Moyes makes two changes for Everton's Premier League encounter at Aston Villa (8.15pm GMT). With the clash in the West Midlands coming three days after the 1-1 Merseyside derby draw at Hill Dickinson Stadium on Sunday, Röhl returns to the right wing ahead of Tyler Dibling in an attack that sees former Villan Jack Grealish on the left flank, Kie"
     }
    ]
   },
