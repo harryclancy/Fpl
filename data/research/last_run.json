@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 17,
- "ran_at": "2026-12-21T13:05:52+00:00",
- "seconds": 133.5,
+ "ran_at": "2026-12-21T23:37:32+00:00",
+ "seconds": 124.8,
  "sources_attempted": 78,
- "sources_readable": 58,
- "candidates_discovered": 651,
- "substantive_items": 260,
- "duplicates_removed": 11,
- "deeply_analysed": 62,
- "deep_read_failed": 28,
- "corpus_size": 17780,
+ "sources_readable": 57,
+ "candidates_discovered": 657,
+ "substantive_items": 287,
+ "duplicates_removed": 25,
+ "deeply_analysed": 63,
+ "deep_read_failed": 27,
+ "corpus_size": 17748,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "58/78 sources returned 260 articles"
+    "57/78 sources returned 287 articles"
    ]
   },
   "blackout": {
@@ -45,6 +45,7 @@
   "Premier Fantasy Tools: nothing published in the last 10 days",
   "Draft Fantasy: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
+  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
   "FPL Rotation Planner: nothing published in the last 10 days",
@@ -62,8 +63,8 @@
   "Raya": {
    "player": "Raya",
    "club": "ARS",
-   "evidence_count": 32,
-   "source_count": 13,
+   "evidence_count": 31,
+   "source_count": 12,
    "latest_evidence": "2026-12-11T13:18:28+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
@@ -650,9 +651,9 @@
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 49,
+   "evidence_count": 50,
    "source_count": 14,
-   "latest_evidence": "2026-12-17T21:01:03+00:00",
+   "latest_evidence": "2026-12-21T19:43:46+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -677,6 +678,24 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Chelsea news: Cole Palmer dropped for Aston Villa game, Xabi Alonso explains why",
+     "url": "https://www.sportsmole.co.uk/football/chelsea/news/alonso-reveals-reason-for-dropping-chelsea-star-palmer-against-villa_611612.html",
+     "source": "Sports Mole",
+     "published": "2026-12-21T19:43:46+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "Chelsea manager Xabi Alonso reveals the reason why Cole Palmer has been dropped from the starting lineup for Monday's Premier League fixture against Aston Villa."
+    },
+    {
+     "title": "Chelsea v Aston Villa team news: Palmer + Pedro subs",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/21/chelsea-v-aston-villa-team-news-palmer-pedro-subs",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-21T19:00:00+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "Three changes for Chelsea, four for Villa The post Chelsea v Aston Villa team news: Palmer + Pedro subs appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Manchester City and Chelsea show that the old rules of the academy no longer apply",
      "url": "https://www.fourfourtwo.com/person/coaches-managers/manchester-city-and-chelsea-show-that-the-old-rules-of-the-academy-no-longer-apply",
@@ -766,24 +785,6 @@
      "matched_on": "palmer",
      "kind": "team news",
      "excerpt": "Our FPL Gameweek 12 guide assesses the best Liverpool picks, whether to sell Erling Haaland for Alexander Isak or swap Cole Palmer for Bruno Fernandes, and the top DEFCON defenders. We also cover David Raya and João Pedro injury updates and the best captaincy options."
-    },
-    {
-     "title": "Wirtz, Cherki, Haaland, Palmer: Buy, keep or sell in Gameweek 12?",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-23T16:30:00+00:00",
-     "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "Five-time top 1k finisher Tom Freeman recommends who to buy, keep and sell The post Wirtz, Cherki, Haaland, Palmer: Buy, keep or sell in Gameweek 12? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "FPL notes: Chelsea collapse, Palmer poor + why no DCL bonus?",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/fpl-notes-chelsea-collapse-palmer-anonymous-no-dcl-bonus",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-23T12:45:00+00:00",
-     "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "FPL takeaways from Chelsea 1-4 Leeds The post FPL notes: Chelsea collapse, Palmer poor + why no DCL bonus? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
@@ -1070,7 +1071,7 @@
   "Wirtz": {
    "player": "Wirtz",
    "club": "LIV",
-   "evidence_count": 43,
+   "evidence_count": 42,
    "source_count": 12,
    "latest_evidence": "2026-12-21T10:37:35+00:00",
    "official_source_found": true,
@@ -1209,9 +1210,9 @@
   "Thiago": {
    "player": "Thiago",
    "club": "BRE",
-   "evidence_count": 20,
+   "evidence_count": 21,
    "source_count": 10,
-   "latest_evidence": "2026-12-20T10:30:00+00:00",
+   "latest_evidence": "2026-12-21T14:17:14+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1309,6 +1310,15 @@
      "excerpt": ""
     },
     {
+     "title": "Man Utd want 30-goal Premier League striker as first Pochettino signing in January",
+     "url": "https://www.football365.com/news/man-utd-thiago-brentford-transfer-first-pochettino-signing",
+     "source": "Football365",
+     "published": "2026-12-21T14:17:14+00:00",
+     "matched_on": "thiago",
+     "kind": "transfer",
+     "excerpt": "Man Utd have made an enquiry to sign Brentford striker Igor Thiago ahead of the January transfer window, according to reports."
+    },
+    {
      "title": "Real Madrid : why Jose Mourinho is making a mistake with Thiago Pitarch",
      "url": "https://www.sportsmole.co.uk/football/real-madrid/transfer-talk/feature/why-jose-mourinho-is-making-a-mistake-with-thiago-pitarch_611427.html",
      "source": "Sports Mole",
@@ -1334,24 +1344,15 @@
      "matched_on": "thiago",
      "kind": "transfer",
      "excerpt": "Should you roll your transfer in FPL Gameweek 15? Weigh up Harvey Barnes and Igor Thiago, see when to sell Nicolas Jackson, and compare Erling Haaland and Bruno Fernandes for captaincy."
-    },
-    {
-     "title": "Gameweek 15 Preview – Thiago Troubles, European Takeaways, Transfer Tips, and More!",
-     "url": "https://full90fpl.com/gameweek-15-preview-2026/?utm_source=rss&utm_medium=rss&utm_campaign=gameweek-15-preview-2026",
-     "source": "Full90 FPL",
-     "published": "2026-12-10T14:40:48+00:00",
-     "matched_on": "thiago",
-     "kind": "transfer",
-     "excerpt": "FPL Gameweek 15 Preview – Thiago Troubles, European Takeaways, Transfer Tips, & More! Greetings all, and welcome to your Gameweek 15 preview. Gameweek 14 was a good laugh, wasn’t it? Started a Liverpool defender against Chelsea’s previously terrible attack, or an attacker against their previously terrible defence? You silly sausage! Started Nico Jackson against the […] The post Gameweek 15 Preview"
     }
    ]
   },
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 101,
-   "source_count": 18,
-   "latest_evidence": "2026-12-21T10:02:00+00:00",
+   "evidence_count": 102,
+   "source_count": 19,
+   "latest_evidence": "2026-12-21T17:25:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1377,13 +1378,13 @@
    "researched": true,
    "items": [
     {
-     "title": "Who is the top scorer of 2026? Raphinha eases clear of stricken Harry Kane",
-     "url": "https://www.football365.com/news/top-scorers-2026-mbappe-haaland-kane",
-     "source": "Football365",
-     "published": "2026-12-21T08:05:59+00:00",
+     "title": "FPL notes: Haaland Triple Captain joy, Doku bonus + Gvardiol threat",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/21/fpl-notes-haaland-triple-captain-joy-doku-bonus-gvardiol-threat",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-21T17:25:00+00:00",
      "matched_on": "haaland",
      "kind": "team news",
-     "excerpt": "Harry Kane is miles clear as the leading scorer in 2026 among players from Europe’s top leagues, scoring his Bayern Munich goals at a daft rate."
+     "excerpt": "Fantasy takeaways from Man City 2-1 Hull The post FPL notes: Haaland Triple Captain joy, Doku bonus + Gvardiol threat appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
      "title": "Manchester City 2-1 Hull City",
@@ -1491,7 +1492,7 @@
    "club": "TOT",
    "evidence_count": 6,
    "source_count": 4,
-   "latest_evidence": "2026-12-20T02:00:07+00:00",
+   "latest_evidence": "2026-12-21T09:27:44+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1516,6 +1517,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "San Antonio Spurs vs. Milwaukee Bucks: Player props, injury report and prediction | NBA",
+     "url": "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/preview/san-antonio-spurs-vs-milwaukee-bucks-player-props-injury-report-and-prediction--nba_611593.html",
+     "source": "Sports Mole",
+     "published": "2026-12-21T09:27:44+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Spurs vs Bucks prediction, injury report and player props for Tuesday's NBA game, with team news, key matchups and betting tips."
+    },
     {
      "title": "Liverpool injury news: Virgil van Dijk injury update as Andoni Iraola provides latest on \"recovering\" star after Spurs win",
      "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/news/return-date-iraola-on-recovering-van-dijk-after-reds-beat-spurs-at-anfield_611549.html",
@@ -1551,15 +1561,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Liverpool take on Tottenham this evening. Get all the team news from Anfield here..."
-    },
-    {
-     "title": "Liverpool vs. Tottenham lineups confirmed: Dominik Szoboszlai, Virgil van Dijk, Trey Nyoni decisions",
-     "url": "https://www.sportsmole.co.uk/football/liverpool/news/szoboszlai-van-dijk-nyoni-decisions-liverpool-vs-spurs-team-news-confirmed_611536.html",
-     "source": "Sports Mole",
-     "published": "2026-12-19T16:19:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Liverpool and Tottenham Hotspur reveal their starting XIs for their Premier League battle at Anfield on Saturday."
     },
     {
      "title": "Mudryk meets with injured Ukrainian war veteran at Spurs training ground",
@@ -1687,8 +1688,8 @@
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 42,
-   "source_count": 12,
+   "evidence_count": 41,
+   "source_count": 11,
    "latest_evidence": "2026-12-20T12:45:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
@@ -1827,7 +1828,7 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 19,
+   "evidence_count": 18,
    "source_count": 5,
    "latest_evidence": "2026-12-20T16:15:00+00:00",
    "official_source_found": false,
