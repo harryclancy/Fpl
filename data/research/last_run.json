@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 17,
- "ran_at": "2026-12-21T23:37:32+00:00",
- "seconds": 124.8,
+ "ran_at": "2026-12-22T12:45:40+00:00",
+ "seconds": 131.3,
  "sources_attempted": 78,
- "sources_readable": 57,
- "candidates_discovered": 657,
- "substantive_items": 287,
- "duplicates_removed": 25,
- "deeply_analysed": 63,
- "deep_read_failed": 27,
- "corpus_size": 17748,
+ "sources_readable": 58,
+ "candidates_discovered": 634,
+ "substantive_items": 269,
+ "duplicates_removed": 16,
+ "deeply_analysed": 67,
+ "deep_read_failed": 23,
+ "corpus_size": 17781,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "57/78 sources returned 287 articles"
+    "58/78 sources returned 269 articles"
    ]
   },
   "blackout": {
@@ -45,7 +45,6 @@
   "Premier Fantasy Tools: nothing published in the last 10 days",
   "Draft Fantasy: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
-  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
   "FPL Rotation Planner: nothing published in the last 10 days",
@@ -63,8 +62,8 @@
   "Raya": {
    "player": "Raya",
    "club": "ARS",
-   "evidence_count": 31,
-   "source_count": 12,
+   "evidence_count": 22,
+   "source_count": 9,
    "latest_evidence": "2026-12-11T13:18:28+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
@@ -343,21 +342,19 @@
   "Kayode": {
    "player": "Kayode",
    "club": "BRE",
-   "evidence_count": 6,
-   "source_count": 5,
+   "evidence_count": 5,
+   "source_count": 4,
    "latest_evidence": "2026-12-12T06:47:40+00:00",
    "official_source_found": true,
-   "fpl_source_found": true,
+   "fpl_source_found": false,
    "team_news_found": true,
    "starting_status_assessed": true,
    "injury_status_assessed": true,
    "transfer_status_assessed": true,
    "role_assessed": true,
-   "fixtures_assessed": true,
+   "fixtures_assessed": false,
    "dimensions_covered": [
-    "fixtures",
     "injury",
-    "statistics",
     "tactics",
     "team news",
     "transfer"
@@ -366,15 +363,6 @@
    "priority": "normal",
    "researched": true,
    "items": [
-    {
-     "title": "Watch Brentford vs Everton: FREE stream",
-     "url": "https://www.fourfourtwo.com/competition/watch-brentford-vs-everton-premier-league-2026-27-free",
-     "source": "FourFourTwo FPL",
-     "published": "2026-11-23T17:00:00+00:00",
-     "matched_on": "kayode",
-     "kind": "team news",
-     "excerpt": "Watch Brentford vs Everton for free in the Premier League from anywhere in the world as Monday Night Football takes us to West London. Brentford vs Everton: Live Streams & TV Channels Match Detail Information Kick-off Time 8:00pm GMT / 3:00pm ET / 7:00am AEDT (Tue) Free Stream Idman TV (Azerbaijan) / USA Network via YouTube TV's 10-day free trial (US) TV & Streaming Sky Sports (UK) / Stan Sport (A"
-    },
     {
      "title": "Chargers kayode awosika sidelined for week 3",
      "url": "https://www.cbssports.com/fantasy/football/news/chargers-kayode-awosika-sidelined-for-week-3/",
@@ -651,9 +639,9 @@
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 50,
-   "source_count": 14,
-   "latest_evidence": "2026-12-21T19:43:46+00:00",
+   "evidence_count": 49,
+   "source_count": 13,
+   "latest_evidence": "2026-12-22T10:15:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -678,6 +666,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Pedro returns, why Palmer didn’t start + Alysson double",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-notes-pedro-returns-why-palmer-didnt-start-alysson-double",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-22T10:15:00+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "Notes from Chelsea 0-2 Villa The post FPL notes: Pedro returns, why Palmer didn’t start + Alysson double appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Chelsea news: Cole Palmer dropped for Aston Villa game, Xabi Alonso explains why",
      "url": "https://www.sportsmole.co.uk/football/chelsea/news/alonso-reveals-reason-for-dropping-chelsea-star-palmer-against-villa_611612.html",
@@ -776,24 +773,15 @@
      "matched_on": "palmer",
      "kind": "team news",
      "excerpt": "11-time top 25k finisher Milanista answers the burning questions The post Virgil or Jacquet? Give Palmer one more week? FPL Q&A appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "FPL Gameweek 12 Guide 2026/27: In Form Teams, Injury News And Captaincy",
-     "url": "https://tacticalfootballanalysis.com/fpl-gameweek-12-guide-2026-27-in-form-teams-injury-news-and-captaincy/",
-     "source": "Tactical Football Analysis",
-     "published": "2026-11-26T09:34:04+00:00",
-     "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "Our FPL Gameweek 12 guide assesses the best Liverpool picks, whether to sell Erling Haaland for Alexander Isak or swap Cole Palmer for Bruno Fernandes, and the top DEFCON defenders. We also cover David Raya and João Pedro injury updates and the best captaincy options."
     }
    ]
   },
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 63,
+   "evidence_count": 64,
    "source_count": 15,
-   "latest_evidence": "2026-12-21T04:41:10-05:00",
+   "latest_evidence": "2026-12-22T10:40:02+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -818,6 +806,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "What kit will Sunderland be wearing against Everton?",
+     "url": "https://www.safc.com/news/2026/december/22/what-kit-will-sunderland-be-wearing-against-everton-/",
+     "source": "Sunderland",
+     "published": "2026-12-22T10:40:02+00:00",
+     "matched_on": "white",
+     "kind": "team news",
+     "excerpt": "Sunderland are looking to maintain their unbeaten run in the Premier League when they take on Everton at the Hill Dickinson Stadium on Boxing Day. The Black Cats beat Newcastle earlier in December, before picking up hard-fought points against Nottingham Forest and Crystal Palace. A trip to Merseyside will see the Lads change out of the iconic red and white stripes, with Sunderland to wear the Pink"
+    },
     {
      "title": "TEAM NEWS | NETZ, SANGARÉ & MILENKOVIĆ START AGAINST TOFFEES",
      "url": "https://www.nottinghamforest.co.uk/news/2026/december/20/team-news---netz--sangar----milenkovi--start-against-toffees/",
@@ -916,15 +913,6 @@
      "matched_on": "gibbs white",
      "kind": "team news",
      "excerpt": "It's four games without a goal for Brighton - but a league-best nine clean sheets The post FPL notes: De Cuyper, Gross + Gibbs-White blank but threaten appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "What happened to Jahmyr Gibbs? Live injury updates for Lions vs. Falcons on Sunday 12/6/26",
-     "url": "https://dknetwork.draftkings.com/2026/12/06/what-happened-to-jahmyr-gibbs-live-injury-updates-for-lions-vs-falcons-on-sunday-12-6-26/",
-     "source": "DraftKings Network Soccer",
-     "published": "2026-12-06T20:56:34+00:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
-     "excerpt": "Alex Hunter provides the latest injury update for Lions' running back Jahmyr Gibbs on Sunday, December 6. The post What happened to Jahmyr Gibbs? Live injury updates for Lions vs. Falcons on Sunday 12/6/26 appeared first on DraftKings Network ."
     }
    ]
   },
@@ -1071,8 +1059,8 @@
   "Wirtz": {
    "player": "Wirtz",
    "club": "LIV",
-   "evidence_count": 42,
-   "source_count": 12,
+   "evidence_count": 38,
+   "source_count": 11,
    "latest_evidence": "2026-12-21T10:37:35+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
@@ -1188,15 +1176,6 @@
      "excerpt": "Bayern Munich are interested in signing Liverpool duo Florian Wirtz and Rio Ngumoha as doubts emerge over Michael Olise and Jamal Musiala."
     },
     {
-     "title": "Wirtz, Cherki, Haaland, Palmer: Buy, keep or sell in Gameweek 12?",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-23T16:30:00+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "Five-time top 1k finisher Tom Freeman recommends who to buy, keep and sell The post Wirtz, Cherki, Haaland, Palmer: Buy, keep or sell in Gameweek 12? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
      "title": "Why Dominik Szoboszlai is fighting for his Liverpool future",
      "url": "https://www.fourfourtwo.com/person/player/why-dominik-szoboszlai-is-fighting-for-his-liverpool-future",
      "source": "FourFourTwo FPL",
@@ -1204,6 +1183,15 @@
      "matched_on": "wirtz",
      "kind": "transfer",
      "excerpt": "There weren’t many bright things about last season for Liverpool, but the performances of Dominik Szoboszlai were one of them. The Hungarian was their Player of the Season, scoring 11 goals in all competitions, many of them stunners that highlighted the midfielder’s shooting ability from long range and set pieces. Only a few months on, Szoboszlai is now fighting to prove he belongs in Liverpool’s "
+    },
+    {
+     "title": "Florian Wirtz Scout Report At Liverpool 2026/2027: Has Jürgen Klopp Triggered His LFC Breakthrough? - Player Analysis",
+     "url": "https://tacticalfootballanalysis.com/florian-wirtz-scout-report-liverpool-2026-2027-tactics-analysis/",
+     "source": "Tactical Football Analysis",
+     "published": "2026-11-29T08:32:37+00:00",
+     "matched_on": "wirtz",
+     "kind": "transfer",
+     "excerpt": "Has Jürgen Klopp unlocked the best of Florian Wirtz, and is his man of the match performance against Manchester United a sign of things to come at Liverpool? This Florian Wirtz scout report and player analysis addresses that question, by examining his role in and out of possession for both"
     }
    ]
   },
@@ -1350,9 +1338,9 @@
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 102,
+   "evidence_count": 101,
    "source_count": 19,
-   "latest_evidence": "2026-12-21T17:25:00+00:00",
+   "latest_evidence": "2026-12-22T11:33:31+01:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1492,8 +1480,8 @@
    "club": "TOT",
    "evidence_count": 6,
    "source_count": 4,
-   "latest_evidence": "2026-12-21T09:27:44+00:00",
-   "official_source_found": false,
+   "latest_evidence": "2026-12-21T23:21:48+00:00",
+   "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
    "starting_status_assessed": true,
@@ -1517,6 +1505,24 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Wemby, Vassell, Jaquez & Herro's status for Bucks-Spurs: Injuries, Odds, How to Watch & Starters",
+     "url": "https://www.si.com/nba/bucks/onsi/wemby-vassell-jaquez-herro-s-status-for-bucks-spurs-injuries-odds-how-to-watch-starters-01maddfdteeq?utm_source=RSS",
+     "source": "Sports Illustrated FPL",
+     "published": "2026-12-21T23:21:48+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Previewing Monday's matchup between the Milwaukee Bucks and San Antonio Spurs. Also includes: injury reports, betting odds, game information, starting lineups, storylines, quotes and more."
+    },
+    {
+     "title": "Spurs U21s 3 Albion U21s 2: Unbeaten run ends",
+     "url": "https://www.brightonandhovealbion.com/media-article/spurs-u21s-3-albion-u21s-2-unbeaten-run-ends",
+     "source": "Brighton & Hove Albion",
+     "published": "2026-12-21T21:00:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Spurs come from 2-0 down to win game in injury time against ten-man Albion."
+    },
     {
      "title": "San Antonio Spurs vs. Milwaukee Bucks: Player props, injury report and prediction | NBA",
      "url": "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/preview/san-antonio-spurs-vs-milwaukee-bucks-player-props-injury-report-and-prediction--nba_611593.html",
@@ -1552,24 +1558,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Liverpool v Tottenham Hotspur rounds off the day’s Premier League action. Kick-off at Anfield is at 5.30pm GMT. ... The post Liverpool v Spurs team news: No van Dijk again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Liverpool v Tottenham: Confirmed team news and line-ups from Anfield",
-     "url": "https://www.101greatgoals.com/football/premier-league/liverpool-v-tottenham-confirmed-team-news-line-ups-from-anfield/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-19T16:19:59+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Liverpool take on Tottenham this evening. Get all the team news from Anfield here..."
-    },
-    {
-     "title": "Mudryk meets with injured Ukrainian war veteran at Spurs training ground",
-     "url": "https://www.flashscore.com/news/soccer-premier-league-mudryk-meets-with-ukrainian-war-veteran-at-spurs-training-ground/fJsrp0WI/",
-     "source": "Flashscore",
-     "published": "2026-12-19T16:44:45+01:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": ""
     }
    ]
   },
@@ -1688,7 +1676,7 @@
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 41,
+   "evidence_count": 38,
    "source_count": 11,
    "latest_evidence": "2026-12-20T12:45:00+00:00",
    "official_source_found": true,

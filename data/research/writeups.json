@@ -1,21 +1,21 @@
 {
  "note": "Homepage prose, composed from data/research/corpus.json. Every claim is a sentence quoted from a retrieved article and attributed to its outlet; `evidence_used` holds the URLs behind each write-up. No language model and no paid API is involved — see analysis/writeup.py.",
- "generated": "2026-12-21T23:37:32+00:00",
+ "generated": "2026-12-22T12:45:40+00:00",
  "gameweek": 17,
- "corpus_size": 17748,
+ "corpus_size": 17781,
  "players": {
   "Raya": {
    "player": "Raya",
    "club": "ARS",
    "status": "Latest on Raya — Fantasy Football Scout, 29 Nov: “TEAM NEWS David Raya starts for Arsenal, having recovered from the shoulder injury he picked up at Newcastle United last week.” Sports Mole, 29 Nov: “All eyes were on whether Arsenal number one David Raya would be fit to face the Citizens, after a shoulder injury he sustained against Newcastle United last weekend proved less serious than first feared.”",
-   "why_here": "Raya is in the starting eleven this week at £6.2m as a GKP. The selection rests on 31 retrieved item(s) from 12 source(s), the most recent dated 08 Dec.",
+   "why_here": "Raya is in the starting eleven this week at £6.2m as a GKP. The selection rests on 22 retrieved item(s) from 9 source(s), the most recent dated 08 Dec.",
    "case_for": "What supports keeping him: 101 Great Goals — Fantasy, 29 Nov: “David Raya returns in goal having suffered a shoulder injury against Newcastle.” Sports Mole, 29 Nov: “Mikel Arteta naturally kept his cards close to his chest in his pre-game press conference, but Raya has been passed fit to make the starting lineup as Kepa Arrizabalaga drops out.” Football365, 29 Nov: “Chelsea legend John Terry has lauded Arsenal star David Raya as the “best goalkeeper in the world” ahead of the Manchester City match.”",
    "case_against": "What argues against him: FourFourTwo FPL, 08 Dec: “Moves are reportedly afoot to add Jurrien Timber , Raya and Piero Hincapie to that list however doubts exist over whether Odegaard’s stay in north London will be extended.” Sports Mole, 27 Nov: “However, goalkeeper Raya was substituted against Newcastle United last weekend due to a shoulder injury, and Arteta has not confirmed whether he will be in the team against City.” Sports Mole, 27 Nov: “Raya is arguably the best shot-stopper in the league, and his ability to claim crosses and smother efforts will be missed if he cannot make the XI on Sunday.”",
    "expected_minutes": "Sources disagree on his minutes, which is itself the finding — Fantasy Football Scout, 30 Nov: “RAYA FIT… BUT RICE MISSES OUT As for Arsenal, much of the pre-match chatter was about whether one of their star men was going to be absent.” Fantasy Football Scout, 30 Nov: “David Raya (£6.2m) passed a fitness test to make a swift recovery from the injury that forced him off in Gameweek 11, but the equally influential Declan Rice (£7.5m) was nowhere to be seen.”",
    "developments": "Recent developments — NBC Sports Rotoworld PL, 07 Dec: “Two of the favorites to win the competition meet in London, and when asked if facing Real Madrid comes at a good time for Arsenal to make a statement after all of the recent draws, Raya’s eyes lit up.” NBC Sports Rotoworld PL, 07 Dec: ““It doesn’t get bigger and it doesn’t get better than that, playing against Real Madrid one of the best teams in the world and in history,” Raya told Pro Soccer Talk after the draw at Spurs on Sunday .” Football365, 29 Nov: “Raya has surpassed all expectations since joining Arsenal from Brentford for around £27m as an upgrade on Aaron Ramsdale.”",
    "outlook": "On the coming weeks — Fantasy Football Scout, 27 Nov: “Raya’s injury: What to do in each FPL scenario Enzo Maresca, Mauricio Pochettino and Andoni Iraola are among the other top-flight bosses facing the media today.” Fantasy Football Scout, 26 Nov: “As we await an update on David Raya (£6.2m) in Mikel Arteta’s Friday press conference, Obay looks at the options available to FPL managers, whatever happens.”",
    "confidence": "high",
-   "evidence_count": 31,
+   "evidence_count": 22,
    "evidence_used": [
     "https://www.fourfourtwo.com/person/player/declan-rice-usurps-bukayo-saka-after-latest-arsenal-development",
     "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-rice-injury-update-why-cherki-was-left-out",
@@ -33,15 +33,12 @@
    "sources_used": [
     "101 Great Goals — Fantasy",
     "Fantasy Football Scout",
-    "Flashscore",
     "Football365",
     "FourFourTwo FPL",
     "Full90 FPL",
     "NBC Sports Rotoworld PL",
     "OneFPL",
-    "Sports Illustrated FPL",
     "Sports Mole",
-    "Statz.ai FPL",
     "Tactical Football Analysis"
    ],
    "quotes": [
@@ -352,175 +349,6 @@
      ]
     },
     {
-     "text": "Arteta confirms Raya needs no surgery: Arsenal's keeper Arsenal keep Raya with seven clean sheets in 11 games Arsenal goalkeeper David Raya does not need surgery on the shoulder injury he suffered, Mikel Arteta has confirmed, and the problem is 'not too serious'.",
-     "source": "Statz.ai FPL",
-     "url": "https://statz.ai/news/arsenal-keep-raya-with-seven-clean-sheets-in-11-games",
-     "published": "2026-11-23T16:15:51+00:00",
-     "tone": "neutral",
-     "topics": [
-      "injury",
-      "fixtures"
-     ]
-    },
-    {
-     "text": "Raya has kept seven clean sheets in 11 league games, and Arsenal have conceded only seven goals all season in the division.",
-     "source": "Statz.ai FPL",
-     "url": "https://statz.ai/news/arsenal-keep-raya-with-seven-clean-sheets-in-11-games",
-     "published": "2026-11-23T16:15:51+00:00",
-     "tone": "positive",
-     "topics": [
-      "fixtures"
-     ]
-    },
-    {
-     "text": "With the pain that he was showing immediately after the action, we were all quite worried, but he seems to be better than what we expected.\" The Arsenal boss was pushed for more details but said it was too early to say when Raya would be back in action, with a game against Manchester City looming at the weekend.",
-     "source": "Flashscore",
-     "url": "https://www.flashscore.com/news/soccer-premier-league-arteta-says-raya-s-injury-doesn-t-look-too-serious-despite-initial-concerns/v7orXc7K/",
-     "published": "2026-11-23T15:49:29+01:00",
-     "tone": "neutral",
-     "topics": []
-    },
-    {
-     "text": "Understudies Arrizabalaga and Frenchman Illan Meslier took part in Monday's training session but Arteta refused to be drawn on who would play against Dortmund at the Emirates Raya played a key role as Arsenal ended a 22-year wait for a Premier League title last season and had started this campaign with seven clean sheets in 10 matches before the match in Newcastle.",
-     "source": "Flashscore",
-     "url": "https://www.flashscore.com/news/soccer-premier-league-arteta-says-raya-s-injury-doesn-t-look-too-serious-despite-initial-concerns/v7orXc7K/",
-     "published": "2026-11-23T15:49:29+01:00",
-     "tone": "positive",
-     "topics": [
-      "tactics",
-      "fixtures"
-     ]
-    },
-    {
-     "text": "Raya exited Saturday’s 2–2 draw with Newcastle United holding his arm after suffering an injury in what initially did not seem to be significant contact with Magpies striker William Osula.",
-     "source": "Sports Illustrated FPL",
-     "url": "https://www.si.com/soccer/david-raya-injury-update-fresh-concern-arsenal?utm_source=RSS",
-     "published": "2026-11-23T15:30:00+00:00",
-     "tone": "negative",
-     "topics": [
-      "injury"
-     ]
-    },
-    {
-     "text": "Arteta was asked whether Raya could return as soon as this weekend’s mammoth meeting with Manchester City .",
-     "source": "Sports Illustrated FPL",
-     "url": "https://www.si.com/soccer/david-raya-injury-update-fresh-concern-arsenal?utm_source=RSS",
-     "published": "2026-11-23T15:30:00+00:00",
-     "tone": "neutral",
-     "topics": []
-    },
-    {
-     "text": "He does not need to have surgery which was the worry as that would rule him out for months so let’s see.” Kepa likely to start in goal for Arsenal against Dortmund Raya is arguably Arsenal’s most important player following a string of brilliant performances since joining from Brentford, initially on loan, three years ago.",
-     "source": "101 Great Goals — Fantasy",
-     "url": "https://www.101greatgoals.com/football/champions-league/relief-for-mikel-arteta-arsenal-david-raya-avoids-surgery-on-injured-arm/",
-     "published": "2026-11-23T14:40:07+00:00",
-     "tone": "neutral",
-     "topics": [
-      "transfer"
-     ]
-    },
-    {
-     "text": "The hope is Raya will be ready to return for Sunday’s game with Manchester City.",
-     "source": "101 Great Goals — Fantasy",
-     "url": "https://www.101greatgoals.com/football/champions-league/relief-for-mikel-arteta-arsenal-david-raya-avoids-surgery-on-injured-arm/",
-     "published": "2026-11-23T14:40:07+00:00",
-     "tone": "neutral",
-     "topics": []
-    },
-    {
-     "text": "Arsenal team news David Raya will miss out for Arsenal with a shoulder injury; Kepa Arrizabalaga will take his place.",
-     "source": "Football365",
-     "url": "https://www.football365.com/match-preview/arsenal-vs-borussia-dortmund-preview-gunners-vulnerable-with-david-raya-set-to-miss-out",
-     "published": "2026-11-23T14:28:55+00:00",
-     "tone": "negative",
-     "topics": [
-      "team news",
-      "injury"
-     ]
-    },
-    {
-     "text": "Add in Arsenal without goalkeeper David Raya and Dortmund may have the opportunity to make life uncomfortable for the hosts.",
-     "source": "Football365",
-     "url": "https://www.football365.com/match-preview/arsenal-vs-borussia-dortmund-preview-gunners-vulnerable-with-david-raya-set-to-miss-out",
-     "published": "2026-11-23T14:28:55+00:00",
-     "tone": "positive",
-     "topics": []
-    },
-    {
-     "text": "Arsenal boss Mikel Arteta has revealed that David Raya won’t be fit to face Borussia Dortmund in the Champions League but his injury “doesn’t look too serious”.",
-     "source": "Football365",
-     "url": "https://www.football365.com/news/arsenal-arteta-raya-injury-update-dortmund",
-     "published": "2026-11-23T14:22:50+00:00",
-     "tone": "neutral",
-     "topics": [
-      "injury",
-      "rotation"
-     ]
-    },
-    {
-     "text": "Raya required treatment on the pitch and was eventually replaced by Kepa Arrizabalaga with Arsenal fans fearing a big loss if the former Blackburn Rovers man faced a long spell on the sidelines.",
-     "source": "Football365",
-     "url": "https://www.football365.com/news/arsenal-arteta-raya-injury-update-dortmund",
-     "published": "2026-11-23T14:22:50+00:00",
-     "tone": "neutral",
-     "topics": []
-    },
-    {
-     "text": "The Spain international collided with Newcastle United striker Will Osula in the second half of Saturday's 2-2 Premier League draw and had to be replaced by Kepa Arrizabalaga Raya was in visible pain as an Arsenal physio supported his arm and shoulder, and Arteta admitted at full time that his number one having to come off was \"not good news\".",
-     "source": "Sports Mole",
-     "url": "https://www.sportsmole.co.uk/football/arsenal/champions-league/news/could-not-handle-the-pain-arteta-issues-raya-update-after-worrying-photo_609696.html",
-     "published": "2026-11-23T14:15:11+00:00",
-     "tone": "neutral",
-     "topics": []
-    },
-    {
-     "text": "The Arsenal boss also revealed that Raya would undergo an MRI scan on Sunday to assess the seriousness of the issue, and on the same day, he was photographed with his arm in a sling in London.",
-     "source": "Sports Mole",
-     "url": "https://www.sportsmole.co.uk/football/arsenal/champions-league/news/could-not-handle-the-pain-arteta-issues-raya-update-after-worrying-photo_609696.html",
-     "published": "2026-11-23T14:15:11+00:00",
-     "tone": "neutral",
-     "topics": [
-      "injury"
-     ]
-    },
-    {
-     "text": "Saka will not be available till mid-to-late December , while Zubimendi was ruled out for “a few weeks” just last Friday The third absentee, again as expected, was David Raya .",
-     "source": "Fantasy Football Scout",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/raya-injury-latest-latest-fpl-team-news-pre-gameweek-12",
-     "published": "2026-11-23T13:40:00+00:00",
-     "tone": "negative",
-     "topics": [
-      "injury"
-     ]
-    },
-    {
-     "text": "Raya will miss Tuesday’s clash with Borussia Dortmund but, encouragingly, Arteta said the Spaniard’s issue “doesn’t look too serious”.",
-     "source": "Fantasy Football Scout",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/raya-injury-latest-latest-fpl-team-news-pre-gameweek-12",
-     "published": "2026-11-23T13:40:00+00:00",
-     "tone": "negative",
-     "topics": []
-    },
-    {
-     "text": "As you’ll no doubt know by now, David Raya (£6.3m), Fantasy Premier League’s (FPL) top-scoring and most-owned goalkeeper, picked up a shoulder injury against Newcastle United on Saturday.",
-     "source": "Fantasy Football Scout",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/what-to-do-with-injured-raya-in-fpl",
-     "published": "2026-11-23T13:30:00+00:00",
-     "tone": "negative",
-     "topics": [
-      "injury",
-      "fpl advice"
-     ]
-    },
-    {
-     "text": "However, the initial news from Mikel Arteta on Raya sounds positive and “better than what we expected”.",
-     "source": "Fantasy Football Scout",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/what-to-do-with-injured-raya-in-fpl",
-     "published": "2026-11-23T13:30:00+00:00",
-     "tone": "neutral",
-     "topics": []
-    },
-    {
      "text": "David Raya FPL: Is Arsenal's £6.0m GK Worth It? | OneFPL Loading OneFPL page In this article sections The short answer David Raya (£6.0m) strengthened his case as FPL's premium goalkeeper with a penalty save and clean sheet at Sunderland.",
      "source": "OneFPL",
      "url": "https://onefpl.com/blog/david-raya-fpl-2026-27",
@@ -729,16 +557,15 @@
    "player": "Kayode",
    "club": "BRE",
    "status": "Latest on Kayode — Sports Mole, 12 Dec: “According to a report from TeamTalk , Kayode is considered indispensable to Keith Andrews's side, with the club having no intention of letting him leave in January.”",
-   "why_here": "Kayode is in the starting eleven this week at £4.5m as a DEF. The selection rests on 6 retrieved item(s) from 5 source(s), the most recent dated 12 Dec.",
+   "why_here": "Kayode is in the starting eleven this week at £4.5m as a DEF. The selection rests on 5 retrieved item(s) from 4 source(s), the most recent dated 12 Dec.",
    "case_for": "",
    "case_against": "",
    "expected_minutes": "No retrieved article addresses his selection or fitness. Minutes are unassessed rather than secure — the difference matters, and the old system used to report the second when it meant the first.",
    "developments": "Recent developments — Sports Mole, 12 Dec: “Michael Kayode: Potential replacement for Jeremie Frimpong at Liverpool? © Imago / IMAGO / Mark Pain The Reds have been tracking Kayode's progress for some time, and he could emerge as an interesting option in January, even though the club have other pressing issues to address.” Football365, 11 Dec: “Liverpool are exploring a possible move to sign Brentford right-back Michael Kayode but face competition from Man City, according to reports.”",
    "outlook": "No retrieved item discusses his next few gameweeks, so the outlook below rests on the fixture list alone rather than on anyone's analysis.",
    "confidence": "high",
-   "evidence_count": 6,
+   "evidence_count": 5,
    "evidence_used": [
-    "https://www.fourfourtwo.com/competition/watch-brentford-vs-everton-premier-league-2026-27-free",
     "https://www.cbssports.com/fantasy/football/news/chargers-kayode-awosika-sidelined-for-week-3/",
     "https://www.brentfordfc.com/en/news/article/first-team-confirmed-team-news-brentford-v-chelsea-premier-league-michael-kayode-mikkel-damsgaard-",
     "https://www.sportsmole.co.uk/football/liverpool/transfer-talk/news/liverpool-man-city-battle-for-gbp50m-pl-defender_611060.html",
@@ -749,7 +576,6 @@
     "Brentford",
     "CBS Sports Soccer",
     "Football365",
-    "FourFourTwo FPL",
     "Sports Mole"
    ],
    "quotes": [
@@ -855,15 +681,16 @@
    "player": "Palmer",
    "club": "CHE",
    "status": "Latest on Palmer — Football365, 03 Dec: “Former Premier League striker Gabby Agbonlahor insists Chelsea boss Xabi Alonso should drop Cole Palmer in order to get Estevao into his starting XI.” Football365, 03 Dec: “Agbonlahor reckons that dropping Palmer would be the best way to get Estevao into the Chelsea starting XI under Alonso.”",
-   "why_here": "Palmer is in the starting eleven this week at £9.5m as a MID. The selection rests on 50 retrieved item(s) from 14 source(s), the most recent dated 21 Dec.",
-   "case_for": "What supports keeping him: Sports Mole, 21 Dec: “Despite having scored against Manchester City last time out, Palmer has struggled for form and consistency since Alonso's arrival.” Flashscore, 12 Dec: “One player facing his former side this weekend is Cole Palmer , the England star who has now delivered just one goal in his last 11 games, which came from a penalty against Manchester United Speaking on behalf of football betting site Sky Bet Gallas revealed that the media sunk their teeth into Palmer, who has potentially lost confidence since his World Cup snub.” Fantasy Football Scout, 06 Dec: “In the bad moments, you have to be critical, but in the good moments as well, because we can still do better.” – Xabi Alonso A couple more strong performances would be an ideal audition ahead of when the really good stuff starts in Gameweek 17: PALMER MUCH MORE OF A THREAT That goes for Cole Palmer (£9.6m) and Morgan Rogers (£8.1m), too.”",
+   "why_here": "Palmer is in the starting eleven this week at £9.5m as a MID. The selection rests on 49 retrieved item(s) from 13 source(s), the most recent dated 22 Dec.",
+   "case_for": "What supports keeping him: Fantasy Football Scout, 22 Dec: “WHY PALMER DIDN’T START There was frustration for Palmer owners as the midfielder had to settle for a place on the bench.” Sports Mole, 21 Dec: “Despite having scored against Manchester City last time out, Palmer has struggled for form and consistency since Alonso's arrival.” Flashscore, 12 Dec: “One player facing his former side this weekend is Cole Palmer , the England star who has now delivered just one goal in his last 11 games, which came from a penalty against Manchester United Speaking on behalf of football betting site Sky Bet Gallas revealed that the media sunk their teeth into Palmer, who has potentially lost confidence since his World Cup snub.”",
    "case_against": "What argues against him: Football365, 12 Dec: “The commentators missed few chances to josh it up at Palmer and Morgan Rogers’ week, with a couple of particular highlights.” FourFourTwo FPL, 12 Dec: “Enzo Maresca would no doubt take Palmer and Rogers in his first-team squad at the Etihad.” Football365, 03 Dec: “READ: Estevao spares Xabi Alonso from the Chelsea sack as Cole Palmer faces Blues axe But Colwill pounced on a loose ball in the box to draw them level before substitute Estevao – who came on to the delight of the Stamford Bridge fans and excelled in his cameo – drove at the Palace defence and fired in the winner at Dean Henderson’s near post.”",
    "expected_minutes": "Sources disagree on his minutes, which is itself the finding — Sports Mole, 21 Dec: “Speaking to Sky Sports before the match, Alonso confirmed that Palmer was not necessarily 100% fit for the contest at Stamford Bridge. © Iconsport / David Klein / Sportimage Alonso reveals reason for Palmer being dropped for Aston Villa match When quizzed on the England international, he said: \"During the week he had a cold.” Fantasy Football Scout, 21 Dec: “TEAM NEWS The headline FPL team news is that Cole Palmer is on the bench for Chelsea after being ill in the lead-up to the match… He’s joined on the bench by Joao Pedro , who returns to the matchday squad after injury.”",
-   "developments": "Recent developments — Fantasy Football Scout, 21 Dec: “Open Controls Permalink Login To Reply JohnnyB10 36 mins ago 93p, only Palmer and Isak not returning, and still not so good lol.” Sports Illustrated FPL, 17 Dec: “Plus, Bucky Irving, LeBron Conspiracies and NFL Week 15 Dec 17, 2026 · 46:39 Broads … we are SO excited for today’s show because Jesse Palmer, former NFL quarterback, college football analyst and host of ABC’s “The Bachelor” is on the pod today!!!!!” Sports Mole, 12 Dec: “Rogers rose above Marc Guehi to flick home a 75th-minute header from a Pedro Neto corner, before Palmer calmly slotted past Gianluigi Donnarumma three minutes later after a lengthy VAR review confirmed Ruben Dias had played him onside.”",
+   "developments": "Recent developments — Fantasy Football Scout, 22 Dec: “From the return of Joao Pedro (£7.5m) and the latest on Cole Palmer (£9.5m) to the explosive form of Alysson (£5.0m), we discuss the key Fantasy Premier League (FPL) talking points in our latest Scout Notes.” Fantasy Football Scout, 21 Dec: “Open Controls Permalink Login To Reply JohnnyB10 36 mins ago 93p, only Palmer and Isak not returning, and still not so good lol.” Sports Illustrated FPL, 17 Dec: “Plus, Bucky Irving, LeBron Conspiracies and NFL Week 15 Dec 17, 2026 · 46:39 Broads … we are SO excited for today’s show because Jesse Palmer, former NFL quarterback, college football analyst and host of ABC’s “The Bachelor” is on the pod today!!!!!”",
    "outlook": "On the coming weeks — Sports Mole, 12 Dec: “That's all it was.\" PALMER &amp; ROGERS ⛓️‍?? https://t.co/XPOWG9O3JF — Chelsea Photos (@ChelseaInPhotos) December 12, 2026 Chelsea duo draw a line under incident as unbeaten run continues © Imago / APL Pressed on whether the off-field episode had crossed a line, Rogers insisted neither player had gone too far and declared the matter firmly in the past.” FourFourTwo FPL, 10 Dec: “Chelsea signed Morgan Rogers from Aston Villa for a British record transfer fee in the summer, uniting him with a good friend in the distinctive shape of fellow England international Cole Palmer The pair have been in the spotlight this week after they were reportedly part of a large group of revellers kicked out of a hotel in London in the early hours of Monday morning.”",
    "confidence": "high",
-   "evidence_count": 50,
+   "evidence_count": 49,
    "evidence_used": [
+    "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-notes-pedro-returns-why-palmer-didnt-start-alysson-double",
     "https://www.sportsmole.co.uk/football/chelsea/news/alonso-reveals-reason-for-dropping-chelsea-star-palmer-against-villa_611612.html",
     "https://www.fantasyfootballscout.co.uk/2026/12/21/chelsea-v-aston-villa-team-news-palmer-pedro-subs",
     "https://www.fourfourtwo.com/person/coaches-managers/manchester-city-and-chelsea-show-that-the-old-rules-of-the-academy-no-longer-apply",
@@ -874,11 +701,9 @@
     "https://www.football365.com/news/chelsea-xabi-alonso-urged-drop-cole-palmer-liverpool-angry-claim",
     "https://www.sportsmole.co.uk/football/chelsea/predicted-lineups/palmer-out-estevao-in-predicted-chelsea-xi-vs-liverpool_610405.html",
     "https://www.fourfourtwo.com/competition/watch-chelsea-vs-crystal-palace-premier-league-2026-27",
-    "https://www.fantasyfootballscout.co.uk/2026/12/01/virgil-or-jacquet-give-palmer-one-more-week-fpl-qa",
-    "https://tacticalfootballanalysis.com/fpl-gameweek-12-guide-2026-27-in-form-teams-injury-news-and-captaincy/"
+    "https://www.fantasyfootballscout.co.uk/2026/12/01/virgil-or-jacquet-give-palmer-one-more-week-fpl-qa"
    ],
    "sources_used": [
-    "Brighton & Hove Albion",
     "CBS Sports Soccer",
     "Chelsea",
     "FPL Captain",
@@ -894,6 +719,24 @@
     "Tactical Football Analysis"
    ],
    "quotes": [
+    {
+     "text": "From the return of Joao Pedro (£7.5m) and the latest on Cole Palmer (£9.5m) to the explosive form of Alysson (£5.0m), we discuss the key Fantasy Premier League (FPL) talking points in our latest Scout Notes.",
+     "source": "Fantasy Football Scout",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-notes-pedro-returns-why-palmer-didnt-start-alysson-double",
+     "published": "2026-12-22T10:15:00+00:00",
+     "tone": "neutral",
+     "topics": [
+      "fpl advice"
+     ]
+    },
+    {
+     "text": "WHY PALMER DIDN’T START There was frustration for Palmer owners as the midfielder had to settle for a place on the bench.",
+     "source": "Fantasy Football Scout",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-notes-pedro-returns-why-palmer-didnt-start-alysson-double",
+     "published": "2026-12-22T10:15:00+00:00",
+     "tone": "positive",
+     "topics": []
+    },
     {
      "text": "Despite having scored against Manchester City last time out, Palmer has struggled for form and consistency since Alonso's arrival.",
      "source": "Sports Mole",
@@ -1312,48 +1155,6 @@
      "topics": []
     },
     {
-     "text": "Isaac Gleave 2026-11-23T21:00+00:00 Younes Ibrahim celebrates after coming off the bench to score. ð·Paul Hazlewood Albion remained top of PL2 Cup Group F after a 2-1 win over West Ham on a freezing night at the American Express Elite Football Performance Centre. Bailey Palmer put Albion ahead in the first half with a fabulous curled finish high into the top corner.",
-     "source": "Brighton & Hove Albion",
-     "url": "https://www.brightonandhovealbion.com/media-article/albion-u21s-2-west-ham-u21s-1-palmer-and-ibrahim-on-target",
-     "published": "2026-11-23T21:00:00+00:00",
-     "tone": "neutral",
-     "topics": [
-      "match report",
-      "tactics",
-      "set pieces"
-     ]
-    },
-    {
-     "text": "Valentin Joseph had a flurry of early efforts blocked in the box before Palmer drilled one into the arms of Lanre Awesu.",
-     "source": "Brighton & Hove Albion",
-     "url": "https://www.brightonandhovealbion.com/media-article/albion-u21s-2-west-ham-u21s-1-palmer-and-ibrahim-on-target",
-     "published": "2026-11-23T21:00:00+00:00",
-     "tone": "neutral",
-     "topics": []
-    },
-    {
-     "text": "VERDICT: KEEP COLE PALMER And for those managers who would like to add Fernandes to their squads in the hope of some improved form under Mauricio Pochettino, likely with the captaincy in Gameweeks 12 and 14 in mind, selling Cole Palmer (£9.8m) is probably the more appealing way to raise funds.",
-     "source": "Fantasy Football Scout",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12",
-     "published": "2026-11-23T16:30:00+00:00",
-     "tone": "neutral",
-     "topics": [
-      "fpl advice"
-     ]
-    },
-    {
-     "text": "In truth, however, Palmer has been nowhere near his best for some time, with his non-penalty xGI of 3.04 in 2026/27 bettered by 29 other FPL midfielders.",
-     "source": "Fantasy Football Scout",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12",
-     "published": "2026-11-23T16:30:00+00:00",
-     "tone": "neutral",
-     "topics": [
-      "set pieces",
-      "statistics",
-      "fpl advice"
-     ]
-    },
-    {
      "text": "And it's the attacking trio of Joao Pedro, Cole Palmer and Morgan Rogers chiefly responsible for our dynamism in the final third.",
      "source": "Chelsea",
      "url": "https://www.chelseafc.com/en/news/article/joao-pedro-explains-why-his-connection-with-cole-palmer-and-morgan-rogers",
@@ -1593,15 +1394,16 @@
    "player": "Gibbs-White",
    "club": "NFO",
    "status": "Latest on Gibbs-White — NBC Sports Rotoworld PL, 16 Dec: “Gibbs is dealing with an ankle injury and did not play in the Week 14 win over the Titans.” DraftKings Network Soccer, 13 Dec: “Gibbs is handling a 16% target share and him being sidelined creates a large void within the Lions’ passing game.”",
-   "why_here": "Gibbs-White is in the starting eleven this week at £8.0m as a MID. The selection rests on 63 retrieved item(s) from 15 source(s), the most recent dated 21 Dec.",
+   "why_here": "Gibbs-White is in the starting eleven this week at £8.0m as a MID. The selection rests on 64 retrieved item(s) from 15 source(s), the most recent dated 22 Dec.",
    "case_for": "What supports keeping him: Nottingham Forest, 13 Dec: “Morgan Gibbs-White and Dan Ndoye provide the attacking support for Delap, who returns to lead the line.” Sunderland, 12 Dec: “Fixtures Sunderland Vs. Nottingham Forest - Sun, Dec 13 2026, 14:00 The official 'Red & White' matchday programme is available around the ground at the Stadium of Light ahead of Sunderland's Premier League clash with Nottingham Forest, which kicks off at 2:00pm GMT.” Sunderland, 11 Dec: “Liam Delap and Morgan Gibbs-White are their joint-top scorers in the Premier League with three goals, while the midfielder tops their assist charts with four.”",
    "case_against": "What argues against him: DraftKings Network Soccer, 20 Dec: “Gibbs does not carry an injury designation into this matchup, but it remains to be seen if the ankle injury will have any impact on his production.” DraftKings Network Soccer, 18 Dec: “Many fantasy managers have reacted to the news by releasing Gibbs’ two backups, as Vaki and Pacheco have been the two most-dropped running backs in Yahoo Sports fantasy leagues today.” NBC Sports Rotoworld PL, 18 Dec: “He’s in a good headspace right now.” Gibbs’ ankle injury kept him out of last week’s victory over the Titans.”",
    "expected_minutes": "On minutes — NBC Sports Rotoworld PL, 18 Dec: “He’s been a limited participant in practice on Wednesday and Thursday, but said this week that he’s feeling good enough to play But there is some concern in the running back rotation behind Gibbs.” NBC Sports Rotoworld PL, 16 Dec: “Detroit listed Gibbs as a limited participant on Wednesday’s estimated injury report.”",
-   "developments": "Recent developments — NBC Sports Rotoworld PL, 21 Dec: “Asked when he knew he was gone on his 57-yard touchdown run, Gibbs said it was obvious once he got through the initial hole.” NBC Sports Rotoworld PL, 21 Dec: ““About five yards past the line of scrimmage there was nobody there, so my grandma could’ve run through that,” Gibbs said Gibbs credited guard Christian Mahogany for the key block on the 57-yard score.” DraftKings Network Soccer, 20 Dec: “Gibbs has rushed for 1,337 yards and 17 rushing scores while adding 542 yards through the air and an additional pair of touchdowns.”",
+   "developments": "Recent developments — Sunderland, 22 Dec: “A trip to Merseyside will see the Lads change out of the iconic red and white stripes, with Sunderland to wear the Pink Away Kit for this game.” NBC Sports Rotoworld PL, 21 Dec: “Asked when he knew he was gone on his 57-yard touchdown run, Gibbs said it was obvious once he got through the initial hole.” NBC Sports Rotoworld PL, 21 Dec: ““About five yards past the line of scrimmage there was nobody there, so my grandma could’ve run through that,” Gibbs said Gibbs credited guard Christian Mahogany for the key block on the 57-yard score.”",
    "outlook": "On the coming weeks — FourFourTwo FPL, 10 Dec: “Man United have more to achieve than they can realistically manage in one window, but their reported interest in Nottingham Forest vice-captain Morgan Gibbs-White has the backing of O'Hara.” Fantasy Football Scout, 07 Dec: “CLOSE BUT NO CIGAR FOR DE CUYPER, GROSS + GIBBS-WHITE Above: Players involved in Nottingham Forest v Brighton and Hove Albion sorted by expected goal involvement (xGI) ‘You’d be more worried if they weren’t getting into goalscoring positions’ is the mitigation usually used by a head coach defending a misfiring striker.”",
    "confidence": "high",
-   "evidence_count": 63,
+   "evidence_count": 64,
    "evidence_used": [
+    "https://www.safc.com/news/2026/december/22/what-kit-will-sunderland-be-wearing-against-everton-/",
     "https://www.nottinghamforest.co.uk/news/2026/december/20/team-news---netz--sangar----milenkovi--start-against-toffees/",
     "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-gibbs-returns-bucky-officially-out-152389",
     "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-listed-as-limited-on-wednesday-injury-report",
@@ -1612,8 +1414,7 @@
     "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-jahmyr-gibbs-sidelined-isiah-pacheco-listed-as-full-participant",
     "https://dknetwork.draftkings.com/2026/12/09/is-isiah-pacheco-worth-a-stash-heading-into-week-14-with-jahmyr-gibbs-injured/",
     "https://dknetwork.draftkings.com/2026/12/08/will-jahmyr-gibbs-play-in-week-14-fantasty-football-injury-update/",
-    "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-de-cuyper-gross-gibbs-white-blank-but-threaten",
-    "https://dknetwork.draftkings.com/2026/12/06/what-happened-to-jahmyr-gibbs-live-injury-updates-for-lions-vs-falcons-on-sunday-12-6-26/"
+    "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-de-cuyper-gross-gibbs-white-blank-but-threaten"
    ],
    "sources_used": [
     "101 Great Goals — Fantasy",
@@ -1633,6 +1434,14 @@
     "Tactical Football Analysis"
    ],
    "quotes": [
+    {
+     "text": "A trip to Merseyside will see the Lads change out of the iconic red and white stripes, with Sunderland to wear the Pink Away Kit for this game.",
+     "source": "Sunderland",
+     "url": "https://www.safc.com/news/2026/december/22/what-kit-will-sunderland-be-wearing-against-everton-/",
+     "published": "2026-12-22T10:40:02+00:00",
+     "tone": "neutral",
+     "topics": []
+    },
     {
      "text": "Asked when he knew he was gone on his 57-yard touchdown run, Gibbs said it was obvious once he got through the initial hole.",
      "source": "NBC Sports Rotoworld PL",
@@ -2307,7 +2116,7 @@
    "player": "Tavernier",
    "club": "BOU",
    "status": "Latest on Tavernier — FourFourTwo FPL, 16 Dec: “Adam Smith, Adrien Truffert, Ryan Christie, Tyler Adams, Marcus Tavernier and Antonio Silva are all just one yellow card away from a suspension, meaning one mistimed tackle could leave the Cherries depleted on December 26.” Fantasy Football Scout, 05 Dec: “Justin Kluivert is back from suspension for Bournemouth, while Marcus Tavernier is fit enough to start after illness limited his involvement on Wednesday.”",
-   "why_here": "Tavernier is in the starting eleven this week at £6.9m as a MID. The selection rests on 18 retrieved item(s) from 6 source(s), the most recent dated 19 Dec.",
+   "why_here": "Tavernier is in the starting eleven this week at £6.8m as a MID. The selection rests on 18 retrieved item(s) from 6 source(s), the most recent dated 19 Dec.",
    "case_for": "What supports keeping him: Coventry City, 19 Dec: “Marcus Tavernier rifled in a shot from 20-yards out but there was little in way of clear-cut chances during the first half which looked like it was going to end goalless until added time as the hosts took the lead when James Hill’s cross was headed home by Antonio Silva.” AFC Bournemouth, 19 Dec: “As the Cherries made all the early running, Marcus Tavernier forced Rushworth to save at his near post before the Coventry goalkeeper smothered Amine Adli’s piledriver.” AFC Bournemouth, 11 Dec: “Tavernier also created two chances, one of which was defined as an OPTA big chance.”",
    "case_against": "What argues against him: AFC Bournemouth, 05 Dec: “Cherries head coach Marco Rose makes two changes for the visit of promoted Hull, Justin Kluivert returning from suspension and Marcus Tavernier back in after illness restricted him to a substitute appearance in the 0-0 draw with Brighton & Hove Albion on Wednesday.” Fantasy Football Scout, 02 Dec: “Regis Le Bris has made two enforced changes to his Sunderland side as Kevin Danso and Chris Rigg come in for the injured Enzo Le Fee and the suspended Thomas Meunier There’s a high-profile benching on the south coast as Marcus Tavernier drops down to substitute duty.”",
    "expected_minutes": "Sources disagree on his minutes, which is itself the finding — AFC Bournemouth, 11 Dec: “Best of the Cherries Marcus Tavernier (£7.0m) took a team-high five shots in Gameweek 14 as the Cherries peppered the opposition goal and had two efforts ruled out.” Fantasy Football Scout, 03 Dec: “FPL Gameweek 13: Weds’ goals, assists, bonus + DefCon points ROSE ON WHY TAVERNIER WAS BENCHED Marco Rose said in his pre-match presser that he’d make “a couple of” changes for this match, but we didn’t expect one of them to be a benching for Marcus Tavernier (£6.9m).”",
@@ -2558,14 +2367,14 @@
    "player": "Wirtz",
    "club": "LIV",
    "status": "Latest on Wirtz — Football365, 21 Dec: “Premier League team of the season so far in 2026/27 Fernandes, Wirtz and Haaland are all in the TOTSSF Bruno Fernandes makes the Premier League team of the season so far despite Man Utd ’s relegation concerns, but there are no representatives from leaders Arsenal… Here, according to the WhoScored ratings , is the Premier League team of the season so far.”",
-   "why_here": "Wirtz is in the starting eleven this week at £8.1m as a MID. The selection rests on 42 retrieved item(s) from 12 source(s), the most recent dated 21 Dec.",
+   "why_here": "Wirtz is in the starting eleven this week at £8.1m as a MID. The selection rests on 38 retrieved item(s) from 11 source(s), the most recent dated 21 Dec.",
    "case_for": "What supports keeping him: 101 Great Goals — Fantasy, 19 Dec: “Saturday’s Tip of the Day (odds are from bet365 and correct as of 12pm on Saturday, December 19) Liverpool to beat Tottenham @ 9/10 Florian Wirtz to score or assist @ 4/6 Both teams to receive a card @ 1/8 Combined odds of 15/8 A £10 stake will return £28.75 Recommended offer Bet £10 Get £30 in Free Bets Get Offer 18+ Gamcare.org.uk For New Customers.” Soccerway, 15 Dec: “Of the 16 big chances that Wirtz created, 12 of them were passed up, and a total of seven goals in all competitions appeared to be frowned upon.” FourFourTwo FPL, 10 Dec: “Fast-forward to the present-day, and Wirtz is firmly established in the Reds starting XI.”",
    "case_against": "What argues against him: Football365, 18 Dec: “Alisson, Alexander Isak, Florian Wirtz, Szoboszlai and Cody Gakpo were all rested in midweek, but Alisson, Isak and Wirtz are all expected to return.” Fantasy Football Scout, 12 Dec: “WIRTZ IMPRESSIVE… Florian Wirtz (£8.0m) blanked for the second week running but, make no mistake, he was a cut above every other attacker on the pitch at Anfield.” FourFourTwo FPL, 25 Nov: “TEAMtalk reports that Liverpool and Arsenal are now interested in Musiala, with Bayern now potentially open to selling a previously untouchable asset – paving the way for either Wirtz or Ngumoha to leave.”",
    "expected_minutes": "Sources disagree on his minutes, which is itself the finding — Football365, 24 Nov: “Bayern Munich are interested in signing Liverpool duo Florian Wirtz and Rio Ngumoha as doubts emerge over Michael Olise and Jamal Musiala.”",
    "developments": "Recent developments — 101 Great Goals — Fantasy, 19 Dec: “Everything good about Liverpool in recent weeks has come through Florian Wirtz.” Football365, 18 Dec: “Florian Wirtz only came on as a late sub against Bournemouth, so should be fresh to continue his purple patch here.” FourFourTwo FPL, 17 Dec: “Florian Wirtz’s dramatic improvement has changed the landscape for Szoboszlai at Anfield.”",
    "outlook": "On the coming weeks — Fantasy Football Scout, 12 Dec: “In a quiet first half, there was a fine Wirtz pass that a leaden-footed Alexander Isak (£9.4m) couldn’t react quickly to.” Tactical Football Analysis, 04 Dec: “This tactical analysis examines Sunderland’s compact defensive block, Liverpool’s possession dominance, attacking struggles and Florian Wirtz’s continued impressive form.”",
    "confidence": "high",
-   "evidence_count": 42,
+   "evidence_count": 38,
    "evidence_used": [
     "https://www.football365.com/match-preview/liverpool-vs-tottenham-prediction-wirtz-can-help-reds-outscore-spurs",
     "https://www.fantasyfootballscout.co.uk/2026/12/12/fpl-notes-van-dijk-injury-latest-wirtz-unlucky-isak-poor-again",
@@ -2577,8 +2386,8 @@
     "https://www.fantasyfootballscout.co.uk/2026/11/27/wirtz-v-szoboszlai-which-liverpool-midfielder-to-buy-in-fpl",
     "https://www.football365.com/match-preview/club-brugge-vs-liverpool-prediction-reds-to-win-with-florian-wirtz-assist",
     "https://www.football365.com/news/liverpool-bayern-munich-ngumoha-wirtz-transfer-olise-musiala-sale",
-    "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12",
-    "https://www.fourfourtwo.com/person/player/why-dominik-szoboszlai-is-fighting-for-his-liverpool-future"
+    "https://www.fourfourtwo.com/person/player/why-dominik-szoboszlai-is-fighting-for-his-liverpool-future",
+    "https://tacticalfootballanalysis.com/florian-wirtz-scout-report-liverpool-2026-2027-tactics-analysis/"
    ],
    "sources_used": [
     "101 Great Goals — Fantasy",
@@ -2590,7 +2399,6 @@
     "OneFPL",
     "Soccerway",
     "Sports Mole",
-    "Statz.ai FPL",
     "Sunderland",
     "Tactical Football Analysis"
    ],
@@ -2888,35 +2696,6 @@
       "transfer",
       "rotation"
      ]
-    },
-    {
-     "text": "FLORIAN WIRTZ The in-form Florian Wirtz (£7.4m) has amassed 48 points over the last seven Gameweeks, the most of any FPL midfielder.",
-     "source": "Fantasy Football Scout",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12",
-     "published": "2026-11-23T16:30:00+00:00",
-     "tone": "neutral",
-     "topics": [
-      "fpl advice"
-     ]
-    },
-    {
-     "text": "His recent underlying numbers look strong, with nine shots and 18 penalty box touches across his last three matches… Above: Florian Wirtz’s shot map in Gameweeks 9-11 Creatively, Wirtz leads the way this season, having created 33 chances, more than any other player.",
-     "source": "Fantasy Football Scout",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12",
-     "published": "2026-11-23T16:30:00+00:00",
-     "tone": "positive",
-     "topics": [
-      "set pieces",
-      "statistics"
-     ]
-    },
-    {
-     "text": "Liverpool star Dominik Szoboszlai has picked out Reds team-mate Florian Wirtz as “world class” after they thrashed Manchester United 4-0.",
-     "source": "Football365",
-     "url": "https://www.football365.com/news/liverpool-szoboszlai-world-class-wirtz-special-praise-man-utd",
-     "published": "2026-11-23T15:01:33+00:00",
-     "tone": "neutral",
-     "topics": []
     },
     {
      "text": "Wirtz vs Szoboszlai FPL After Fulham Blank | OneFPL Loading OneFPL page In this article sections GW4 did not settle the debate Neither Wirtz nor Szoboszlai returned against Fulham.",
@@ -3256,14 +3035,14 @@
    "player": "Haaland",
    "club": "MCI",
    "status": "Latest on Haaland — FourFourTwo FPL, 10 Dec: “\"Erling Haaland has agreed a deal to join FC Barcelona THIS SUMMER 26/27, regardless of what happens with the [potential Man City] ban,\" posted Gallardo .” FourFourTwo FPL, 02 Dec: “Antoine Semenyo has not featured since that win over Ipswich Town in mid-October but could make his return from a leg injury here, while Erling Haaland will be desperate to find the net against the club he grew up supporting, having been born in Leeds.”",
-   "why_here": "Haaland is captained this week at £15.9m as a FWD. The selection rests on 102 retrieved item(s) from 19 source(s), the most recent dated 21 Dec.",
-   "case_for": "What supports keeping him: Fantasy Football Scout, 21 Dec: “FPL Gameweek 16: Saturday’s goals, assists, bonus + DefCon points HAALAND SEES OFF HULL Haaland rewarded his owners with 13 points on Saturday, a welcome haul, particularly for the 419,491 managers who Triple Captained him.” Fantasy Football Scout, 21 Dec: “Haaland has now scored in each of his last five Premier League games.” Sports Mole, 21 Dec: “CF: Erling Haaland (Man City) Haaland scored a brace in a crucial home success for Man City on Saturday; the Citizens are not in full flow at the moment, but Haaland is a guarantee when it comes to goals.”",
+   "why_here": "Haaland is captained this week at £15.9m as a FWD. The selection rests on 101 retrieved item(s) from 19 source(s), the most recent dated 22 Dec.",
+   "case_for": "What supports keeping him: Soccerway, 22 Dec: “Gakpo vs Spurs Flashscore Erling Haaland Manchester City ) 9.4 Haaland continued his scoring streak with a brace in Manchester City's 2-1 triumph over high-flying Hull.” Fantasy Football Scout, 21 Dec: “FPL Gameweek 16: Saturday’s goals, assists, bonus + DefCon points HAALAND SEES OFF HULL Haaland rewarded his owners with 13 points on Saturday, a welcome haul, particularly for the 419,491 managers who Triple Captained him.” Fantasy Football Scout, 21 Dec: “Haaland has now scored in each of his last five Premier League games.”",
    "case_against": "What argues against him: Fantasy Football Scout, 17 Dec: “Then, it’s Bukayo Saka (£9.4m), Alexander Isak (£9.3m) and Haaland in Gameweek 19, although the Arsenal midfielder has been injured for two months and still mightn’t be back by then.” Soccerway, 12 Dec: “We've only come away with one point, and the feeling is disappointment.\" Elliot Anderson's performance against Chelsea Flashscore 20:56 CET - Despite missing that late chance to win the game, it was still a record-breaking day for Erling Haaland .” Sports Mole, 08 Dec: “Despite Haaland signing a 10-year contract with City in January 2025 , the club's ongoing appeal against September's guilty verdict for Premier League financial breaches has cast doubt over the long-term future of their squad.”",
    "expected_minutes": "Sources disagree on his minutes, which is itself the finding — Hull City, 20 Dec: “The Tigers were beaten 2-1 at the Etihad Stadium as two Erling Haaland goals ultimately proved enough for the home side to take all three points despite a late reply from Ilyas Ansah sparking a late period of pressure from Sergej Jakirović’s side.” Hull City, 19 Dec: “The Tigers were beaten 2-1 at the Etihad Stadium in a game where they trailed to an Erling Haaland brace before Ilyas Ansah’s first goal in amber and black gave Jakirović’s men hope late on.”",
-   "developments": "Recent developments — Sports Mole, 19 Dec: “Erling Haaland equals Sergio Aguero 's record © Iconsport / Sportimage / Icon Sport Haaland scored either side of half-time to give Man City a 2-0 lead, although a late goal from Ilyas Ansah made for a nervy finish.” Sports Mole, 19 Dec: “Haaland has now scored 15 Premier League goals and 21 across all competitions for Man City this season, while also becoming the joint-quickest player to reach 150 goal involvements in Premier League history.” Soccerway, 19 Dec: “Hull had won over twice as many points as City across the previous eight rounds, so the Tigers actually came into this clash as the in-form side, but it was unsurprisingly the hosts doing the early leg work, firing in an early warning shot when Erling Haaland flashed a header narrowly wide of the target.”",
+   "developments": "Recent developments — Sports Mole, 21 Dec: “CF: Erling Haaland (Man City) Haaland scored a brace in a crucial home success for Man City on Saturday; the Citizens are not in full flow at the moment, but Haaland is a guarantee when it comes to goals.” Sports Mole, 19 Dec: “Erling Haaland equals Sergio Aguero 's record © Iconsport / Sportimage / Icon Sport Haaland scored either side of half-time to give Man City a 2-0 lead, although a late goal from Ilyas Ansah made for a nervy finish.” Sports Mole, 19 Dec: “Haaland has now scored 15 Premier League goals and 21 across all competitions for Man City this season, while also becoming the joint-quickest player to reach 150 goal involvements in Premier League history.”",
    "outlook": "On the coming weeks — 101 Great Goals — Fantasy, 19 Dec: “The visitors stuck to their gameplan of giving up possession and remaining in a solid defensive shape, and it worked until Haaland nodded home the opener three minutes before half-time.” Fantasy Football Scout, 17 Dec: “This is what it says for Gameweeks 16 to 19: The algorithm reckons Haaland versus Hull is comfortably the best way to activate Triple Captain.”",
    "confidence": "high",
-   "evidence_count": 102,
+   "evidence_count": 101,
    "evidence_used": [
     "https://www.fantasyfootballscout.co.uk/2026/12/21/fpl-notes-haaland-triple-captain-joy-doku-bonus-gvardiol-threat",
     "https://www.wearehullcity.co.uk/news/2026/december/19/manchester-city-2-1-hull-city/",
@@ -3300,6 +3079,16 @@
     "Tactical Football Analysis"
    ],
    "quotes": [
+    {
+     "text": "Gakpo vs Spurs Flashscore Erling Haaland Manchester City ) 9.4 Haaland continued his scoring streak with a brace in Manchester City's 2-1 triumph over high-flying Hull.",
+     "source": "Soccerway",
+     "url": "https://www.soccerway.com/news/premier-league-team-of-the-week-haaland-and-fernandes-produce-strong-performances/f9t2Na3E/",
+     "published": "2026-12-22T11:33:31+01:00",
+     "tone": "positive",
+     "topics": [
+      "match report"
+     ]
+    },
     {
      "text": "FPL Gameweek 16: Saturday’s goals, assists, bonus + DefCon points HAALAND SEES OFF HULL Haaland rewarded his owners with 13 points on Saturday, a welcome haul, particularly for the 419,491 managers who Triple Captained him.",
      "source": "Fantasy Football Scout",
@@ -4465,24 +4254,6 @@
      "topics": []
     },
     {
-     "text": "VERDICT: SELL ERLING HAALAND Fantasy managers have made Erling Haaland (£15.8m) the fifth-most transferred-out player ahead of Gameweek 12.",
-     "source": "Fantasy Football Scout",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12",
-     "published": "2026-11-23T16:30:00+00:00",
-     "tone": "negative",
-     "topics": [
-      "transfer"
-     ]
-    },
-    {
-     "text": "However, anyone who has watched those games will know that Haaland has had opportunities to score, even when Manchester City have failed to function properly as a team.",
-     "source": "Fantasy Football Scout",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/23/wirtz-cherki-haaland-palmer-buy-keep-or-sell-in-gameweek-12",
-     "published": "2026-11-23T16:30:00+00:00",
-     "tone": "neutral",
-     "topics": []
-    },
-    {
      "text": "The Premier League reported that more than 1.7 million managers activated Triple Captain , with the overwhelming majority backing Erling Haaland at home to Coventry.",
      "source": "OneFPL",
      "url": "https://onefpl.com/blog/haaland-triple-captain-gw3-result-2026-27",
@@ -4599,17 +4370,17 @@
    "confidence": "low",
    "evidence_count": 6,
    "evidence_used": [
+    "https://www.si.com/nba/bucks/onsi/wemby-vassell-jaquez-herro-s-status-for-bucks-spurs-injuries-odds-how-to-watch-starters-01maddfdteeq?utm_source=RSS",
+    "https://www.brightonandhovealbion.com/media-article/spurs-u21s-3-albion-u21s-2-unbeaten-run-ends",
     "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/preview/san-antonio-spurs-vs-milwaukee-bucks-player-props-injury-report-and-prediction--nba_611593.html",
     "https://www.sportsmole.co.uk/football/liverpool/injury-news/news/return-date-iraola-on-recovering-van-dijk-after-reds-beat-spurs-at-anfield_611549.html",
     "https://www.sportsmole.co.uk/football/liverpool/feature/why-iraola-must-start-to-dominate-at-anfield-as-player-doubts-emerge_611545.html",
-    "https://www.fantasyfootballscout.co.uk/2026/12/19/liverpool-v-spurs-team-news-no-van-dijk-again",
-    "https://www.101greatgoals.com/football/premier-league/liverpool-v-tottenham-confirmed-team-news-line-ups-from-anfield/",
-    "https://www.flashscore.com/news/soccer-premier-league-mudryk-meets-with-ukrainian-war-veteran-at-spurs-training-ground/fJsrp0WI/"
+    "https://www.fantasyfootballscout.co.uk/2026/12/19/liverpool-v-spurs-team-news-no-van-dijk-again"
    ],
    "sources_used": [
-    "101 Great Goals — Fantasy",
+    "Brighton & Hove Albion",
     "Fantasy Football Scout",
-    "Flashscore",
+    "Sports Illustrated FPL",
     "Sports Mole"
    ],
    "quotes": []
@@ -4764,14 +4535,14 @@
    "player": "Barry",
    "club": "EVE",
    "status": "Latest on Barry — Fantasy Football Scout, 14 Dec: “FPL Gameweek 15: Sunday’s goals, assists, bonus + DefCon points BARRY INJURY LATEST Perhaps the most significant bit of Fantasy Premier League (FPL) news to emerge from Sunday’s clash concerned Thierno Barry (£5.7m).”",
-   "why_here": "Barry is on the bench this week at £5.7m as a FWD. The selection rests on 41 retrieved item(s) from 11 source(s), the most recent dated 20 Dec.",
+   "why_here": "Barry is on the bench this week at £5.7m as a FWD. The selection rests on 38 retrieved item(s) from 11 source(s), the most recent dated 20 Dec.",
    "case_for": "What supports keeping him: Soccerway, 17 Dec: “One should have become two within minutes as Thierno Barry raced clear on goal and fired an effort straight at Lynch, while Tarkowski himself came close to adding a second when he headed a ball back across goal which was begging to be tapped in.” Everton, 17 Dec: “James Tarkowski set the Blues on their way with a 26th-minute opener, following up Tyler Dibling's saved shot, before Thierno Barry grabbed a second-half double with a first-time finish from James Garner's cross and fine solo goal which ended with a pinpoint finish.” Everton, 17 Dec: “Barry netted a quickfire brace early in the second goals – his 12th and 13th goals of the season – to take the tie away from the hosts at Highbury Stadium, after James Tarkowski opened the scoring and Tyrique George sealed the result late on.”",
    "case_against": "Nothing retrieved this cycle argues against him. That is the absence of a negative report, which is weaker than a positive clearance — no source was found stating he is fit and starting, only that nobody said otherwise.",
    "expected_minutes": "On minutes — Everton, 18 Dec: “Keano has played well in a couple of games he's been in, so I had no reason not to give Keano a chance to play.\" When asked about Barry's durability, Moyes said: \"I think he's put himself about.” Everton, 17 Dec: “Thierno Barry says Everton did the \"perfect\" job by beating Fleetwood Town 4-0 away from home to secure a place in the Carabao Cup semi-finals.”",
    "developments": "Recent developments — Everton, 20 Dec: “Hackney is joined in the middle of the park by James Garner and Kiernan Dewsbury-Hall, while Moyes sticks with the same attack from Fleetwood – Tyler Dibling and Tyrique George on the wings and top-scorer Thierno Barry leading the line.” Soccerway, 17 Dec: “An inventive free-kick routine saw Tyrique George free James Garner down the left, and his wicked ball across the six-yard line was fired home by Thierno Barry The Toffees’ top scorer was at it again six minutes later, tying Conor Haughey in knots inside the area before rolling an effort beyond a desperate Lynch drive and into the far corner.” Everton, 17 Dec: “The former Blues winger also saluted the impact of young trio George, Dibling and Harrison Armstrong, along with Barry.”",
    "outlook": "On the coming weeks — Everton, 17 Dec: “Everton secured their place in the Carabao Cup semi-finals in impressive fashion as goals from James Tarkowski and Tyrique George, plus a Thierno Barry brace earned a 4-0 win over Fleetwood Town.” Everton, 02 Dec: “With the clash in the West Midlands coming three days after the 1-1 Merseyside derby draw at Hill Dickinson Stadium on Sunday, Röhl returns to the right wing ahead of Tyler Dibling in an attack that sees former Villan Jack Grealish on the left flank, Kiernan Dewsbury-Hall in the No.10 role and Thierno Barry continuing to lead the line.”",
    "confidence": "high",
-   "evidence_count": 41,
+   "evidence_count": 38,
    "evidence_used": [
     "https://www.evertonfc.com/news/2026/december/20/everton-xi-revealed-for-nottingham-forest-test/",
     "https://www.fantasyfootballscout.co.uk/2026/12/18/fpl-notes-munoz-oop-isak-rested-barry-brace",
@@ -5120,42 +4891,6 @@
      "published": "2026-11-24T15:45:00+00:00",
      "tone": "neutral",
      "topics": []
-    },
-    {
-     "text": "And although Thierno Barry was denied by a fine save from Caoimhin Kelleher seconds before the interval, Brentford inflicted only a third defeat of the season on the Blues with second-half goals from Vitaly Janelt and substitute Fabio Carvalho.",
-     "source": "Everton",
-     "url": "https://www.evertonfc.com/news/2026/november/23/moyes-reacts-to-everton-s-below-par-brentford-display/",
-     "published": "2026-11-23T23:15:21+00:00",
-     "tone": "neutral",
-     "topics": []
-    },
-    {
-     "text": "Worse misfortune struck Everton two minutes later as Lewis-Potter’s shot was blocked by James Tarkowski, fell straight back into the path of the same Brentford player whose rebound was destined to be kept out again, only to hit Thierno Barry and wrong-foot Pickford.",
-     "source": "Everton",
-     "url": "https://www.evertonfc.com/news/2026/november/23/ten-man-blues-undone-at-brentford/",
-     "published": "2026-11-23T21:59:00+00:00",
-     "tone": "neutral",
-     "topics": []
-    },
-    {
-     "text": "Left to battle on with 10 men, Everton had a sniff of a comeback with seconds left of the first half when fine work from Kiernan Dewsbury-Hall ended with the No.8 chipping in a cross that Barry did well to nod into the bottom right-hand corner, only for keeper Caoimhin Kelleher to somehow claw the ball away.",
-     "source": "Everton",
-     "url": "https://www.evertonfc.com/news/2026/november/23/ten-man-blues-undone-at-brentford/",
-     "published": "2026-11-23T21:59:00+00:00",
-     "tone": "neutral",
-     "topics": [
-      "set pieces"
-     ]
-    },
-    {
-     "text": "The Toffees' central midfield three is once again formed of James Garner, Harrison Armstrong and Kiernan Dewsbury-Hall, with Tyrique George on the left flank and in-form striker Thierno Barry up top.",
-     "source": "Everton",
-     "url": "https://www.evertonfc.com/news/2026/november/23/brentford-team-news/",
-     "published": "2026-11-23T18:44:00+00:00",
-     "tone": "positive",
-     "topics": [
-      "transfer"
-     ]
     }
    ]
   },
