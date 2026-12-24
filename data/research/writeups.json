@@ -1,8 +1,8 @@
 {
  "note": "Homepage prose, composed from data/research/corpus.json. Every claim is a sentence quoted from a retrieved article and attributed to its outlet; `evidence_used` holds the URLs behind each write-up. No language model and no paid API is involved — see analysis/writeup.py.",
- "generated": "2026-12-24T03:22:14+00:00",
+ "generated": "2026-12-24T12:33:05+00:00",
  "gameweek": 17,
- "corpus_size": 17797,
+ "corpus_size": 17828,
  "players": {
   "Raya": {
    "player": "Raya",
@@ -557,16 +557,17 @@
   "Muharemović": {
    "player": "Muharemović",
    "club": "LEE",
-   "status": "21 article(s) reference Muharemović, but none carries a sentence specifically about him — they are club-level pieces where his name appears in passing. Treat the assessment below as club context, not as reporting on him.",
-   "why_here": "Muharemović is in the starting eleven this week at £5.5m as a DEF. The selection rests on 21 retrieved item(s) from 3 source(s).",
-   "case_for": "",
-   "case_against": "",
+   "status": "Latest on Muharemović — FourFourTwo FPL, 24 Dec: “I would not use multiple transfers to buy him though, as Jacquet, Vuskovic, De Cuyper, Silva, Hill, Van Hecke and Muharemovic may offer better value.”",
+   "why_here": "Muharemović is in the starting eleven this week at £5.5m as a DEF. The selection rests on 22 retrieved item(s) from 3 source(s), the most recent dated 24 Dec.",
+   "case_for": "What supports keeping him: FourFourTwo FPL, 24 Dec: “I would not use multiple transfers to buy him though, as Jacquet, Vuskovic, De Cuyper, Silva, Hill, Van Hecke and Muharemovic may offer better value.”",
+   "case_against": "Nothing retrieved this cycle argues against him. That is the absence of a negative report, which is weaker than a positive clearance — no source was found stating he is fit and starting, only that nobody said otherwise.",
    "expected_minutes": "No retrieved article addresses his selection or fitness. Minutes are unassessed rather than secure — the difference matters, and the old system used to report the second when it meant the first.",
-   "developments": "Nothing dated was retrieved, so no change can be reported. Undated pages were found but cannot be placed in time.",
+   "developments": "Recent developments — FourFourTwo FPL, 24 Dec: “I would not use multiple transfers to buy him though, as Jacquet, Vuskovic, De Cuyper, Silva, Hill, Van Hecke and Muharemovic may offer better value.”",
    "outlook": "No retrieved item discusses his next few gameweeks, so the outlook below rests on the fixture list alone rather than on anyone's analysis.",
-   "confidence": "low",
-   "evidence_count": 21,
+   "confidence": "high",
+   "evidence_count": 22,
    "evidence_used": [
+    "https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-festive-transfers-cheat-sheet-ahead-of-christmas-fixtures",
     "https://www.fantasyfootballscout.co.uk/2026/12/16/is-elvedi-a-viable-cheaper-alternative-to-muharemovic-in-fpl",
     "https://www.fourfourtwo.com/competition/watch-manchester-city-vs-leeds-united-premier-league-2026-27",
     "https://www.leedsunited.com/en/news/muharemovic-captains-bosnia-and-herzegovina-to-comeback-victory-over-romania",
@@ -577,15 +578,25 @@
     "https://www.leedsunited.com/en/news/tarik-muharemovic-believes-something-was-missing-in-manchester-city-defeat",
     "https://www.leedsunited.com/en/news/speed-and-batty-prank-muharemovic-wrestling-and-the-leeds-united-photo-tradition",
     "https://www.leedsunited.com/en/news/proud-to-see-my-leeds-shirt-tarik-muharemovic-joins-us-on-the-latest-podcast",
-    "https://www.leedsunited.com/en/news/muharemovic-wins-hisense-player-of-the-match-with-34-of-vote",
-    "https://www.leedsunited.com/en/news/muharemovic-scores-as-bosnia-and-herzegovina-claim-first-nations-league-win"
+    "https://www.leedsunited.com/en/news/muharemovic-wins-hisense-player-of-the-match-with-34-of-vote"
    ],
    "sources_used": [
     "Fantasy Football Scout",
     "FourFourTwo FPL",
     "Leeds United"
    ],
-   "quotes": []
+   "quotes": [
+    {
+     "text": "I would not use multiple transfers to buy him though, as Jacquet, Vuskovic, De Cuyper, Silva, Hill, Van Hecke and Muharemovic may offer better value.",
+     "source": "FourFourTwo FPL",
+     "url": "https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-festive-transfers-cheat-sheet-ahead-of-christmas-fixtures",
+     "published": "2026-12-24T10:56:41+00:00",
+     "tone": "positive",
+     "topics": [
+      "transfer"
+     ]
+    }
+   ]
   },
   "Groß": {
    "player": "Groß",
@@ -1302,14 +1313,14 @@
    "player": "Gibbs-White",
    "club": "NFO",
    "status": "Latest on Gibbs-White — NBC Sports Rotoworld PL, 16 Dec: “Detroit listed Gibbs as a limited participant on Wednesday’s estimated injury report.” NBC Sports Rotoworld PL, 16 Dec: “Gibbs is dealing with an ankle injury and did not play in the Week 14 win over the Titans.”",
-   "why_here": "Gibbs-White is in the starting eleven this week at £8.0m as a MID. The selection rests on 67 retrieved item(s) from 15 source(s), the most recent dated 24 Dec.",
-   "case_for": "What supports keeping him: Football365, 23 Dec: “Gibbs-White has emerged as one of the Premier League’s best attacking midfielders, and he has seven goal involvements in his 15 appearances this season.” Nottingham Forest, 13 Dec: “Morgan Gibbs-White and Dan Ndoye provide the attacking support for Delap, who returns to lead the line.” Sunderland, 12 Dec: “Fixtures Sunderland Vs. Nottingham Forest - Sun, Dec 13 2026, 14:00 The official 'Red & White' matchday programme is available around the ground at the Stadium of Light ahead of Sunderland's Premier League clash with Nottingham Forest, which kicks off at 2:00pm GMT.”",
+   "why_here": "Gibbs-White is in the starting eleven this week at £8.0m as a MID. The selection rests on 70 retrieved item(s) from 17 source(s), the most recent dated 24 Dec.",
+   "case_for": "What supports keeping him: The Hard Tackle, 24 Dec: “Nottingham Forest facing pivotal summer decision Gibbs-White has continued to demonstrate his importance to Nottingham Forest, registering three goals and four assists in 15 Premier League appearances this season.” Football365, 23 Dec: “Gibbs-White has emerged as one of the Premier League’s best attacking midfielders, and he has seven goal involvements in his 15 appearances this season.” Nottingham Forest, 13 Dec: “Morgan Gibbs-White and Dan Ndoye provide the attacking support for Delap, who returns to lead the line.”",
    "case_against": "What argues against him: Football365, 23 Dec: “This is because Gibbs-White is only under contract until 2028, and several Premier League sides are interested in signing him.” DraftKings Network Soccer, 20 Dec: “Gibbs does not carry an injury designation into this matchup, but it remains to be seen if the ankle injury will have any impact on his production.” DraftKings Network Soccer, 18 Dec: “Many fantasy managers have reacted to the news by releasing Gibbs’ two backups, as Vaki and Pacheco have been the two most-dropped running backs in Yahoo Sports fantasy leagues today.”",
    "expected_minutes": "On minutes — NBC Sports Rotoworld PL, 18 Dec: “He’s in a good headspace right now.” Gibbs’ ankle injury kept him out of last week’s victory over the Titans.” NBC Sports Rotoworld PL, 18 Dec: “He’s been a limited participant in practice on Wednesday and Thursday, but said this week that he’s feeling good enough to play But there is some concern in the running back rotation behind Gibbs.”",
-   "developments": "Recent developments — Sports Illustrated FPL, 24 Dec: “Familiarity in the Unfamiliar Bianca Rees-Gibbs moves the ball down the pitch. | Wake Forest Athletics Now, as a Demon Deacon , it’s a different story.” Sports Illustrated FPL, 24 Dec: “Trying on New Hats Bianca Rees-Gibbs celebrates against VCU. | Wake Forest Athletics When Bianca returned to South Africa over the summer, she found herself answering the same question over and over again.” Sunderland, 22 Dec: “A trip to Merseyside will see the Lads change out of the iconic red and white stripes, with Sunderland to wear the Pink Away Kit for this game.”",
-   "outlook": "On the coming weeks — FourFourTwo FPL, 10 Dec: “Man United have more to achieve than they can realistically manage in one window, but their reported interest in Nottingham Forest vice-captain Morgan Gibbs-White has the backing of O'Hara.” Fantasy Football Scout, 07 Dec: “CLOSE BUT NO CIGAR FOR DE CUYPER, GROSS + GIBBS-WHITE Above: Players involved in Nottingham Forest v Brighton and Hove Albion sorted by expected goal involvement (xGI) ‘You’d be more worried if they weren’t getting into goalscoring positions’ is the mitigation usually used by a head coach defending a misfiring striker.”",
+   "developments": "Recent developments — Nottingham Forest, 24 Dec: “For the final time this year, the Reds will don our blue and white third kit at Old Trafford, making its first appearance since our trip to AFC Bournemouth in late October.” Nottingham Forest, 24 Dec: “However, a new combination will debut at the home of the Red Devils, with Forest combining navy shorts and white socks to complete the look.” The Hard Tackle, 24 Dec: “Manchester City have joined Manchester United and Tottenham in making enquiries regarding Morgan Gibbs-White, whose existing contract runs until June 2028.”",
+   "outlook": "On the coming weeks — Sunderland, 12 Dec: “Fixtures Sunderland Vs. Nottingham Forest - Sun, Dec 13 2026, 14:00 The official 'Red & White' matchday programme is available around the ground at the Stadium of Light ahead of Sunderland's Premier League clash with Nottingham Forest, which kicks off at 2:00pm GMT.” FourFourTwo FPL, 10 Dec: “Man United have more to achieve than they can realistically manage in one window, but their reported interest in Nottingham Forest vice-captain Morgan Gibbs-White has the backing of O'Hara.”",
    "confidence": "high",
-   "evidence_count": 67,
+   "evidence_count": 70,
    "evidence_used": [
     "https://www.safc.com/news/2026/december/22/what-kit-will-sunderland-be-wearing-against-everton-/",
     "https://www.nottinghamforest.co.uk/news/2026/december/20/team-news---netz--sangar----milenkovi--start-against-toffees/",
@@ -1337,11 +1348,65 @@
     "NBC Sports Rotoworld PL",
     "Nottingham Forest",
     "RotoWire Soccer",
+    "Soccerway",
     "Sports Illustrated FPL",
     "Sunderland",
-    "Tactical Football Analysis"
+    "Tactical Football Analysis",
+    "The Hard Tackle"
    ],
    "quotes": [
+    {
+     "text": "For the final time this year, the Reds will don our blue and white third kit at Old Trafford, making its first appearance since our trip to AFC Bournemouth in late October.",
+     "source": "Nottingham Forest",
+     "url": "https://www.nottinghamforest.co.uk/news/2026/december/24/why-forest-will-wear-a-new-look-at-old-trafford/",
+     "published": "2026-12-24T08:28:49+00:00",
+     "tone": "neutral",
+     "topics": []
+    },
+    {
+     "text": "However, a new combination will debut at the home of the Red Devils, with Forest combining navy shorts and white socks to complete the look.",
+     "source": "Nottingham Forest",
+     "url": "https://www.nottinghamforest.co.uk/news/2026/december/24/why-forest-will-wear-a-new-look-at-old-trafford/",
+     "published": "2026-12-24T08:28:49+00:00",
+     "tone": "neutral",
+     "topics": []
+    },
+    {
+     "text": "Manchester City have joined Manchester United and Tottenham in making enquiries regarding Morgan Gibbs-White, whose existing contract runs until June 2028.",
+     "source": "The Hard Tackle",
+     "url": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-city-compete-with-manchester-united-tottenham-in-morgan-gibbs-white-race/",
+     "published": "2026-12-24T08:16:51+00:00",
+     "tone": "neutral",
+     "topics": [
+      "transfer"
+     ]
+    },
+    {
+     "text": "Nottingham Forest facing pivotal summer decision Gibbs-White has continued to demonstrate his importance to Nottingham Forest, registering three goals and four assists in 15 Premier League appearances this season.",
+     "source": "The Hard Tackle",
+     "url": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-city-compete-with-manchester-united-tottenham-in-morgan-gibbs-white-race/",
+     "published": "2026-12-24T08:16:51+00:00",
+     "tone": "positive",
+     "topics": []
+    },
+    {
+     "text": "Gibbs-White has 18 months remaining on his current deal, leaving Forest with an increasingly important decision to make over his long-term future.",
+     "source": "Soccerway",
+     "url": "https://www.soccerway.com/news/soccer-premier-league-flashscore-sources-nottingham-forest-preparing-for-battle-to-keep-gibbs-white/xbFpsjkJ/",
+     "published": "2026-12-24T07:38:24+01:00",
+     "tone": "neutral",
+     "topics": [
+      "transfer"
+     ]
+    },
+    {
+     "text": "Gibbs-White's recent ratings Flashscore Manchester United would be among the clubs to watch, particularly if they manage to secure Premier League survival but Bruno Fernandes leaves Old Trafford.",
+     "source": "Soccerway",
+     "url": "https://www.soccerway.com/news/soccer-premier-league-flashscore-sources-nottingham-forest-preparing-for-battle-to-keep-gibbs-white/xbFpsjkJ/",
+     "published": "2026-12-24T07:38:24+01:00",
+     "tone": "neutral",
+     "topics": []
+    },
     {
      "text": "Familiarity in the Unfamiliar Bianca Rees-Gibbs moves the ball down the pitch. | Wake Forest Athletics Now, as a Demon Deacon , it’s a different story.",
      "source": "Sports Illustrated FPL",
@@ -2958,15 +3023,16 @@
    "player": "Haaland",
    "club": "MCI",
    "status": "Latest on Haaland — FourFourTwo FPL, 10 Dec: “\"Erling Haaland has agreed a deal to join FC Barcelona THIS SUMMER 26/27, regardless of what happens with the [potential Man City] ban,\" posted Gallardo .” Sports Mole, 08 Dec: “Despite Haaland signing a 10-year contract with City in January 2025 , the club's ongoing appeal against September's guilty verdict for Premier League financial breaches has cast doubt over the long-term future of their squad.”",
-   "why_here": "Haaland is captained this week at £15.9m as a FWD. The selection rests on 101 retrieved item(s) from 20 source(s), the most recent dated 23 Dec.",
-   "case_for": "What supports keeping him: FISO, 23 Dec: “Erling Haaland justified his position as the outstanding captaincy candidate with two goals against Hull, while Harvey Barnes bounced back from his disappointing GW15 blank to become the highest-scoring FPL player of the weekend.” FISO, 23 Dec: “Haaland delivers for Triple Captain managers Erling Haaland (£15.9m) scored both Manchester City goals in their 2-1 victory over Hull, collecting 13 FPL points.” Soccerway, 22 Dec: “Gakpo vs Spurs Flashscore Erling Haaland Manchester City ) 9.4 Haaland continued his scoring streak with a brace in Manchester City's 2-1 triumph over high-flying Hull.”",
-   "case_against": "What argues against him: Manchester City, 23 Dec: “Maresca: Haaland will be rested Manchester City Official App Manchester City FC Ltd Enzo Maresca says Erling Haaland will be given a well-deserved rest – but is not sure when.” Fantasy Football Scout, 17 Dec: “Then, it’s Bukayo Saka (£9.4m), Alexander Isak (£9.3m) and Haaland in Gameweek 19, although the Arsenal midfielder has been injured for two months and still mightn’t be back by then.” Soccerway, 12 Dec: “We've only come away with one point, and the feeling is disappointment.\" Elliot Anderson's performance against Chelsea Flashscore 20:56 CET - Despite missing that late chance to win the game, it was still a record-breaking day for Erling Haaland .”",
-   "expected_minutes": "Sources disagree on his minutes, which is itself the finding — Hull City, 20 Dec: “The Tigers were beaten 2-1 at the Etihad Stadium as two Erling Haaland goals ultimately proved enough for the home side to take all three points despite a late reply from Ilyas Ansah sparking a late period of pressure from Sergej Jakirović’s side.” Hull City, 19 Dec: “The Tigers were beaten 2-1 at the Etihad Stadium in a game where they trailed to an Erling Haaland brace before Ilyas Ansah’s first goal in amber and black gave Jakirović’s men hope late on.”",
-   "developments": "Recent developments — Tactical Football Analysis, 23 Dec: “Weigh up Harvey Barnes and Igor Thiago, see when to sell Nicolas Jackson, and compare Erling Haaland and Bruno Fernandes for captaincy.” Fantasy Football Scout, 21 Dec: “FPL Gameweek 16: Saturday’s goals, assists, bonus + DefCon points HAALAND SEES OFF HULL Haaland rewarded his owners with 13 points on Saturday, a welcome haul, particularly for the 419,491 managers who Triple Captained him.” Fantasy Football Scout, 21 Dec: “Haaland has now scored in each of his last five Premier League games.”",
-   "outlook": "On the coming weeks — 101 Great Goals — Fantasy, 19 Dec: “The visitors stuck to their gameplan of giving up possession and remaining in a solid defensive shape, and it worked until Haaland nodded home the opener three minutes before half-time.” Fantasy Football Scout, 17 Dec: “This is what it says for Gameweeks 16 to 19: The algorithm reckons Haaland versus Hull is comfortably the best way to activate Triple Captain.”",
+   "why_here": "Haaland is captained this week at £15.9m as a FWD. The selection rests on 103 retrieved item(s) from 20 source(s), the most recent dated 24 Dec.",
+   "case_for": "What supports keeping him: Sports Mole, 24 Dec: “However, with Maresca yet to settle on a specific fixture for the striker to sit out, Haaland could still start when City travel to Newcastle on Boxing Day.” Sports Mole, 24 Dec: “Iliman Ndiaye remains another attacking option, while Phil Foden could also fill the false-nine role if Maresca decides against starting Haaland.” Football365, 24 Dec: “Thank crikey for Chelsea being crap and Erling Haaland being really rather good. 10) Erling Haaland won’t win the Golden Boot It’s a bold start.”",
+   "case_against": "What argues against him: Football365, 24 Dec: “The combination of a rare opening-weekend blank and Haaland getting overzealous with the clippers sent Steady off his rocker here.” Manchester City, 23 Dec: “Maresca: Haaland will be rested Manchester City Official App Manchester City FC Ltd Enzo Maresca says Erling Haaland will be given a well-deserved rest – but is not sure when.” Fantasy Football Scout, 17 Dec: “Then, it’s Bukayo Saka (£9.4m), Alexander Isak (£9.3m) and Haaland in Gameweek 19, although the Arsenal midfielder has been injured for two months and still mightn’t be back by then.”",
+   "expected_minutes": "Sources disagree on his minutes, which is itself the finding — FISO, 23 Dec: “Haaland delivers for Triple Captain managers Erling Haaland (£15.9m) scored both Manchester City goals in their 2-1 victory over Hull, collecting 13 FPL points.” Soccerway, 22 Dec: “Gakpo vs Spurs Flashscore Erling Haaland Manchester City ) 9.4 Haaland continued his scoring streak with a brace in Manchester City's 2-1 triumph over high-flying Hull.”",
+   "developments": "Recent developments — Tactical Football Analysis, 23 Dec: “Weigh up Harvey Barnes and Igor Thiago, see when to sell Nicolas Jackson, and compare Erling Haaland and Bruno Fernandes for captaincy.” FISO, 23 Dec: “Erling Haaland justified his position as the outstanding captaincy candidate with two goals against Hull, while Harvey Barnes bounced back from his disappointing GW15 blank to become the highest-scoring FPL player of the weekend.” Fantasy Football Scout, 21 Dec: “FPL Gameweek 16: Saturday’s goals, assists, bonus + DefCon points HAALAND SEES OFF HULL Haaland rewarded his owners with 13 points on Saturday, a welcome haul, particularly for the 419,491 managers who Triple Captained him.”",
+   "outlook": "On the coming weeks — Hull City, 20 Dec: “The Tigers were beaten 2-1 at the Etihad Stadium as two Erling Haaland goals ultimately proved enough for the home side to take all three points despite a late reply from Ilyas Ansah sparking a late period of pressure from Sergej Jakirović’s side.” 101 Great Goals — Fantasy, 19 Dec: “The visitors stuck to their gameplan of giving up possession and remaining in a solid defensive shape, and it worked until Haaland nodded home the opener three minutes before half-time.”",
    "confidence": "high",
-   "evidence_count": 101,
+   "evidence_count": 103,
    "evidence_used": [
+    "https://www.sportsmole.co.uk/football/man-city/predicted-lineups/haaland-decision-how-man-city-could-line-up-against-newcastle_611730.html",
     "https://www.fantasyfootballscout.co.uk/2026/12/21/fpl-notes-haaland-triple-captain-joy-doku-bonus-gvardiol-threat",
     "https://www.wearehullcity.co.uk/news/2026/december/19/manchester-city-2-1-hull-city/",
     "https://www.fantasyfootballscout.co.uk/2026/12/17/is-haaland-v-hull-really-the-best-remaining-triple-captain-option",
@@ -2977,8 +3043,7 @@
     "https://www.fourfourtwo.com/transfer/erling-haaland-agrees-deal-with-his-next-club-in-the-wake-of-manchester-city-guilty-verdict-report",
     "https://www.fantasyfootballscout.co.uk/2026/12/09/fpl-notes-haaland-scores-again-why-anderson-was-subbed",
     "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-thiago-risk-v-reward-1000-fpl-points-for-haaland",
-    "https://fantasyfootball247.co.uk/ff247-site-team-news-gw14-2/",
-    "https://statz.ai/news/19722071-brentford-vs-man-city-predictions-betting-tips"
+    "https://fantasyfootball247.co.uk/ff247-site-team-news-gw14-2/"
    ],
    "sources_used": [
     "101 Great Goals — Fantasy",
@@ -3003,6 +3068,42 @@
     "Tactical Football Analysis"
    ],
    "quotes": [
+    {
+     "text": "However, with Maresca yet to settle on a specific fixture for the striker to sit out, Haaland could still start when City travel to Newcastle on Boxing Day.",
+     "source": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/man-city/predicted-lineups/haaland-decision-how-man-city-could-line-up-against-newcastle_611730.html",
+     "published": "2026-12-24T10:39:18+00:00",
+     "tone": "positive",
+     "topics": [
+      "fixtures"
+     ]
+    },
+    {
+     "text": "Iliman Ndiaye remains another attacking option, while Phil Foden could also fill the false-nine role if Maresca decides against starting Haaland.",
+     "source": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/man-city/predicted-lineups/haaland-decision-how-man-city-could-line-up-against-newcastle_611730.html",
+     "published": "2026-12-24T10:39:18+00:00",
+     "tone": "positive",
+     "topics": [
+      "tactics"
+     ]
+    },
+    {
+     "text": "Thank crikey for Chelsea being crap and Erling Haaland being really rather good. 10) Erling Haaland won’t win the Golden Boot It’s a bold start.",
+     "source": "Football365",
+     "url": "https://www.football365.com/news/haaland-fraud-chelsea-title-tilt-carrick-doomed-revisiting-kneejerk-reactions",
+     "published": "2026-12-24T07:05:49+00:00",
+     "tone": "positive",
+     "topics": []
+    },
+    {
+     "text": "The combination of a rare opening-weekend blank and Haaland getting overzealous with the clippers sent Steady off his rocker here.",
+     "source": "Football365",
+     "url": "https://www.football365.com/news/haaland-fraud-chelsea-title-tilt-carrick-doomed-revisiting-kneejerk-reactions",
+     "published": "2026-12-24T07:05:49+00:00",
+     "tone": "negative",
+     "topics": []
+    },
     {
      "text": "Weigh up Harvey Barnes and Igor Thiago, see when to sell Nicolas Jackson, and compare Erling Haaland and Bruno Fernandes for captaincy.",
      "source": "Tactical Football Analysis",
@@ -4869,15 +4970,16 @@
    "player": "Konsa",
    "club": "ARS",
    "status": "Latest on Konsa — FourFourTwo FPL, 26 Nov: “The Spaniard filled in for Saliba before the Konsa deal was completed, but went off injured against Aston Villa in the second league game of the campaign, paving the way for Konsa to make his debut.”",
-   "why_here": "Konsa is on the bench this week at £4.6m as a DEF. The selection rests on 17 retrieved item(s) from 5 source(s), the most recent dated 11 Dec.",
+   "why_here": "Konsa is on the bench this week at £4.6m as a DEF. The selection rests on 18 retrieved item(s) from 5 source(s), the most recent dated 11 Dec.",
    "case_for": "What supports keeping him: Fantasy Football Scout, 10 Dec: “Those two went on to assist a goal apiece, but Konsa was further humbled in the 19th minute, when the electric Mbappe outpaced and then floored him in a one-on-one fast break before slotting past David Raya (£6.2m).” NBC Sports Rotoworld PL, 09 Dec: “That is something we have to improve immediately.” On removing Konsa at halftime following Mbappe’s brilliant goal: “I don’t want to take anything away from Mbappe.” NBC Sports Rotoworld PL, 09 Dec: “The Real Madrid forward made an easy meal out of Arsenal defender Konsa in the 20th minute of a UEFA Champions League match at the Emirates Stadium on Wednesday, a marvelous goal that will live long in the memories of many.”",
    "case_against": "What argues against him: Fantasy Football Scout, 11 Dec: “Here are the best replacements… December 11 26 comments 11 December 2026 26 comments We knew that the game time of Ezri Konsa (£4.8m) was in doubt now that William Saliba (£5.9m) is back in the picture.” Fantasy Football Scout, 03 Dec: “Early thoughts Q: As a Riccardo Calafiori (£5.8m) and Ezri Konsa (£4.9m) owner, what is the best way to cover Arsenal’s defence going forward? (via shirtless A: Calafiori and Konsa both dropped to the bench for the midweek trip to Brentford.” Sports Mole, 02 Dec: “Mikel Arteta 's side splashed out £55m to sign Konsa from Aston Villa after William Saliba sustained a back injury while representing France at the 2026 World Cup.”",
    "expected_minutes": "Sources disagree on his minutes, which is itself the finding — Fantasy Football Scout, 11 Dec: “However, a few shakier displays, plus a midweek half-time withdrawal, have placed even bigger question marks over Konsa’s status as a reliable Fantasy Premier League (FPL) asset moving forward.” Fantasy Football Scout, 03 Dec: “Calafiori is probably still first choice at left-back, but rotation could be an issue over the festive period… Image from @Legomane As for Konsa, I think he probably starts in the north London derby on Sunday, just because of the quick turnaround.”",
    "developments": "Recent developments — Fantasy Football Scout, 10 Dec: “Konsa was beaten in the box by Kylian Mbappe for the opener, and neither Arsenal centre-back was in view for Real’s second.” NBC Sports Rotoworld PL, 09 Dec: “Valverde sends a long ball for Mbappe, who has 50-60 yards of 1v1 play with Konsa.” Fantasy Football Scout, 07 Dec: “However, Ezri Konsa (£4.8m) was preferred here, with the quick turnaround, plus the fact that Saliba completed the full 90 minutes at Brentford, given as the reason.”",
    "outlook": "No retrieved item discusses his next few gameweeks, so the outlook below rests on the fixture list alone rather than on anyone's analysis.",
    "confidence": "high",
-   "evidence_count": 17,
+   "evidence_count": 18,
    "evidence_used": [
+    "https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-festive-transfers-cheat-sheet-ahead-of-christmas-fixtures",
     "https://www.fantasyfootballscout.co.uk/2026/12/20/arsenal-v-man-utd-team-news-konsa-starts-saliba-calafiori-benched",
     "https://www.fantasyfootballscout.co.uk/2026/12/13/2pm-team-news-konsa-timber-benched-calafiori-hinshelwood-start",
     "https://www.fantasyfootballscout.co.uk/2026/12/11/time-to-sell-konsa-in-fpl-here-are-the-best-replacements",
@@ -4888,8 +4990,7 @@
     "https://www.fantasyfootballscout.co.uk/2026/12/03/what-to-do-with-calafiori-konsa-jacksons-mins-captaincy-fpl-qa",
     "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-arteta-on-saliba-konsa-benching-rice-update",
     "https://www.fantasyfootballscout.co.uk/2026/12/02/weds-team-news-isak-vuskovic-start-konsa-calafiori-tavernier-benched",
-    "https://www.sportsmole.co.uk/football/arsenal/news/konsa-welcomes-healthy-saliba-competition-as-arteta-faces-selection-headache_610311.html",
-    "https://www.fourfourtwo.com/transfer/arsenal-defender-linked-with-exit-following-talks-as-minutes-dry-up-report"
+    "https://www.sportsmole.co.uk/football/arsenal/news/konsa-welcomes-healthy-saliba-competition-as-arteta-faces-selection-headache_610311.html"
    ],
    "sources_used": [
     "Fantasy Football Scout",
