@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
- "gameweek": 17,
- "ran_at": "2026-12-26T11:44:32+00:00",
- "seconds": 116.4,
+ "gameweek": 18,
+ "ran_at": "2026-12-26T20:56:42+00:00",
+ "seconds": 147.9,
  "sources_attempted": 78,
- "sources_readable": 60,
- "candidates_discovered": 561,
- "substantive_items": 181,
- "duplicates_removed": 16,
- "deeply_analysed": 79,
- "deep_read_failed": 11,
- "corpus_size": 17638,
+ "sources_readable": 59,
+ "candidates_discovered": 674,
+ "substantive_items": 301,
+ "duplicates_removed": 25,
+ "deeply_analysed": 65,
+ "deep_read_failed": 25,
+ "corpus_size": 17671,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "60/78 sources returned 181 articles"
+    "59/78 sources returned 301 articles"
    ]
   },
   "blackout": {
@@ -47,6 +47,7 @@
   "FPL Rotation Planner: nothing published in the last 10 days",
   "FPL Stats: nothing published in the last 10 days",
   "Fantasy Football Reports: nothing published in the last 10 days",
+  "Arsenal: nothing published in the last 10 days",
   "Brentford: HTTP 404 for https://www.brentfordfc.com/en/sitemap.xml",
   "Ipswich Town: feed at https://itfc.co.uk/rss.xml parsed to zero entries",
   "Liverpool: sitemap at https://www.liverpoolfc.com/sitemap.xml?page=1 listed no pages",
@@ -173,9 +174,9 @@
   "De Cuyper": {
    "player": "De Cuyper",
    "club": "BHA",
-   "evidence_count": 13,
-   "source_count": 6,
-   "latest_evidence": "2026-12-20T22:15:00+00:00",
+   "evidence_count": 14,
+   "source_count": 7,
+   "latest_evidence": "2026-12-26T17:00:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -200,6 +201,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Fulham 0-4 Brighton",
+     "url": "https://www.fulhamfc.com/news/2026/december/26/fulham-0-4-brighton/",
+     "source": "Fulham",
+     "published": "2026-12-26T17:00:00+00:00",
+     "matched_on": "de cuyper",
+     "kind": "team news",
+     "excerpt": "Fulham found ourselves on the wrong end of a heavy defeat this Boxing Day, with Brighton & Hove Albion securing a first ever Premier League win at Craven Cottage with relative ease. Jack Hinshelwood scored in each half to cement his side’s foothold in the game, with the Seagulls adding some gloss to the scoreline through Charalampos Kostoulas and Yasin Ayari. Álvaro Arbeloa made three changes to h"
+    },
     {
      "title": "FPL notes: Gomez “great”, two De Cuyper assists + why Davis was subbed",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/20/fpl-notes-gomez-great-two-de-cuyper-assists-why-davis-was-subbed",
@@ -298,15 +308,6 @@
      "matched_on": "de cuyper",
      "kind": "general",
      "excerpt": "🎬 Post-match | Hurzeler & De Cuyper | Brighton v Newcastle"
-    },
-    {
-     "title": "Maxim de cuyper fpl 2026 27",
-     "url": "https://onefpl.com/blog/maxim-de-cuyper-fpl-2026-27",
-     "source": "OneFPL",
-     "published": "",
-     "matched_on": "de cuyper",
-     "kind": "general",
-     "excerpt": ""
     }
    ]
   },
@@ -384,7 +385,7 @@
   "Muharemović": {
    "player": "Muharemović",
    "club": "LEE",
-   "evidence_count": 22,
+   "evidence_count": 23,
    "source_count": 3,
    "latest_evidence": "2026-12-24T10:56:41+00:00",
    "official_source_found": true,
@@ -608,7 +609,7 @@
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 46,
+   "evidence_count": 45,
    "source_count": 12,
    "latest_evidence": "2026-12-26T11:00:01+00:00",
    "official_source_found": true,
@@ -748,9 +749,9 @@
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 64,
+   "evidence_count": 63,
    "source_count": 16,
-   "latest_evidence": "2026-12-24T08:28:49+00:00",
+   "latest_evidence": "2026-12-26T16:18:42+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -775,6 +776,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Man Utd vs Nottingham Forest prediction: Fernandes and Gibbs-White to star at Old Trafford",
+     "url": "https://www.football365.com/match-preview/man-utd-vs-nottingham-forest-prediction-fernandes-and-gibbs-white-to-star-at-old-trafford",
+     "source": "Football365",
+     "published": "2026-12-26T16:18:42+00:00",
+     "matched_on": "gibbs white",
+     "kind": "team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Man Utd and Nottingham Forest."
+    },
     {
      "title": "What kit will Sunderland be wearing against Everton?",
      "url": "https://www.safc.com/news/2026/december/22/what-kit-will-sunderland-be-wearing-against-everton-/",
@@ -873,24 +883,15 @@
      "matched_on": "gibbs",
      "kind": "team news",
      "excerpt": "Charlie Cummings breaks down what we know about Lions running back Jahmyr Gibbs' injury and his fantasy starting status for Week 14. The post Will Jahmyr Gibbs play in Week 14? Fantasy football injury update appeared first on DraftKings Network ."
-    },
-    {
-     "title": "FPL notes: De Cuyper, Gross + Gibbs-White blank but threaten",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-de-cuyper-gross-gibbs-white-blank-but-threaten",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-07T18:00:00+00:00",
-     "matched_on": "gibbs white",
-     "kind": "team news",
-     "excerpt": "It's four games without a goal for Brighton - but a league-best nine clean sheets The post FPL notes: De Cuyper, Gross + Gibbs-White blank but threaten appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
   "Tavernier": {
    "player": "Tavernier",
    "club": "BOU",
-   "evidence_count": 18,
+   "evidence_count": 19,
    "source_count": 6,
-   "latest_evidence": "2026-12-19T18:09:01+00:00",
+   "latest_evidence": "2026-12-26T13:45:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -915,6 +916,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Team news: Kluivert to make 100th Premier League appearance",
+     "url": "https://www.afcb.co.uk/news/2026/december/26/team-news--two-milestones-for-cherries--players-/",
+     "source": "AFC Bournemouth",
+     "published": "2026-12-26T13:45:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "Marco Rose has made two changes from AFC Bournemouth’s last Premier League outing, for his side’s visit to the Tottenham Hotspur Stadium (3pm kick-off). Junior Kroupi and Rayan come into the side, while Amine Adli and Evanilson drop to the bench for the Boxing Day clash. This afternoon’s match will see some milestones for Cherries players. Marcus Tavernier will make his 150 th appearance for AFC B"
+    },
     {
      "title": "AFC Bournemouth 1-1 Coventry City",
      "url": "https://www.ccfc.co.uk/news/2026/december/19/afc-bournemouth-1-1-coventry-city-/",
@@ -1013,24 +1023,15 @@
      "matched_on": "tavernier",
      "kind": "team news",
      "excerpt": "Eight Premier League matches take place tonight The post Weds team news: Isak + Vuskovic start, Konsa, Calafiori + Tavernier benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "AFC Bournemouth FPL Preview – Gameweek 13",
-     "url": "https://www.afcb.co.uk/news/2026/november/30/afc-bournemouth-fpl-preview---gameweek-13/",
-     "source": "AFC Bournemouth",
-     "published": "2026-11-30T15:44:31+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "AFC Bournemouth have teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026/27 Fantasy Premier League (FPL) season. Scout will be using their expertise to provide advice and gameweek tips which should prove useful in ensuring you win your mini-leagues. Best of the Cherries Marcus Tavernier (£6.8m) continued his fine form with his sixth league goal of the sea"
     }
    ]
   },
   "Wirtz": {
    "player": "Wirtz",
    "club": "LIV",
-   "evidence_count": 29,
+   "evidence_count": 31,
    "source_count": 11,
-   "latest_evidence": "2026-12-21T10:37:35+00:00",
+   "latest_evidence": "2026-12-26T17:15:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1044,6 +1045,7 @@
     "fpl advice",
     "injury",
     "match report",
+    "press conference",
     "set pieces",
     "statistics",
     "tactics",
@@ -1054,6 +1056,24 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Hull v Liverpool team news: Wirtz a sub, no van Dijk, Gakpo or Barcola",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/26/hull-v-liverpool-team-news-wirtz-a-sub-no-van-dijk-gakpo-or-barcola",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-26T17:15:00+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "One change for the hosts, four for the Reds The post Hull v Liverpool team news: Wirtz a sub, no van Dijk, Gakpo or Barcola appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Hull vs. Liverpool lineups confirmed: No Barcola or Gakpo, Florian Wirtz benched",
+     "url": "https://www.sportsmole.co.uk/football/liverpool/news/no-barcola-wirtz-benched-hull-liverpool-team-news-confirmed_611842.html",
+     "source": "Sports Mole",
+     "published": "2026-12-26T16:20:00+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "Hull City and Liverpool reveal their starting lineups for their Boxing Day Premier League clash at the MKM Stadium."
+    },
     {
      "title": "Liverpool vs Tottenham prediction: Wirtz can help Reds outscore Spurs",
      "url": "https://www.football365.com/match-preview/liverpool-vs-tottenham-prediction-wirtz-can-help-reds-outscore-spurs",
@@ -1143,33 +1163,15 @@
      "matched_on": "wirtz",
      "kind": "general",
      "excerpt": "Bruno Fernandes makes the Premier League team of the season so far despite Man Utd’s relegation concerns, but there are no representatives from leaders Arsenal…"
-    },
-    {
-     "title": "Tip of the Day: Big wins for Arsenal and Brighton",
-     "url": "https://www.101greatgoals.com/football/premier-league/tip-of-the-day-big-wins-for-arsenal-and-brighton/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-20T12:40:36+00:00",
-     "matched_on": "wirtz",
-     "kind": "general",
-     "excerpt": "Florian Wirtz has been outstanding for Liverpool in recent weeks and Saturday's Tip of the Day is for him to continue that form against Tottenham tonight"
-    },
-    {
-     "title": "Tip of the Day: Wirtz to shine for victorious Liverpool",
-     "url": "https://www.101greatgoals.com/football/premier-league/tip-of-the-day-wirtz-to-shine-for-victorious-liverpool/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-19T12:13:46+00:00",
-     "matched_on": "wirtz",
-     "kind": "general",
-     "excerpt": "Florian Wirtz has been outstanding for Liverpool in recent weeks and Saturday's Tip of the Day is for him to continue that form against Tottenham tonight"
     }
    ]
   },
   "Thiago": {
    "player": "Thiago",
    "club": "BRE",
-   "evidence_count": 23,
-   "source_count": 10,
-   "latest_evidence": "2026-12-26T10:00:00+00:00",
+   "evidence_count": 25,
+   "source_count": 11,
+   "latest_evidence": "2026-12-26T17:00:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1276,6 +1278,15 @@
      "excerpt": ""
     },
     {
+     "title": "Manchester United make approach for Igor Thiago move, price revealed",
+     "url": "https://thehardtackle.com/transfer-news/2026/12/26/manchester-united-make-approach-for-igor-thiago-move-price-revealed/",
+     "source": "The Hard Tackle",
+     "published": "2026-12-26T15:51:43+00:00",
+     "matched_on": "thiago",
+     "kind": "transfer",
+     "excerpt": "Manchester United are considering an approach for Igor Thiago to solve the problematic centre-forward position ahead of January The post Manchester United make approach for Igor Thiago move, price revealed appeared first on TheHardTackle.com ."
+    },
+    {
      "title": "Man Utd want 30-goal Premier League striker as first Pochettino signing in January",
      "url": "https://www.football365.com/news/man-utd-thiago-brentford-transfer-first-pochettino-signing",
      "source": "Football365",
@@ -1292,24 +1303,15 @@
      "matched_on": "thiago",
      "kind": "transfer",
      "excerpt": "Jose Mourinho does not want Thiago Pitarch to leave in January, even though the midfielder barely plays under him at Real Madrid."
-    },
-    {
-     "title": "From facing Man City to playing just 11 minutes: The Real Madrid talent Jose Mourinho refuses to let leave",
-     "url": "https://www.sportsmole.co.uk/football/real-madrid/news/thiago-pitarchs-real-madrid-struggles-under-jose-mourinho_611402.html",
-     "source": "Sports Mole",
-     "published": "2026-12-17T19:02:28+00:00",
-     "matched_on": "thiago",
-     "kind": "transfer",
-     "excerpt": "Thiago Pitarch has played just 11 minutes for Real Madrid this season after Jose Mourinho blocked a potential summer move to Alvaro Arbeloa's Fulham."
     }
    ]
   },
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 89,
+   "evidence_count": 90,
    "source_count": 20,
-   "latest_evidence": "2026-12-24T15:51:41+00:00",
+   "latest_evidence": "2026-12-26T20:47:34+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1624,9 +1626,9 @@
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 44,
+   "evidence_count": 45,
    "source_count": 13,
-   "latest_evidence": "2026-12-24T16:38:54+01:00",
+   "latest_evidence": "2026-12-26T13:45:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1651,6 +1653,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Moyes Names Two Changes For Boxing Day Clash",
+     "url": "https://www.evertonfc.com/news/2026/december/26/moyes-names-two-changes-for-boxing-day-clash/",
+     "source": "Everton",
+     "published": "2026-12-26T13:45:00+00:00",
+     "matched_on": "barry",
+     "kind": "team news",
+     "excerpt": "David Moyes has made two changes for Everton’s starting 11 from last weekend’s defeat at Nottingham Forest, with both Harrison Armstrong and Jack Grealish starting for the Blues. Midfielder Armstrong – the Toffees’ goal scorer last time out – comes into the line-up for today’s home clash against Sunderland, replacing James Garner, who misses out through suspension. Garner picked up his fifth yello"
+    },
     {
      "title": "Everton XI Revealed For Nottingham Forest Test",
      "url": "https://www.evertonfc.com/news/2026/december/20/everton-xi-revealed-for-nottingham-forest-test/",
@@ -1749,15 +1760,6 @@
      "matched_on": "barry",
      "kind": "team news",
      "excerpt": "David Moyes felt a lack of quality at both ends of the pitch cost Everton a victory they were on course to seal before falling to a 2-1 defeat at Aston Villa. The Blues looked good value for all three points in the West Midlands courtesy of Jake O'Brien's seventh-minute header following a James Garner corner. But wasted chances to extend their advantage – which included Thierno Barry nodding Jack "
-    },
-    {
-     "title": "Wasteful Everton Made To Pay In Villa Loss",
-     "url": "https://www.evertonfc.com/news/2026/december/02/villa-report/",
-     "source": "Everton",
-     "published": "2026-12-02T22:10:00+00:00",
-     "matched_on": "barry",
-     "kind": "team news",
-     "excerpt": "Everton were made to pay for missed chances as they let slip a first-half lead to fall to a 2-1 defeat at Aston Villa. The Blues made the perfect start on seven minutes when Thierno Barry flicked James Garner’s corner on for Jake O’Brien to head home from close range. But despite creating a host of opportunities to extend their advantage – Barry going closest with a header from Jack Grealish’s cro"
     }
    ]
   },
