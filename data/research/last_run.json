@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 17,
- "ran_at": "2026-12-25T21:58:07+00:00",
- "seconds": 133.1,
+ "ran_at": "2026-12-26T03:05:47+00:00",
+ "seconds": 139.0,
  "sources_attempted": 78,
- "sources_readable": 60,
- "candidates_discovered": 569,
- "substantive_items": 193,
- "duplicates_removed": 19,
- "deeply_analysed": 80,
- "deep_read_failed": 10,
- "corpus_size": 17617,
+ "sources_readable": 58,
+ "candidates_discovered": 482,
+ "substantive_items": 147,
+ "duplicates_removed": 11,
+ "deeply_analysed": 81,
+ "deep_read_failed": 9,
+ "corpus_size": 17611,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "60/78 sources returned 193 articles"
+    "58/78 sources returned 147 articles"
    ]
   },
   "blackout": {
@@ -41,7 +41,9 @@
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
   "Draft Fantasy: nothing published in the last 10 days",
+  "Onside Arena: timed out after 12s for https://onsidearena.com/sitemaps/predictions.xml",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
+  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
   "FPL Rotation Planner: nothing published in the last 10 days",
@@ -60,7 +62,7 @@
   "Raya": {
    "player": "Raya",
    "club": "ARS",
-   "evidence_count": 12,
+   "evidence_count": 10,
    "source_count": 7,
    "latest_evidence": "2026-12-11T13:18:28+00:00",
    "official_source_found": false,
@@ -140,24 +142,6 @@
      "matched_on": "raya",
      "kind": "team news",
      "excerpt": "A major injury update on David Raya is reportedly revealed, with Arsenal desperate to have the goalkeeper back for their clash with Manchester City on Sunday."
-    },
-    {
-     "title": "Raya injury: Arteta’s Friday update ahead of FPL Gameweek 12",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/27/raya-injury-artetas-friday-update-ahead-of-fpl-gameweek-12",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-27T14:49:36+00:00",
-     "matched_on": "raya",
-     "kind": "team news",
-     "excerpt": "Millions of FPL maagers waited for the words of Mikel Arteta The post Raya injury: Arteta’s Friday update ahead of FPL Gameweek 12 appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "FPL Gameweek 12 team news: Friday’s live injury updates + Raya latest",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/27/fpl-gameweek-12-team-news-fridays-live-injury-updates-raya-latest",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-27T13:35:00+00:00",
-     "matched_on": "raya",
-     "kind": "team news",
-     "excerpt": "We're hoping to hear from 15 Premier League managers today The post FPL Gameweek 12 team news: Friday’s live injury updates + Raya latest appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
      "title": "Guaranteed minutes, set-piece takers and a strong defence: This is the best FPL Free Hit XI for Gameweek 15",
@@ -552,8 +536,8 @@
    "player": "Groß",
    "club": "BHA",
    "evidence_count": 6,
-   "source_count": 4,
-   "latest_evidence": "2026-12-24T17:56:00+00:00",
+   "source_count": 3,
+   "latest_evidence": "2026-12-25T15:00:00+00:00",
    "official_source_found": true,
    "fpl_source_found": false,
    "team_news_found": true,
@@ -568,8 +552,6 @@
     "injury",
     "match report",
     "press conference",
-    "set pieces",
-    "statistics",
     "tactics",
     "team news",
     "transfer"
@@ -578,6 +560,15 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "Fulham vs. Brighton & Hove Albion injury, suspension list, predicted XIs",
+     "url": "https://www.sportsmole.co.uk/football/fulham/injury-news/team-news/fulham-vs-brighton-injury-suspension-list-predicted-xis_611720.html",
+     "source": "Sports Mole",
+     "published": "2026-12-25T15:00:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole rounds up the latest Fulham and Brighton & Hove Albion team news ahead of Saturday's Premier League clash."
+    },
     {
      "title": "Fulham injury news: Alvaro Arbeloa provides Emile Smith Rowe, Hugo Larsson fitness updates ahead of Brighton clash",
      "url": "https://www.sportsmole.co.uk/football/fulham/injury-news/news/fulham-to-receive-double-injury-boost-for-brighton-clash_611765.html",
@@ -622,22 +613,13 @@
      "matched_on": "BHA team news",
      "kind": "club team news",
      "excerpt": "Sports Mole rounds up all of the latest injury and suspension news ahead of Sunday’s Premier League match between Brighton & Hove Albion and Ipswich Town."
-    },
-    {
-     "title": "Brighton & Hove Albion vs Ipswich Town Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
-     "url": "https://thehardtackle.com/round-up/2026/12/19/brighton-vs-ipswich-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
-     "source": "The Hard Tackle",
-     "published": "2026-12-19T13:06:03+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Brighton & Hove Albion vs Ipswich Town at the Amex Stadium on Sunday will feature two teams eager to build momentum to overcome their December frustrations. The post Brighton & Hove Albion vs Ipswich Town Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats appeared first on TheHardTackle.com ."
     }
    ]
   },
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 46,
+   "evidence_count": 45,
    "source_count": 12,
    "latest_evidence": "2026-12-23T18:52:40+01:00",
    "official_source_found": true,
@@ -777,7 +759,7 @@
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 68,
+   "evidence_count": 67,
    "source_count": 17,
    "latest_evidence": "2026-12-24T08:28:49+00:00",
    "official_source_found": true,
@@ -1057,7 +1039,7 @@
   "Wirtz": {
    "player": "Wirtz",
    "club": "LIV",
-   "evidence_count": 30,
+   "evidence_count": 29,
    "source_count": 11,
    "latest_evidence": "2026-12-21T10:37:35+00:00",
    "official_source_found": true,
@@ -1336,7 +1318,7 @@
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 95,
+   "evidence_count": 90,
    "source_count": 21,
    "latest_evidence": "2026-12-24T15:51:41+00:00",
    "official_source_found": true,
@@ -1477,8 +1459,8 @@
    "player": "Dubravka",
    "club": "TOT",
    "evidence_count": 6,
-   "source_count": 2,
-   "latest_evidence": "2026-12-24T22:29:19+00:00",
+   "source_count": 3,
+   "latest_evidence": "2026-12-25T19:00:39+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1491,7 +1473,6 @@
     "fixtures",
     "injury",
     "match report",
-    "press conference",
     "statistics",
     "tactics",
     "team news",
@@ -1501,6 +1482,24 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "What happened to Victor Wembanyama? Live injury updates for Spurs vs. Knicks on Christmas Day 2026",
+     "url": "https://dknetwork.draftkings.com/2026/12/25/what-happened-to-victor-wembanyama-live-injury-updates-for-spurs-vs-knicks-on-christmas-day-2026/",
+     "source": "DraftKings Network Soccer",
+     "published": "2026-12-25T19:00:39+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "See the latest injury update for Spurs star Victor Wembanyama, who went to the locker room during the matchup with the Knicks on Christmas Day. The post What happened to Victor Wembanyama? Live injury updates for Spurs vs. Knicks on Christmas Day 2026 appeared first on DraftKings Network ."
+    },
+    {
+     "title": "Tottenham Hotspur vs. Bournemouth injury, suspension list, predicted XIs",
+     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/team-news/spurs-vs-bournemouth-injury-suspension-list-predicted-xis_611721.html",
+     "source": "Sports Mole",
+     "published": "2026-12-25T15:00:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole rounds up the latest Tottenham Hotspur and Bournemouth team news ahead of Saturday's Premier League clash."
+    },
     {
      "title": "Tottenham predicted lineup vs. Bournemouth: Roberto De Zerbi makes Jamie Williams-Barnett, Omar Marmoush calls",
      "url": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/williams-barnett-marmoush-decisions-how-spurs-could-line-up-against-bournemouth_611723.html",
@@ -1536,24 +1535,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Tottenham Hotspur will again be missing a host of first-team players for Saturday's Premier League clash with Bournemouth. Sports Mole rounds up Spurs' injury and suspension news."
-    },
-    {
-     "title": "Tottenham vs Bournemouth: Roberto De Zerbi reveals Spurs fitness boost in four-man injury update",
-     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-reveals-spurs-fitness-boost-in-four-man-injury-update_611652.html",
-     "source": "Sports Mole",
-     "published": "2026-12-22T19:48:42+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Tottenham Hotspur head coach Roberto De Zerbi delivers a four-man injury update ahead of the Boxing Day clash with Tottenham Hotspur."
-    },
-    {
-     "title": "San Antonio Spurs vs. Brooklyn Nets: Player props, injury report and prediction | NBA",
-     "url": "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/preview/san-antonio-spurs-vs-brooklyn-nets-player-props-injury-report-and-prediction--nba_611641.html",
-     "source": "Sports Mole",
-     "published": "2026-12-22T14:56:53+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "San Antonio Spurs vs. Brooklyn Nets prediction, player props, injury report and head-to-head record ahead of Thursday's NBA game at Barclays Center."
     }
    ]
   },
@@ -1794,9 +1775,9 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 17,
+   "evidence_count": 18,
    "source_count": 5,
-   "latest_evidence": "2026-12-24T10:56:41+00:00",
+   "latest_evidence": "2026-12-25T23:56:00+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1821,6 +1802,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Arsenal predicted lineup vs Crystal Palace: William Saliba, Ezri Konsa decisions as Mikel Arteta weighs defensive options",
+     "url": "https://www.sportsmole.co.uk/football/arsenal/predicted-lineups/saliba-konsa-decisions-how-arsenal-could-line-up-against-palace_611815.html",
+     "source": "Sports Mole",
+     "published": "2026-12-25T23:56:00+00:00",
+     "matched_on": "konsa",
+     "kind": "team news",
+     "excerpt": "Sports Mole takes a look at how Arsenal could line up against Crystal Palace on Sunday as Mikel Arteta looks to shore up a shaky defence."
+    },
     {
      "title": "Buy, Hold, Sell - or AVOID: FPL expert reveals festive transfers cheat sheet ahead of Christmas fixtures",
      "url": "https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-festive-transfers-cheat-sheet-ahead-of-christmas-fixtures",
@@ -1919,15 +1909,6 @@
      "matched_on": "konsa",
      "kind": "team news",
      "excerpt": "Eight Premier League matches take place tonight The post Weds team news: Isak + Vuskovic start, Konsa, Calafiori + Tavernier benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Arsenal defender Ezri Konsa welcomes \"healthy\" William Saliba competition as Mikel Arteta faces selection \"headache\"",
-     "url": "https://www.sportsmole.co.uk/football/arsenal/news/konsa-welcomes-healthy-saliba-competition-as-arteta-faces-selection-headache_610311.html",
-     "source": "Sports Mole",
-     "published": "2026-12-02T00:53:00+00:00",
-     "matched_on": "konsa",
-     "kind": "team news",
-     "excerpt": "Arsenal defender Ezri Konsa welcomes the \"healthy\" competition with William Saliba, who is waiting to make his first appearance since recovering from injury."
     }
    ]
   }
