@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 18,
- "ran_at": "2026-12-27T11:51:30+00:00",
- "seconds": 145.4,
+ "ran_at": "2026-12-27T21:28:26+00:00",
+ "seconds": 127.7,
  "sources_attempted": 78,
- "sources_readable": 58,
- "candidates_discovered": 549,
- "substantive_items": 190,
- "duplicates_removed": 8,
- "deeply_analysed": 83,
- "deep_read_failed": 7,
- "corpus_size": 17670,
+ "sources_readable": 59,
+ "candidates_discovered": 648,
+ "substantive_items": 280,
+ "duplicates_removed": 19,
+ "deeply_analysed": 76,
+ "deep_read_failed": 14,
+ "corpus_size": 17644,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "58/78 sources returned 190 articles"
+    "59/78 sources returned 280 articles"
    ]
   },
   "blackout": {
@@ -54,7 +54,6 @@
   "Liverpool: sitemap at https://www.liverpoolfc.com/sitemap.xml?page=1 listed no pages",
   "Tottenham Hotspur: nothing published in the last 10 days",
   "Opta Analyst: HTTP 403 for https://theanalyst.com/feed/",
-  "Premier Injuries: nothing published in the last 10 days",
   "PhysioRoom: nothing published in the last 10 days",
   "CBS Sports Soccer: nothing published in the last 10 days"
  ],
@@ -63,8 +62,8 @@
    "player": "Raya",
    "club": "ARS",
    "evidence_count": 9,
-   "source_count": 7,
-   "latest_evidence": "2026-12-11T13:18:28+00:00",
+   "source_count": 6,
+   "latest_evidence": "2026-12-27T16:00:00+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -89,6 +88,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Watch Crystal Palace vs Arsenal for Free: Live streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-crystal-palace-vs-arsenal-premier-league-2026-27-free",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-27T16:00:00+00:00",
+     "matched_on": "raya",
+     "kind": "team news",
+     "excerpt": "Watch Crystal Palace vs Arsenal for free from anywhere in the world, as the Premier League leaders travel across the capital to face Thomas Frank's struggling side. The Eagles have taken five points from their last three league games but it could have been so much more, after they conceded deep in stoppage time to draw at Aston Villa and Sunderland either side of a win over Manchester United. Arse"
+    },
     {
      "title": "Declan Rice usurps Bukayo Saka after latest Arsenal development",
      "url": "https://www.fourfourtwo.com/person/player/declan-rice-usurps-bukayo-saka-after-latest-arsenal-development",
@@ -151,15 +159,6 @@
      "matched_on": "raya",
      "kind": "general",
      "excerpt": ""
-    },
-    {
-     "title": "John Terry claims Arsenal star is ‘100% best in world’ as Chelsea legend makes ‘annoyingly good’ claim",
-     "url": "https://www.football365.com/news/john-terry-claims-arsenal-star-100-best-world-chelsea-legend-annoyingly-good-claim",
-     "source": "Football365",
-     "published": "2026-11-29T10:44:37+00:00",
-     "matched_on": "raya",
-     "kind": "general",
-     "excerpt": "Chelsea legend John Terry has lauded Arsenal star David Raya as the “best goalkeeper in the world” ahead of the Manchester City match."
     },
     {
      "title": "David raya fpl 2026 27",
@@ -386,7 +385,7 @@
   "Muharemović": {
    "player": "Muharemović",
    "club": "LEE",
-   "evidence_count": 23,
+   "evidence_count": 24,
    "source_count": 3,
    "latest_evidence": "2026-12-24T10:56:41+00:00",
    "official_source_found": true,
@@ -611,9 +610,9 @@
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 45,
+   "evidence_count": 46,
    "source_count": 12,
-   "latest_evidence": "2026-12-26T11:00:01+00:00",
+   "latest_evidence": "2026-12-27T16:15:08+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -638,6 +637,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Joao Pedro is (briefly?) back but Cole Palmer might be too to give iffy Chelsea new hope",
+     "url": "https://www.football365.com/news/joao-pedro-back-cole-palmer-chelsea-hope-coventry",
+     "source": "Football365",
+     "published": "2026-12-27T16:15:08+00:00",
+     "matched_on": "palmer",
+     "kind": "team news",
+     "excerpt": "Chelsea welcomed Joao Pedro back into their starting lineup for the first time since October and he showed them what they’ve been missing with three pure striker’s finishes against Coventry."
+    },
     {
      "title": "Coventry vs. Chelsea Predicted Lineups: Pedro, Palmer Back for Post-Xmas Showdown",
      "url": "https://www.si.com/soccer/coventry-vs-chelsea-predicted-lineups-premier-league-12-27-26?utm_source=RSS",
@@ -736,24 +744,15 @@
      "matched_on": "palmer",
      "kind": "team news",
      "excerpt": "Sports Mole takes an in-depth look at how Chelsea could line up for Saturday's Premier League clash with Liverpool."
-    },
-    {
-     "title": "Watch Chelsea vs Crystal Palace: Live streams and TV details",
-     "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-crystal-palace-premier-league-2026-27",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-02T17:00:00+00:00",
-     "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "Watch Chelsea vs Crystal Palace from anywhere as two London clubs in terrible form meet in the Premier League at Stamford Bridge. The Blues have dropped into the bottom half after three successive defeats, the latest coming at Nottingham Forest last Friday night. New Palace manager Thomas Frank is yet to turn his side's form around, with the Eagles losing their last six Premier League games to lea"
     }
    ]
   },
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 62,
+   "evidence_count": 63,
    "source_count": 16,
-   "latest_evidence": "2026-12-26T16:18:42+00:00",
+   "latest_evidence": "2026-12-27T15:15:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -778,6 +777,24 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "TEAM NEWS: MURILLO RESTORED TO STARTING XI",
+     "url": "https://www.nottinghamforest.co.uk/news/2026/december/27/team-news--murillo-restored-to-starting-xi/",
+     "source": "Nottingham Forest",
+     "published": "2026-12-27T15:15:00+00:00",
+     "matched_on": "gibbs white",
+     "kind": "team news",
+     "excerpt": "Forest XI confirmed One change from Everton win Murillo returns in defence Nottingham Forest’s starting XI for the Reds’ penultimate game of 2026 against Manchester United at Old Trafford shows one change from the side that won our last Premier League outing. Murillo returns from suspension to take the place of Nikola Milenković, who is named on the Forest bench in Manchester. James McAtee also re"
+    },
+    {
+     "title": "Watch Manchester United vs Nottingham Forest: FREE streams",
+     "url": "https://www.fourfourtwo.com/competition/watch-manchester-united-vs-nottingham-forest-premier-league-2026-27-free",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-27T13:30:00+00:00",
+     "matched_on": "gibbs white",
+     "kind": "team news",
+     "excerpt": "Watch Manchester United vs Nottingham Forest for free from anywhere in the world, as Mauricio Pochettino's side aim to climb off the bottom of the Premier League table. The Red Devils spent Christmas Day at the foot of the top division for the first time since 1936 after a dire start to the season. Forest begin the day just seven points above United but they are in good form, with last Sunday's 2-"
+    },
     {
      "title": "Man Utd vs Nottingham Forest prediction: Fernandes and Gibbs-White to star at Old Trafford",
      "url": "https://www.football365.com/match-preview/man-utd-vs-nottingham-forest-prediction-fernandes-and-gibbs-white-to-star-at-old-trafford",
@@ -867,24 +884,6 @@
      "matched_on": "gibbs",
      "kind": "team news",
      "excerpt": ""
-    },
-    {
-     "title": "Is Isiah Pacheco worth a stash heading into Week 14 with Jahmyr Gibbs injured?",
-     "url": "https://dknetwork.draftkings.com/2026/12/09/is-isiah-pacheco-worth-a-stash-heading-into-week-14-with-jahmyr-gibbs-injured/",
-     "source": "DraftKings Network Soccer",
-     "published": "2026-12-09T17:29:36+00:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
-     "excerpt": "Alex Hunter discusses the fantasy football value of Lions' RB Isiah Pacheco for Week 14 with Jahmyr Gibbs injured. The post Is Isiah Pacheco worth a stash heading into Week 14 with Jahmyr Gibbs injured? appeared first on DraftKings Network ."
-    },
-    {
-     "title": "Will Jahmyr Gibbs play in Week 14? Fantasy football injury update",
-     "url": "https://dknetwork.draftkings.com/2026/12/08/will-jahmyr-gibbs-play-in-week-14-fantasty-football-injury-update/",
-     "source": "DraftKings Network Soccer",
-     "published": "2026-12-09T00:50:21+00:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
-     "excerpt": "Charlie Cummings breaks down what we know about Lions running back Jahmyr Gibbs' injury and his fantasy starting status for Week 14. The post Will Jahmyr Gibbs play in Week 14? Fantasy football injury update appeared first on DraftKings Network ."
     }
    ]
   },
@@ -1031,7 +1030,7 @@
   "Wirtz": {
    "player": "Wirtz",
    "club": "LIV",
-   "evidence_count": 31,
+   "evidence_count": 30,
    "source_count": 11,
    "latest_evidence": "2026-12-27T00:40:00+00:00",
    "official_source_found": true,
@@ -1158,22 +1157,22 @@
      "excerpt": "There weren’t many bright things about last season for Liverpool, but the performances of Dominik Szoboszlai were one of them. The Hungarian was their Player of the Season, scoring 11 goals in all competitions, many of them stunners that highlighted the midfielder’s shooting ability from long range and set pieces. Only a few months on, Szoboszlai is now fighting to prove he belongs in Liverpool’s "
     },
     {
-     "title": "Florian Wirtz Scout Report At Liverpool 2026/2027: Has Jürgen Klopp Triggered His LFC Breakthrough? - Player Analysis",
-     "url": "https://tacticalfootballanalysis.com/florian-wirtz-scout-report-liverpool-2026-2027-tactics-analysis/",
-     "source": "Tactical Football Analysis",
-     "published": "2026-11-29T08:32:37+00:00",
+     "title": "Bruno Fernandes partners Wirtz but still no Arsenal players in Prem XI of the season so far",
+     "url": "https://www.football365.com/news/premier-league-team-of-the-season-so-far-2026-27",
+     "source": "Football365",
+     "published": "2026-12-21T10:37:35+00:00",
      "matched_on": "wirtz",
-     "kind": "transfer",
-     "excerpt": "Has Jürgen Klopp unlocked the best of Florian Wirtz, and is his man of the match performance against Manchester United a sign of things to come at Liverpool? This Florian Wirtz scout report and player analysis addresses that question, by examining his role in and out of possession for both"
+     "kind": "general",
+     "excerpt": "Bruno Fernandes makes the Premier League team of the season so far despite Man Utd’s relegation concerns, but there are no representatives from leaders Arsenal…"
     }
    ]
   },
   "Thiago": {
    "player": "Thiago",
    "club": "BRE",
-   "evidence_count": 25,
+   "evidence_count": 26,
    "source_count": 11,
-   "latest_evidence": "2026-12-26T17:00:00+00:00",
+   "latest_evidence": "2026-12-27T17:00:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1638,8 +1637,8 @@
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 45,
-   "source_count": 13,
+   "evidence_count": 43,
+   "source_count": 12,
    "latest_evidence": "2026-12-26T13:45:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
@@ -1778,9 +1777,9 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 18,
+   "evidence_count": 19,
    "source_count": 5,
-   "latest_evidence": "2026-12-25T23:56:00+00:00",
+   "latest_evidence": "2026-12-27T18:40:00+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1805,6 +1804,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Palace v Arsenal team news: Calafiori + Dowman start, Konsa benched",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/27/palace-v-arsenal-team-news-calafiori-dowman-start-konsa-benched",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-27T18:40:00+00:00",
+     "matched_on": "konsa",
+     "kind": "team news",
+     "excerpt": "The line-ups from Gameweek 17’s final match The post Palace v Arsenal team news: Calafiori + Dowman start, Konsa benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Arsenal predicted lineup vs Crystal Palace: William Saliba, Ezri Konsa decisions as Mikel Arteta weighs defensive options",
      "url": "https://www.sportsmole.co.uk/football/arsenal/predicted-lineups/saliba-konsa-decisions-how-arsenal-could-line-up-against-palace_611815.html",
@@ -1903,15 +1911,6 @@
      "matched_on": "konsa",
      "kind": "team news",
      "excerpt": "Plus, Calafiori also drops out + Schade gets a recall The post FPL notes: Arteta on Saliba, Konsa benching + Rice update appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Weds team news: Isak + Vuskovic start, Konsa, Calafiori + Tavernier benched",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/02/weds-team-news-isak-vuskovic-start-konsa-calafiori-tavernier-benched",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-02T19:20:00+00:00",
-     "matched_on": "konsa",
-     "kind": "team news",
-     "excerpt": "Eight Premier League matches take place tonight The post Weds team news: Isak + Vuskovic start, Konsa, Calafiori + Tavernier benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   }
