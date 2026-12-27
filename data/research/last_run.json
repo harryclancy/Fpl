@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 18,
- "ran_at": "2026-12-26T20:56:42+00:00",
- "seconds": 147.9,
+ "ran_at": "2026-12-27T02:38:45+00:00",
+ "seconds": 113.8,
  "sources_attempted": 78,
- "sources_readable": 59,
- "candidates_discovered": 674,
- "substantive_items": 301,
- "duplicates_removed": 25,
- "deeply_analysed": 65,
- "deep_read_failed": 25,
- "corpus_size": 17671,
+ "sources_readable": 55,
+ "candidates_discovered": 509,
+ "substantive_items": 188,
+ "duplicates_removed": 11,
+ "deeply_analysed": 79,
+ "deep_read_failed": 11,
+ "corpus_size": 17674,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "59/78 sources returned 301 articles"
+    "55/78 sources returned 188 articles"
    ]
   },
   "blackout": {
@@ -37,12 +37,16 @@
   }
  },
  "failures": [
+  "Premier League Official Fantasy: HTTP 403 for https://www.premierleague.com/en/sitemap/global.xml",
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
+  "Fantasy Football Geek: HTTP 403 for https://www.fantasyfootballgeek.co.uk/post-sitemap1.xml",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
+  "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
   "Draft Fantasy: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
   "FPL Strat: nothing published in the last 10 days",
+  "Draft FC: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
   "FPL Rotation Planner: nothing published in the last 10 days",
   "FPL Stats: nothing published in the last 10 days",
@@ -51,9 +55,9 @@
   "Brentford: HTTP 404 for https://www.brentfordfc.com/en/sitemap.xml",
   "Ipswich Town: feed at https://itfc.co.uk/rss.xml parsed to zero entries",
   "Liverpool: sitemap at https://www.liverpoolfc.com/sitemap.xml?page=1 listed no pages",
-  "Tottenham Hotspur: nothing published in the last 10 days",
+  "Tottenham Hotspur: HTTP 401 for https://www.tottenhamhotspur.com/sitemap/news_3.xml",
   "Opta Analyst: HTTP 403 for https://theanalyst.com/feed/",
-  "Premier Injuries: nothing published in the last 10 days",
+  "Premier Injuries: HTTP 403 for https://www.premierinjuries.com/post-sitemap.xml",
   "PhysioRoom: nothing published in the last 10 days",
   "CBS Sports Soccer: nothing published in the last 10 days"
  ],
@@ -527,9 +531,9 @@
    "club": "BHA",
    "evidence_count": 6,
    "source_count": 3,
-   "latest_evidence": "2026-12-25T15:00:00+00:00",
+   "latest_evidence": "2026-12-26T18:30:00+00:00",
    "official_source_found": true,
-   "fpl_source_found": false,
+   "fpl_source_found": true,
    "team_news_found": true,
    "starting_status_assessed": true,
    "injury_status_assessed": true,
@@ -542,6 +546,7 @@
     "injury",
     "match report",
     "press conference",
+    "statistics",
     "tactics",
     "team news",
     "transfer"
@@ -550,6 +555,33 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "Post-Brighton Press Conference",
+     "url": "https://www.fulhamfc.com/news/2026/december/26/post-brighton-press-conference/",
+     "source": "Fulham",
+     "published": "2026-12-26T18:30:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Álvaro Arbeloa expressed his disappointment in his side's performance on Boxing Day. Fulham fell to a 4-0 defeat against Brighton & Hove Albion at Craven Cottage, including two goals early on in each half as the visitors pulled away. \"Our performance is difficult to accept. The way we have played is difficult for me. I have to take my responsibility for that performance. We didn't play in our way "
+    },
+    {
+     "title": "Fulham 0-4 Brighton",
+     "url": "https://www.fulhamfc.com/news/2026/december/26/fulham-0-4-brighton/",
+     "source": "Fulham",
+     "published": "2026-12-26T17:00:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Fulham found ourselves on the wrong end of a heavy defeat this Boxing Day, with Brighton & Hove Albion securing a first ever Premier League win at Craven Cottage with relative ease. Jack Hinshelwood scored in each half to cement his side’s foothold in the game, with the Seagulls adding some gloss to the scoreline through Charalampos Kostoulas and Yasin Ayari. Álvaro Arbeloa made three changes to h"
+    },
+    {
+     "title": "3pm team news: Evanilson benched, Brighton unchanged",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/26/3pm-team-news-evanilson-benched-brighton-unchanged",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-26T14:45:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "The Boxing Day football continues with four more Premier League matches The post 3pm team news: Evanilson benched, Brighton unchanged appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Fulham vs. Brighton & Hove Albion injury, suspension list, predicted XIs",
      "url": "https://www.sportsmole.co.uk/football/fulham/injury-news/team-news/fulham-vs-brighton-injury-suspension-list-predicted-xis_611720.html",
@@ -576,33 +608,6 @@
      "matched_on": "BHA team news",
      "kind": "club team news",
      "excerpt": "Sports Mole previews Saturday's Premier League clash between Fulham and Brighton & Hove Albion, including predictions, team news and possible lineups."
-    },
-    {
-     "title": "Pre-Brighton Press Conference",
-     "url": "https://www.fulhamfc.com/news/2026/december/24/pre-brighton-press-conference/",
-     "source": "Fulham",
-     "published": "2026-12-24T11:18:20+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Having now gone eight Premier League games without a win, Álvaro Arbeloa does not need anyone to tell him the value of picking up victories across the festive period. Most of those fixtures have ended in draws, but the lack of wins means we are just a point outside the relegation zone this Christmas. “We know that we have dropped points against teams around us in the table,” Arbeloa said. “Maybe w"
-    },
-    {
-     "title": "Gallery: Albion win in style at the Amex",
-     "url": "https://www.brightonandhovealbion.com/media-gallery/mft-galleries-albion-win-in-style-at-the-amex",
-     "source": "Brighton & Hove Albion",
-     "published": "2026-12-20T17:35:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Diego Gomez opened the scoring ensuring Albion led 1-0 at the half way point. Another strike by Gomez, and goals from Pascal Gross and late substitute Yankuba Minteh complete the pre-Christmas goalfest. Club photographers Paul Hazlewood, James Boardman and Simon Roe were on hand to capture all the action from the sidelines."
-    },
-    {
-     "title": "Brighton vs. Ipswich Town injury, suspension list, predicted XIs",
-     "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/injury-news/team-news/brighton-vs-ipswich-injury-suspension-list-predicted-xis_611500.html",
-     "source": "Sports Mole",
-     "published": "2026-12-19T14:00:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole rounds up all of the latest injury and suspension news ahead of Sunday’s Premier League match between Brighton & Hove Albion and Ipswich Town."
     }
    ]
   },
@@ -749,7 +754,7 @@
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 63,
+   "evidence_count": 62,
    "source_count": 16,
    "latest_evidence": "2026-12-26T16:18:42+00:00",
    "official_source_found": true,
@@ -1031,7 +1036,7 @@
    "club": "LIV",
    "evidence_count": 31,
    "source_count": 11,
-   "latest_evidence": "2026-12-26T17:15:00+00:00",
+   "latest_evidence": "2026-12-27T00:40:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1056,6 +1061,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Wirtz, Gakpo + Barcola updates, more Isak woe",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/27/fpl-notes-wirtz-gakpo-barcola-updates-more-isak-woe",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-27T00:40:00+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "Plus, an update on Nobel Mendy as Hull deny Liverpool The post FPL notes: Wirtz, Gakpo + Barcola updates, more Isak woe appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Hull v Liverpool team news: Wirtz a sub, no van Dijk, Gakpo or Barcola",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/26/hull-v-liverpool-team-news-wirtz-a-sub-no-van-dijk-gakpo-or-barcola",
@@ -1154,15 +1168,6 @@
      "matched_on": "wirtz",
      "kind": "transfer",
      "excerpt": "Has Jürgen Klopp unlocked the best of Florian Wirtz, and is his man of the match performance against Manchester United a sign of things to come at Liverpool? This Florian Wirtz scout report and player analysis addresses that question, by examining his role in and out of possession for both"
-    },
-    {
-     "title": "Bruno Fernandes partners Wirtz but still no Arsenal players in Prem XI of the season so far",
-     "url": "https://www.football365.com/news/premier-league-team-of-the-season-so-far-2026-27",
-     "source": "Football365",
-     "published": "2026-12-21T10:37:35+00:00",
-     "matched_on": "wirtz",
-     "kind": "general",
-     "excerpt": "Bruno Fernandes makes the Premier League team of the season so far despite Man Utd’s relegation concerns, but there are no representatives from leaders Arsenal…"
     }
    ]
   },
@@ -1309,9 +1314,9 @@
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 90,
+   "evidence_count": 92,
    "source_count": 20,
-   "latest_evidence": "2026-12-26T20:47:34+00:00",
+   "latest_evidence": "2026-12-26T23:05:05+01:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1336,6 +1341,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Who is the top scorer of 2026? Raphinha eases clear of stricken Harry Kane",
+     "url": "https://www.football365.com/news/top-scorers-2026-mbappe-haaland-kane",
+     "source": "Football365",
+     "published": "2026-12-26T22:35:59+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Harry Kane is miles clear as the leading scorer in 2026 among players from Europe’s top leagues, scoring his Bayern Munich goals at a daft rate."
+    },
     {
      "title": "Man City predicted lineup vs. Newcastle: Enzo Maresca's comments raise questions over Erling Haaland's starting berth",
      "url": "https://www.sportsmole.co.uk/football/man-city/predicted-lineups/haaland-decision-how-man-city-could-line-up-against-newcastle_611730.html",
@@ -1434,15 +1448,6 @@
      "matched_on": "haaland",
      "kind": "team news",
      "excerpt": "A look at Brentford 1-1 Man City The post FPL notes: Thiago risk v reward, 1,000 FPL points for Haaland appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "FF247 Site Team News GW14",
-     "url": "https://fantasyfootball247.co.uk/ff247-site-team-news-gw14-2/",
-     "source": "Fantasy Football 247",
-     "published": "2026-12-04T17:50:36+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "FF247 Site Team News GW14 Free Hit? Yes. Template? Not Quite Welcome to FF247 Site Team GW14. Well, GW13 wasn’t too bad in the end. We managed 59 points against an average of 43, giving us a respectable GW rank of 877k. After a couple of disappointing weeks we’ll certainly take that. Haaland did his […] The post FF247 Site Team News GW14 appeared first on Fantasy Football 247 - Premier League Tips"
     }
    ]
   },
@@ -1450,9 +1455,9 @@
    "player": "Dubravka",
    "club": "TOT",
    "evidence_count": 6,
-   "source_count": 3,
-   "latest_evidence": "2026-12-25T19:00:39+00:00",
-   "official_source_found": false,
+   "source_count": 5,
+   "latest_evidence": "2026-12-26T18:18:12+00:00",
+   "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
    "starting_status_assessed": true,
@@ -1464,6 +1469,7 @@
     "fixtures",
     "injury",
     "match report",
+    "set pieces",
     "statistics",
     "tactics",
     "team news",
@@ -1473,6 +1479,33 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Dr Tottenham not receiving visitors as Bournemouth winless run goes on while Spurs doubts remain",
+     "url": "https://www.football365.com/news/dr-tottenham-bournemouth-winless-doubts-remain",
+     "source": "Football365",
+     "published": "2026-12-26T18:18:12+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Spurs ended a four-game winless run with a 1-0 Boxing Day win over Bournemouth that left plenty of familiar questions for both sides."
+    },
+    {
+     "title": "Cherries narrowly defeated away at Spurs",
+     "url": "https://www.afcb.co.uk/news/2026/december/26/spurs-match-report/",
+     "source": "AFC Bournemouth",
+     "published": "2026-12-26T17:00:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "AFC Bournemouth fell to a narrow 1-0 defeat, away at Tottenham Hotspur Stadium on Boxing Day. A first half James Maddison strike was the difference between the sides, in a game of few chances in North London. The Cherries continued to press for an equaliser as the second half progressed, but could not find their way through the Tottenham defence. Justin Kluivert, playing on the left wing, had the "
+    },
+    {
+     "title": "Tottenham vs Bournemouth live: Confirmed teams and line ups",
+     "url": "https://www.101greatgoals.com/football/premier-league/tottenham-vs-bournemouth-live-team-news-line-ups-where-to-watch-tv-channel-online-stream/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-12-26T14:40:23+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Team news as Spurs host Bournemouth in the Premier League"
+    },
     {
      "title": "What happened to Victor Wembanyama? Live injury updates for Spurs vs. Knicks on Christmas Day 2026",
      "url": "https://dknetwork.draftkings.com/2026/12/25/what-happened-to-victor-wembanyama-live-injury-updates-for-spurs-vs-knicks-on-christmas-day-2026/",
@@ -1499,33 +1532,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "With James Maddison leading Spurs on just four goals, Roberto De Zerbi faces big calls against Bournemouth. Here is how Tottenham could line up in this weekend's Premier League fixture."
-    },
-    {
-     "title": "San Antonio Spurs vs. New York Knicks: Player props, injury report and prediction | NBA",
-     "url": "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/preview/san-antonio-spurs-vs-new-york-knicks-player-props-injury-report-and-prediction--nba_611733.html",
-     "source": "Sports Mole",
-     "published": "2026-12-24T11:22:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "New York Knicks vs San Antonio Spurs prediction for Christmas Day, with player props, injury news, key matchups and our score tip for the NBA Finals rematch."
-    },
-    {
-     "title": "Tottenham v Bournemouth: Preview, expected line-ups, stats and where to watch",
-     "url": "https://www.101greatgoals.com/match-previews/tottenham-v-bournemouth-preview-expected-line-ups-stats-and-where-to-watch/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-24T10:23:32+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Tottenham face Bournemouth in the Premier League on Boxing Day. Read our in-depth preview here."
-    },
-    {
-     "title": "Tottenham injury, suspension list and return dates vs. Bournemouth: Savio, Xavi Simons latest",
-     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/simons-savio-updates-spurs-injury-suspension-list-vs-bournemouth_611673.html",
-     "source": "Sports Mole",
-     "published": "2026-12-23T09:14:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Tottenham Hotspur will again be missing a host of first-team players for Saturday's Premier League clash with Bournemouth. Sports Mole rounds up Spurs' injury and suspension news."
     }
    ]
   },
