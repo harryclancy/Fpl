@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 18,
- "ran_at": "2026-12-27T02:38:45+00:00",
- "seconds": 113.8,
+ "ran_at": "2026-12-27T11:51:30+00:00",
+ "seconds": 145.4,
  "sources_attempted": 78,
- "sources_readable": 55,
- "candidates_discovered": 509,
- "substantive_items": 188,
- "duplicates_removed": 11,
- "deeply_analysed": 79,
- "deep_read_failed": 11,
- "corpus_size": 17674,
+ "sources_readable": 58,
+ "candidates_discovered": 549,
+ "substantive_items": 190,
+ "duplicates_removed": 8,
+ "deeply_analysed": 83,
+ "deep_read_failed": 7,
+ "corpus_size": 17670,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "55/78 sources returned 188 articles"
+    "58/78 sources returned 190 articles"
    ]
   },
   "blackout": {
@@ -37,12 +37,9 @@
   }
  },
  "failures": [
-  "Premier League Official Fantasy: HTTP 403 for https://www.premierleague.com/en/sitemap/global.xml",
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
-  "Fantasy Football Geek: HTTP 403 for https://www.fantasyfootballgeek.co.uk/post-sitemap1.xml",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
-  "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
   "Draft Fantasy: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
   "FPL Strat: nothing published in the last 10 days",
@@ -55,9 +52,9 @@
   "Brentford: HTTP 404 for https://www.brentfordfc.com/en/sitemap.xml",
   "Ipswich Town: feed at https://itfc.co.uk/rss.xml parsed to zero entries",
   "Liverpool: sitemap at https://www.liverpoolfc.com/sitemap.xml?page=1 listed no pages",
-  "Tottenham Hotspur: HTTP 401 for https://www.tottenhamhotspur.com/sitemap/news_3.xml",
+  "Tottenham Hotspur: nothing published in the last 10 days",
   "Opta Analyst: HTTP 403 for https://theanalyst.com/feed/",
-  "Premier Injuries: HTTP 403 for https://www.premierinjuries.com/post-sitemap.xml",
+  "Premier Injuries: nothing published in the last 10 days",
   "PhysioRoom: nothing published in the last 10 days",
   "CBS Sports Soccer: nothing published in the last 10 days"
  ],
@@ -531,7 +528,7 @@
    "club": "BHA",
    "evidence_count": 6,
    "source_count": 3,
-   "latest_evidence": "2026-12-26T18:30:00+00:00",
+   "latest_evidence": "2026-12-26T21:00:09+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -555,6 +552,15 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "Tottenham injury, suspension list and return dates vs. Brighton: Omar Marmoush chances, Savio latest",
+     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/marmoush-chances-savio-latest-tottenham-injury-suspension-list-vs-brighton_611852.html",
+     "source": "Sports Mole",
+     "published": "2026-12-26T21:00:09+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Tottenham Hotspur could get Omar Marmoush back for their next Premier League fixture against Brighton, but they are still missing several key players. Sports Mole rounds up Spurs' injury and suspension news."
+    },
     {
      "title": "Post-Brighton Press Conference",
      "url": "https://www.fulhamfc.com/news/2026/december/26/post-brighton-press-conference/",
@@ -599,15 +605,6 @@
      "matched_on": "BHA team news",
      "kind": "club team news",
      "excerpt": "Fulham head coach Alvaro Arbeloa provides an injury update on Emile Smith Rowe and Hugo Larsson ahead of the Boxing Day clash with Brighton & Hove Albion."
-    },
-    {
-     "title": "Fulham vs. Brighton & Hove Albion - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/fulham/relegation-battle/preview/fulham-vs-brighton-prediction-team-news-lineups_611716.html",
-     "source": "Sports Mole",
-     "published": "2026-12-24T11:42:40+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole previews Saturday's Premier League clash between Fulham and Brighton & Hove Albion, including predictions, team news and possible lineups."
     }
    ]
   },
@@ -1342,15 +1339,6 @@
    "researched": true,
    "items": [
     {
-     "title": "Who is the top scorer of 2026? Raphinha eases clear of stricken Harry Kane",
-     "url": "https://www.football365.com/news/top-scorers-2026-mbappe-haaland-kane",
-     "source": "Football365",
-     "published": "2026-12-26T22:35:59+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Harry Kane is miles clear as the leading scorer in 2026 among players from Europe’s top leagues, scoring his Bayern Munich goals at a daft rate."
-    },
-    {
      "title": "Man City predicted lineup vs. Newcastle: Enzo Maresca's comments raise questions over Erling Haaland's starting berth",
      "url": "https://www.sportsmole.co.uk/football/man-city/predicted-lineups/haaland-decision-how-man-city-could-line-up-against-newcastle_611730.html",
      "source": "Sports Mole",
@@ -1448,6 +1436,15 @@
      "matched_on": "haaland",
      "kind": "team news",
      "excerpt": "A look at Brentford 1-1 Man City The post FPL notes: Thiago risk v reward, 1,000 FPL points for Haaland appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "FF247 Site Team News GW14",
+     "url": "https://fantasyfootball247.co.uk/ff247-site-team-news-gw14-2/",
+     "source": "Fantasy Football 247",
+     "published": "2026-12-04T17:50:36+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "FF247 Site Team News GW14 Free Hit? Yes. Template? Not Quite Welcome to FF247 Site Team GW14. Well, GW13 wasn’t too bad in the end. We managed 59 points against an average of 43, giving us a respectable GW rank of 877k. After a couple of disappointing weeks we’ll certainly take that. Haaland did his […] The post FF247 Site Team News GW14 appeared first on Fantasy Football 247 - Premier League Tips"
     }
    ]
   },
@@ -1456,7 +1453,7 @@
    "club": "TOT",
    "evidence_count": 6,
    "source_count": 5,
-   "latest_evidence": "2026-12-26T18:18:12+00:00",
+   "latest_evidence": "2026-12-26T21:00:09+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1479,6 +1476,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Tottenham injury, suspension list and return dates vs. Brighton: Omar Marmoush chances, Savio latest",
+     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/marmoush-chances-savio-latest-tottenham-injury-suspension-list-vs-brighton_611852.html",
+     "source": "Sports Mole",
+     "published": "2026-12-26T21:00:09+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Tottenham Hotspur could get Omar Marmoush back for their next Premier League fixture against Brighton, but they are still missing several key players. Sports Mole rounds up Spurs' injury and suspension news."
+    },
     {
      "title": "Dr Tottenham not receiving visitors as Bournemouth winless run goes on while Spurs doubts remain",
      "url": "https://www.football365.com/news/dr-tottenham-bournemouth-winless-doubts-remain",
@@ -1523,24 +1529,15 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Sports Mole rounds up the latest Tottenham Hotspur and Bournemouth team news ahead of Saturday's Premier League clash."
-    },
-    {
-     "title": "Tottenham predicted lineup vs. Bournemouth: Roberto De Zerbi makes Jamie Williams-Barnett, Omar Marmoush calls",
-     "url": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/williams-barnett-marmoush-decisions-how-spurs-could-line-up-against-bournemouth_611723.html",
-     "source": "Sports Mole",
-     "published": "2026-12-24T22:29:19+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "With James Maddison leading Spurs on just four goals, Roberto De Zerbi faces big calls against Bournemouth. Here is how Tottenham could line up in this weekend's Premier League fixture."
     }
    ]
   },
   "Van Hecke": {
    "player": "Van Hecke",
    "club": "TOT",
-   "evidence_count": 7,
+   "evidence_count": 8,
    "source_count": 5,
-   "latest_evidence": "2026-12-18T17:07:39+01:00",
+   "latest_evidence": "2026-12-27T06:00:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1560,10 +1557,19 @@
     "team news",
     "transfer"
    ],
-   "strength": "good",
-   "priority": "normal",
+   "strength": "strong",
+   "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Rose on benching Evanilson + if he’ll start in Gameweek 18",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/27/fpl-notes-rose-on-benching-evanilson-if-hell-start-in-gameweek-18",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-27T06:00:00+00:00",
+     "matched_on": "van hecke",
+     "kind": "team news",
+     "excerpt": "Plus, Rayan 'OOP' again, a Bournemouth defender ban and DefCons for Jan Paul van Hecke The post FPL notes: Rose on benching Evanilson + if he’ll start in Gameweek 18 appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "FPL notes: McBurnie injury latest + why van Hecke missed out",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/15/fpl-notes-mcburnie-injury-latest-why-van-hecke-missed-out",
