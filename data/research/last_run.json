@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 18,
- "ran_at": "2026-12-28T02:53:15+00:00",
- "seconds": 130.1,
+ "ran_at": "2026-12-28T14:26:19+00:00",
+ "seconds": 146.5,
  "sources_attempted": 78,
  "sources_readable": 59,
- "candidates_discovered": 562,
- "substantive_items": 201,
- "duplicates_removed": 13,
- "deeply_analysed": 84,
- "deep_read_failed": 6,
- "corpus_size": 17635,
+ "candidates_discovered": 625,
+ "substantive_items": 272,
+ "duplicates_removed": 21,
+ "deeply_analysed": 78,
+ "deep_read_failed": 12,
+ "corpus_size": 17641,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "59/78 sources returned 201 articles"
+    "59/78 sources returned 272 articles"
    ]
   },
   "blackout": {
@@ -47,7 +47,7 @@
   "FPL Ranker: nothing published in the last 10 days",
   "FPL Rotation Planner: nothing published in the last 10 days",
   "FPL Stats: nothing published in the last 10 days",
-  "Fantasy Football Reports: nothing published in the last 10 days",
+  "Fantasy Football Reports: timed out after 12s for https://fantasyfootballreports.com/feed/",
   "Arsenal: nothing published in the last 10 days",
   "Brentford: HTTP 404 for https://www.brentfordfc.com/en/sitemap.xml",
   "Ipswich Town: feed at https://itfc.co.uk/rss.xml parsed to zero entries",
@@ -147,7 +147,7 @@
   "De Cuyper": {
    "player": "De Cuyper",
    "club": "BHA",
-   "evidence_count": 13,
+   "evidence_count": 12,
    "source_count": 7,
    "latest_evidence": "2026-12-26T17:00:00+00:00",
    "official_source_found": true,
@@ -211,15 +211,6 @@
      "excerpt": "The two south coast high fliers cancel each other out The post FPL notes: De Cuyper nears ban + why Tavernier was benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
-     "title": "FPL notes: Vuskovic + Mitoma injury updates, Barnes on pens",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/29/fpl-notes-vuskovic-mitoma-injury-updates-barnes-on-pens",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-29T23:45:00+00:00",
-     "matched_on": "de cuyper",
-     "kind": "team news",
-     "excerpt": "Maxim De Cuyper and Pascal Gross go close but Brighton lose again The post FPL notes: Vuskovic + Mitoma injury updates, Barnes on pens appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
      "title": "Brighton and Leeds double-up plus Chelsea star brought back in from the cold: The best FPL Free Hit XI for Gameweek 16",
      "url": "https://www.fourfourtwo.com/competition/brighton-and-leeds-double-up-plus-chelsea-star-brought-back-in-from-the-cold-the-best-fpl-free-hit-xi-for-gameweek-16",
      "source": "FourFourTwo FPL",
@@ -277,6 +268,15 @@
      "title": "Maxim de cuyper fpl 2026 27",
      "url": "https://onefpl.com/blog/maxim-de-cuyper-fpl-2026-27",
      "source": "OneFPL",
+     "published": "",
+     "matched_on": "de cuyper",
+     "kind": "general",
+     "excerpt": ""
+    },
+    {
+     "title": "Fpl gw16 captain picks erling haaland vs hull or maxim de cuyper",
+     "url": "https://fplcaptain.com/news/fpl-gw16-captain-picks-erling-haaland-vs-hull-or-maxim-de-cuyper",
+     "source": "FPL Captain",
      "published": "",
      "matched_on": "de cuyper",
      "kind": "general",
@@ -722,9 +722,9 @@
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 63,
+   "evidence_count": 65,
    "source_count": 16,
-   "latest_evidence": "2026-12-27T15:15:00+00:00",
+   "latest_evidence": "2026-12-28T11:21:49+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -749,6 +749,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Bruno on cusp of ban + Cunha injury",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/28/fpl-notes-bruno-on-cusp-of-ban-cunha-injury",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-28T09:10:00+00:00",
+     "matched_on": "gibbs white",
+     "kind": "team news",
+     "excerpt": "Plus, the ongoing Morgan Gibbs-White dilemma The post FPL notes: Bruno on cusp of ban + Cunha injury appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "TEAM NEWS: MURILLO RESTORED TO STARTING XI",
      "url": "https://www.nottinghamforest.co.uk/news/2026/december/27/team-news--murillo-restored-to-starting-xi/",
@@ -847,15 +856,6 @@
      "matched_on": "gibbs white",
      "kind": "team news",
      "excerpt": "All the team news and predictions ahead of the Premier League clash between Sunderland and Nottingham Forest."
-    },
-    {
-     "title": "With Jahmyr Gibbs sidelined, Isiah Pacheco listed as full participant",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-jahmyr-gibbs-sidelined-isiah-pacheco-listed-as-full-participant",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-12-09T16:35:26-05:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
-     "excerpt": ""
     }
    ]
   },
@@ -1003,8 +1003,8 @@
    "player": "Wirtz",
    "club": "LIV",
    "evidence_count": 30,
-   "source_count": 11,
-   "latest_evidence": "2026-12-27T00:40:00+00:00",
+   "source_count": 12,
+   "latest_evidence": "2026-12-28T12:36:52+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1111,13 +1111,13 @@
      "excerpt": "All the team news and predictions ahead of the Premier League clash between Liverpool and Sunderland."
     },
     {
-     "title": "FPL notes: Another Wirtz return + why Araujo was benched",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/11/29/fpl-notes-another-wirtz-return-why-araujo-was-benched",
-     "source": "Fantasy Football Scout",
-     "published": "2026-11-29T21:45:00+00:00",
+     "title": "Brajan Gruda keen on joining Liverpool, wants to play alongside Florian Wirtz",
+     "url": "https://thehardtackle.com/transfer-news/2026/12/28/brajan-gruda-keen-on-joining-liverpool-wants-to-play-alongside-florian-wirtz/",
+     "source": "The Hard Tackle",
+     "published": "2026-12-28T12:36:52+00:00",
      "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "Plus, Barry + Isak quiet, Dewsbury-Hall superb The post FPL notes: Another Wirtz return + why Araujo was benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+     "kind": "transfer",
+     "excerpt": "Brajan Gruda would be open to playing for Liverpool, especially with his German teammate Florian Wirtz, with any deal likely to be extremely complicated The post Brajan Gruda keen on joining Liverpool, wants to play alongside Florian Wirtz appeared first on TheHardTackle.com ."
     },
     {
      "title": "Why Dominik Szoboszlai is fighting for his Liverpool future",
@@ -1129,10 +1129,10 @@
      "excerpt": "There weren’t many bright things about last season for Liverpool, but the performances of Dominik Szoboszlai were one of them. The Hungarian was their Player of the Season, scoring 11 goals in all competitions, many of them stunners that highlighted the midfielder’s shooting ability from long range and set pieces. Only a few months on, Szoboszlai is now fighting to prove he belongs in Liverpool’s "
     },
     {
-     "title": "Bruno Fernandes partners Wirtz but still no Arsenal players in Prem XI of the season so far",
+     "title": "Wirtz drops out as veteran joins Bruno Fernandes in Prem XI of the season so far",
      "url": "https://www.football365.com/news/premier-league-team-of-the-season-so-far-2026-27",
      "source": "Football365",
-     "published": "2026-12-21T10:37:35+00:00",
+     "published": "2026-12-28T11:27:35+00:00",
      "matched_on": "wirtz",
      "kind": "general",
      "excerpt": "Bruno Fernandes makes the Premier League team of the season so far despite Man Utd’s relegation concerns, but there are no representatives from leaders Arsenal…"
@@ -1142,9 +1142,9 @@
   "Thiago": {
    "player": "Thiago",
    "club": "BRE",
-   "evidence_count": 26,
+   "evidence_count": 27,
    "source_count": 11,
-   "latest_evidence": "2026-12-27T17:00:00+00:00",
+   "latest_evidence": "2026-12-28T04:00:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1169,6 +1169,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Ipswich improve, Dango off early + Thiago blank",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/28/fpl-notes-ipswich-improve-dango-off-early-thiago-blanks",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-28T04:00:00+00:00",
+     "matched_on": "thiago",
+     "kind": "team news",
+     "excerpt": "FPL takeaways from Ipswich 0-0 Brentford The post FPL notes: Ipswich improve, Dango off early + Thiago blank appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Jackson + Isak out, Pedro + Thiago in? Ranking the best FPL forwards",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/26/jackson-isak-out-pedro-thiago-in-ranking-the-best-fpl-forwards",
@@ -1267,24 +1276,15 @@
      "matched_on": "thiago",
      "kind": "transfer",
      "excerpt": "Man Utd have made an enquiry to sign Brentford striker Igor Thiago ahead of the January transfer window, according to reports."
-    },
-    {
-     "title": "Real Madrid : why Jose Mourinho is making a mistake with Thiago Pitarch",
-     "url": "https://www.sportsmole.co.uk/football/real-madrid/transfer-talk/feature/why-jose-mourinho-is-making-a-mistake-with-thiago-pitarch_611427.html",
-     "source": "Sports Mole",
-     "published": "2026-12-18T06:29:04+00:00",
-     "matched_on": "thiago",
-     "kind": "transfer",
-     "excerpt": "Jose Mourinho does not want Thiago Pitarch to leave in January, even though the midfielder barely plays under him at Real Madrid."
     }
    ]
   },
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 91,
+   "evidence_count": 92,
    "source_count": 20,
-   "latest_evidence": "2026-12-26T23:05:05+01:00",
+   "latest_evidence": "2026-12-28T12:58:52+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1609,7 +1609,7 @@
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 42,
+   "evidence_count": 41,
    "source_count": 12,
    "latest_evidence": "2026-12-26T13:45:00+00:00",
    "official_source_found": true,
