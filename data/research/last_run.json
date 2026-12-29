@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 18,
- "ran_at": "2026-12-29T13:37:11+00:00",
- "seconds": 141.7,
+ "ran_at": "2026-12-29T22:43:57+00:00",
+ "seconds": 131.6,
  "sources_attempted": 78,
- "sources_readable": 58,
- "candidates_discovered": 664,
- "substantive_items": 298,
- "duplicates_removed": 19,
- "deeply_analysed": 74,
- "deep_read_failed": 16,
- "corpus_size": 17678,
+ "sources_readable": 56,
+ "candidates_discovered": 670,
+ "substantive_items": 322,
+ "duplicates_removed": 25,
+ "deeply_analysed": 77,
+ "deep_read_failed": 13,
+ "corpus_size": 17788,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "58/78 sources returned 298 articles"
+    "56/78 sources returned 322 articles"
    ]
   },
   "blackout": {
@@ -37,10 +37,12 @@
   }
  },
  "failures": [
+  "Premier League Official Fantasy: HTTP 403 for https://www.premierleague.com/en/sitemap/global.xml",
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
   "Fantasy Football 247: nothing published in the last 10 days",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
+  "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
   "Draft Fantasy: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
   "FPL Strat: nothing published in the last 10 days",
@@ -49,7 +51,7 @@
   "FPL Rotation Planner: nothing published in the last 10 days",
   "FPL Stats: nothing published in the last 10 days",
   "Fantasy Football Reports: nothing published in the last 10 days",
-  "Arsenal: HTTP 503 for https://www.arsenal.com/sitemaps/pages/sitemap.xml",
+  "Arsenal: nothing published in the last 10 days",
   "Brentford: HTTP 404 for https://www.brentfordfc.com/en/sitemap.xml",
   "Ipswich Town: feed at https://itfc.co.uk/rss.xml parsed to zero entries",
   "Liverpool: sitemap at https://www.liverpoolfc.com/sitemap.xml?page=1 listed no pages",
@@ -358,9 +360,9 @@
   "Muharemović": {
    "player": "Muharemović",
    "club": "LEE",
-   "evidence_count": 24,
-   "source_count": 3,
-   "latest_evidence": "2026-12-24T10:56:41+00:00",
+   "evidence_count": 25,
+   "source_count": 4,
+   "latest_evidence": "2026-12-29T16:53:41+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -422,6 +424,15 @@
      "excerpt": ""
     },
     {
+     "title": "Premier League Power Rankings: New signings Manzambi, Anderson, Muharemovic all flying",
+     "url": "https://www.football365.com/news/premier-league-power-rankings-2026-27-haaland",
+     "source": "Football365",
+     "published": "2026-12-29T16:53:41+00:00",
+     "matched_on": "muharemovic",
+     "kind": "general",
+     "excerpt": "Our Premier League Power Rankings feature several summer signings, including Johan Manzambi, Tarik Muharemovic and Elliot Anderson."
+    },
+    {
      "title": "The future of children is not written tarik muharemovic backs global campaign",
      "url": "https://www.leedsunited.com/en/news/the-future-of-children-is-not-written-tarik-muharemovic-backs-global-campaign",
      "source": "Leeds United",
@@ -478,15 +489,6 @@
     {
      "title": "Proud to see my leeds shirt tarik muharemovic joins us on the latest podcast",
      "url": "https://www.leedsunited.com/en/news/proud-to-see-my-leeds-shirt-tarik-muharemovic-joins-us-on-the-latest-podcast",
-     "source": "Leeds United",
-     "published": "",
-     "matched_on": "muharemovic",
-     "kind": "general",
-     "excerpt": ""
-    },
-    {
-     "title": "Muharemovic wins hisense player of the match with 34 of vote",
-     "url": "https://www.leedsunited.com/en/news/muharemovic-wins-hisense-player-of-the-match-with-34-of-vote",
      "source": "Leeds United",
      "published": "",
      "matched_on": "muharemovic",
@@ -582,7 +584,7 @@
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 46,
+   "evidence_count": 45,
    "source_count": 12,
    "latest_evidence": "2026-12-27T16:15:08+00:00",
    "official_source_found": true,
@@ -722,9 +724,9 @@
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 65,
+   "evidence_count": 64,
    "source_count": 15,
-   "latest_evidence": "2026-12-29T11:09:33+00:00",
+   "latest_evidence": "2026-12-29T14:12:08-05:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -749,6 +751,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "NFL Week 17 Injury Report: Updates on Bijan Robinson, Drake London, Davante Adams, and Jahmyr Gibbs",
+     "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs",
+     "source": "NBC Sports Rotoworld PL",
+     "published": "2026-12-29T14:12:08-05:00",
+     "matched_on": "gibbs",
+     "kind": "team news",
+     "excerpt": ""
+    },
     {
      "title": "FPL notes: Bruno on cusp of ban + Cunha injury",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/28/fpl-notes-bruno-on-cusp-of-ban-cunha-injury",
@@ -847,15 +858,6 @@
      "matched_on": "gibbs",
      "kind": "team news",
      "excerpt": ""
-    },
-    {
-     "title": "Sunderland vs Nottingham Forest prediction: Gibbs-White to hit heights at the Light",
-     "url": "https://www.football365.com/match-preview/sunderland-vs-nottingham-forest-prediction-gibbs-white-to-hit-heights-at-the-light",
-     "source": "Football365",
-     "published": "2026-12-11T20:43:50+00:00",
-     "matched_on": "gibbs white",
-     "kind": "team news",
-     "excerpt": "All the team news and predictions ahead of the Premier League clash between Sunderland and Nottingham Forest."
     }
    ]
   },
@@ -1002,7 +1004,7 @@
   "Wirtz": {
    "player": "Wirtz",
    "club": "LIV",
-   "evidence_count": 29,
+   "evidence_count": 27,
    "source_count": 12,
    "latest_evidence": "2026-12-28T12:36:52+00:00",
    "official_source_found": true,
@@ -1282,9 +1284,9 @@
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 90,
+   "evidence_count": 91,
    "source_count": 20,
-   "latest_evidence": "2026-12-29T13:30:08+01:00",
+   "latest_evidence": "2026-12-29T19:18:28+01:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1424,7 +1426,7 @@
    "club": "TOT",
    "evidence_count": 6,
    "source_count": 3,
-   "latest_evidence": "2026-12-28T20:08:20+00:00",
+   "latest_evidence": "2026-12-29T11:09:03+00:00",
    "official_source_found": true,
    "fpl_source_found": false,
    "team_news_found": true,
@@ -1448,6 +1450,15 @@
    "priority": "high",
    "researched": true,
    "items": [
+    {
+     "title": "Cody Gakpo to Tottenham chances rated as Spurs go all out for Liverpool ace",
+     "url": "https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid",
+     "source": "Football365",
+     "published": "2026-12-29T11:09:03+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "A report has backed Spurs to submit two new offers for the Dutchman, and a journalist has now weighed in on the situation"
+    },
     {
      "title": "Spurs transfer news: Roberto de Zerbi insists three sidelined Tottenham stars have a future at club despite January window noise",
      "url": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/de-zerbi-insists-spurs-sidelined-stars-have-a-future-despite-january-noise_611990.html",
@@ -1492,15 +1503,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "The head coach spoke to the media ahead of Tuesday's trip to Spurs."
-    },
-    {
-     "title": "San Antonio Spurs vs. Memphis Grizzlies: Player props, injury report and prediction | NBA",
-     "url": "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/preview/san-antonio-spurs-vs-memphis-grizzlies-player-props-injury-report-and-prediction--nba_611957.html",
-     "source": "Sports Mole",
-     "published": "2026-12-28T11:20:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Spurs vs. Grizzlies preview with player props, injury news and our prediction, with Victor Wembanyama a doubt for Wednesday's game in Memphis."
     }
    ]
   },
@@ -1509,7 +1511,7 @@
    "club": "TOT",
    "evidence_count": 7,
    "source_count": 5,
-   "latest_evidence": "2026-12-27T06:00:00+00:00",
+   "latest_evidence": "2026-12-29T17:22:22+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1570,6 +1572,15 @@
      "excerpt": "Fixtures Hull City Vs. Tottenham Hotspur - Mon, Dec 14 2026, 20:00 On the 24th anniversary on when we played our final fixture at Boothferry Park, we host Tottenham Hotspur at the MKM Stadium in the Premier League on Monday night! Take a look at the opposition and hear the latest from the training ground in our match preview! The Opposition: Spurs occupied 10 th position in the league standings ah"
     },
     {
+     "title": "Premier League signings of the season: Aston Villa and Leeds with two players each",
+     "url": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
+     "source": "Football365",
+     "published": "2026-12-29T17:22:22+00:00",
+     "matched_on": "van hecke",
+     "kind": "general",
+     "excerpt": "Jan Paul van Hecke is among the top 10 Premier League signings of the season, with two Liverpool players in ahead of Elliot Anderson."
+    },
+    {
      "title": "Van Hecke and Tonali ready for return against Liverpool, says Spurs coach De Zerbi",
      "url": "https://www.soccerway.com/news/van-hecke-and-tonali-ready-for-return-against-liverpool-says-spurs-coach-de-zerbi/WdlXZCy8/",
      "source": "Soccerway",
@@ -1586,24 +1597,15 @@
      "matched_on": "van hecke",
      "kind": "general",
      "excerpt": "Gameweek 15 hands us a handful of fixtures that are hard to ignore, and this squad is built to attack every one of them. A lot of FPL managers own Leeds United , Bournemouth and Chelsea assets, but with Liverpool, Arsenal and Manchester City all to visit away, this is a good week to differentiate from the template. Here is the team put together to squeeze out as many points as possible in one roun"
-    },
-    {
-     "title": "Premier League signings of the season: Van Hecke one of seven centre-backs in top 10",
-     "url": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
-     "source": "Football365",
-     "published": "2026-12-01T16:24:22+00:00",
-     "matched_on": "van hecke",
-     "kind": "general",
-     "excerpt": "Jan Paul van Hecke is among the top 10 Premier League signings of the season, with two Liverpool players in ahead of Elliot Anderson."
     }
    ]
   },
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 42,
+   "evidence_count": 45,
    "source_count": 13,
-   "latest_evidence": "2026-12-29T07:00:00+00:00",
+   "latest_evidence": "2026-12-29T19:15:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1628,6 +1630,24 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Tues team news: Donnarumma + Barry benched",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/29/tues-team-news-donnarumma-barry-benched",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-29T19:15:00+00:00",
+     "matched_on": "barry",
+     "kind": "team news",
+     "excerpt": "Three Premier League matches get FPL Gameweek 18 underway The post Tues team news: Donnarumma + Barry benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Everton Make Five Changes For Visit Of City",
+     "url": "https://www.evertonfc.com/news/2026/december/29/everton-make-five-changes-for-visit-of-city/",
+     "source": "Everton",
+     "published": "2026-12-29T19:00:00+00:00",
+     "matched_on": "barry",
+     "kind": "team news",
+     "excerpt": "David Moyes makes five changes to his starting line-up for Everton's clash against Manchester City at Hill Dickinson Stadium (8.15pm GMT). Charly Alcaraz is handed his first Premier League start of the season and looks set to play on the right wing in place of Tyler Dibling, while Brennan Johnson takes the striker role ahead of Thierno Barry. With on-loan Jack Grealish ineligible to face his paren"
+    },
     {
      "title": "Moyes Names Two Changes For Boxing Day Clash",
      "url": "https://www.evertonfc.com/news/2026/december/26/moyes-names-two-changes-for-boxing-day-clash/",
@@ -1717,24 +1737,6 @@
      "matched_on": "barry",
      "kind": "team news",
      "excerpt": "Everton were left frustrated after twice letting a lead slip in a 2-2 draw with Fulham at Hill Dickinson Stadium. Thierno Barry's close-range effort – his 11th goal of the season – put the Blues in front, before Hugo Larsson levelled almost immediately for the Cottagers. But the hosts dominated proceedings for much of the game and got their reward midway through the second half when Kiernan Dewsbu"
-    },
-    {
-     "title": "Two Changes As Everton Starting XI For Fulham Confirmed",
-     "url": "https://www.evertonfc.com/news/2026/december/06/two-changes-as-everton-starting-xi-for-fulham-confirmed/",
-     "source": "Everton",
-     "published": "2026-12-06T12:45:00+00:00",
-     "matched_on": "barry",
-     "kind": "team news",
-     "excerpt": "Tyler Dibling and Michael Keane start for Everton against Fulham as boss David Moyes makes two changes from the side that started at Aston Villa. The Blues host the Cottagers at Hill Dickinson Stadium on Sunday (2pm GMT kick-off), with Ainsley Maitland-Niles and Jake O'Brien dropping to the bench, and Merlin Röhl shifted to right-back. Jordan Pickford continues in goal, shielded by a back four of "
-    },
-    {
-     "title": "Moyes: Lack Of Quality Cost Us Villa Victory",
-     "url": "https://www.evertonfc.com/news/2026/december/02/moyes--lack-of-quality-cost-us-villa-victory/",
-     "source": "Everton",
-     "published": "2026-12-02T23:11:02+00:00",
-     "matched_on": "barry",
-     "kind": "team news",
-     "excerpt": "David Moyes felt a lack of quality at both ends of the pitch cost Everton a victory they were on course to seal before falling to a 2-1 defeat at Aston Villa. The Blues looked good value for all three points in the West Midlands courtesy of Jake O'Brien's seventh-minute header following a James Garner corner. But wasted chances to extend their advantage – which included Thierno Barry nodding Jack "
     }
    ]
   },
