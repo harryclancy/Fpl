@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 19,
- "ran_at": "2026-12-30T12:54:18+00:00",
- "seconds": 121.2,
+ "ran_at": "2026-12-30T22:47:40+00:00",
+ "seconds": 131.4,
  "sources_attempted": 78,
- "sources_readable": 57,
- "candidates_discovered": 595,
- "substantive_items": 240,
- "duplicates_removed": 14,
- "deeply_analysed": 84,
- "deep_read_failed": 6,
- "corpus_size": 17896,
+ "sources_readable": 54,
+ "candidates_discovered": 630,
+ "substantive_items": 301,
+ "duplicates_removed": 19,
+ "deeply_analysed": 80,
+ "deep_read_failed": 10,
+ "corpus_size": 18034,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "57/78 sources returned 240 articles"
+    "54/78 sources returned 301 articles"
    ]
   },
   "blackout": {
@@ -37,11 +37,14 @@
   }
  },
  "failures": [
+  "Premier League Official Fantasy: HTTP 403 for https://www.premierleague.com/en/sitemap/global.xml",
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
   "Fantasy Football 247: nothing published in the last 10 days",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "FPL Captain: nothing published in the last 10 days",
+  "Chase Your Sport — Fantasy: ConnectionError for https://www.chaseyoursport.com/sitemap.xml",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
+  "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
   "Draft Fantasy: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
   "FPL Strat: nothing published in the last 10 days",
@@ -148,9 +151,9 @@
   "De Cuyper": {
    "player": "De Cuyper",
    "club": "BHA",
-   "evidence_count": 12,
+   "evidence_count": 13,
    "source_count": 7,
-   "latest_evidence": "2026-12-26T17:00:00+00:00",
+   "latest_evidence": "2026-12-30T17:00:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -212,6 +215,15 @@
      "excerpt": "The two south coast high fliers cancel each other out The post FPL notes: De Cuyper nears ban + why Tavernier was benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
+     "title": "De Cuyper on Spurs and set-piece importance",
+     "url": "https://www.brightonandhovealbion.com/media-article/de-cuyper-on-spurs-and-set-piece-importance-december-2026",
+     "source": "Brighton & Hove Albion",
+     "published": "2026-12-30T17:00:00+00:00",
+     "matched_on": "de cuyper",
+     "kind": "general",
+     "excerpt": "Maxim De Cuyper was pleased with a point at Spurs to round off the year."
+    },
+    {
      "title": "Brighton and Leeds double-up plus Chelsea star brought back in from the cold: The best FPL Free Hit XI for Gameweek 16",
      "url": "https://www.fourfourtwo.com/competition/brighton-and-leeds-double-up-plus-chelsea-star-brought-back-in-from-the-cold-the-best-fpl-free-hit-xi-for-gameweek-16",
      "source": "FourFourTwo FPL",
@@ -269,15 +281,6 @@
      "title": "Maxim de cuyper fpl 2026 27",
      "url": "https://onefpl.com/blog/maxim-de-cuyper-fpl-2026-27",
      "source": "OneFPL",
-     "published": "",
-     "matched_on": "de cuyper",
-     "kind": "general",
-     "excerpt": ""
-    },
-    {
-     "title": "Fpl gw16 captain picks erling haaland vs hull or maxim de cuyper",
-     "url": "https://fplcaptain.com/news/fpl-gw16-captain-picks-erling-haaland-vs-hull-or-maxim-de-cuyper",
-     "source": "FPL Captain",
      "published": "",
      "matched_on": "de cuyper",
      "kind": "general",
@@ -724,9 +727,9 @@
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 63,
+   "evidence_count": 65,
    "source_count": 15,
-   "latest_evidence": "2026-12-30T12:30:00+00:00",
+   "latest_evidence": "2026-12-30T21:25:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -751,6 +754,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "TEAM NEWS | GLASNER MAKES THREE CHANGES AT ST. JAMES' PARK",
+     "url": "https://www.nottinghamforest.co.uk/news/2026/december/30/team-news---glasner-makes-three-changes-at-st--james--park/",
+     "source": "Nottingham Forest",
+     "published": "2026-12-30T18:15:00+00:00",
+     "matched_on": "gibbs white",
+     "kind": "team news",
+     "excerpt": "Final Forest side of the year announced Three changes from Man Utd clash Neco, McAtee & Milenković start Nottingham Forest’s final XI of the year is in and it shows three changes for the Reds’ Premier League clash with Newcastle United. Neco Williams, James McAtee and Nikola Milenković all come into the side, with McAtee making his first start in just over a month following a hamstring injury. Jai"
+    },
     {
      "title": "NFL Week 17 Injury Report: Updates on Bijan Robinson, Drake London, Davante Adams, and Jahmyr Gibbs",
      "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs",
@@ -849,24 +861,15 @@
      "matched_on": "gibbs",
      "kind": "team news",
      "excerpt": ""
-    },
-    {
-     "title": "NFL Injury Report Friday Updates: Gibbs Trending Up, Judkins Ruled Out",
-     "url": "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-week-14-151163",
-     "source": "RotoWire Soccer",
-     "published": "2026-12-12T00:15:00+00:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
-     "excerpt": ""
     }
    ]
   },
   "Tavernier": {
    "player": "Tavernier",
    "club": "BOU",
-   "evidence_count": 13,
+   "evidence_count": 15,
    "source_count": 5,
-   "latest_evidence": "2026-12-26T13:45:00+00:00",
+   "latest_evidence": "2026-12-30T18:45:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -891,6 +894,24 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Weds team news: Calafiori, Pedro + Tavernier benched, Wirtz starts",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/30/weds-team-news-calafiori-tavernier-benched-wirtz-starts",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-30T18:45:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "The team news from Wednesday's seven Premier League team news The post Weds team news: Calafiori, Pedro + Tavernier benched, Wirtz starts appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Team news: Soler set for first Premier League start",
+     "url": "https://www.afcb.co.uk/news/2026/december/30/team-news--soler-set-for-first-premier-league-start/",
+     "source": "AFC Bournemouth",
+     "published": "2026-12-30T18:15:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "Julio Soler will make his first Premier League start for AFC Bournemouth against Crystal Palace at Selhurst Park tonight (7.30pm kick off). Soler comes in for Adrien Truffert who serves a one-match suspension after picking up his fifth booking of the season against Tottenham Hotspur on Boxing Day. The 21-year-old Argentina international has made eight substitute appearances in the top flight since"
+    },
     {
      "title": "Team news: Kluivert to make 100th Premier League appearance",
      "url": "https://www.afcb.co.uk/news/2026/december/26/team-news--two-milestones-for-cherries--players-/",
@@ -980,33 +1001,15 @@
      "matched_on": "tavernier",
      "kind": "team news",
      "excerpt": "Alex Scott is set to make his 100th appearance for AFC Bournemouth in today’s Premier League encounter with Hull City at Vitality Stadium (3pm kick-off). Scott has shaken off a dead leg and keeps his place in the Cherries starting line-up as they lock horns with the Tigers for the first time since 2021/22 in the Championship. The Guernsey-born midfielder has been a cornerstone of the Cherries’ suc"
-    },
-    {
-     "title": "FPL notes: De Cuyper nears ban + why Tavernier was benched",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-de-cuyper-nears-ban-why-tavernier-was-benched",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-03T01:55:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "The two south coast high fliers cancel each other out The post FPL notes: De Cuyper nears ban + why Tavernier was benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Weds team news: Isak + Vuskovic start, Konsa, Calafiori + Tavernier benched",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/02/weds-team-news-isak-vuskovic-start-konsa-calafiori-tavernier-benched",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-02T19:20:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "Eight Premier League matches take place tonight The post Weds team news: Isak + Vuskovic start, Konsa, Calafiori + Tavernier benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
   "Wirtz": {
    "player": "Wirtz",
    "club": "LIV",
-   "evidence_count": 29,
+   "evidence_count": 30,
    "source_count": 14,
-   "latest_evidence": "2026-12-30T13:21:19+01:00",
+   "latest_evidence": "2026-12-30T18:45:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1031,6 +1034,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Weds team news: Calafiori, Pedro + Tavernier benched, Wirtz starts",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/30/weds-team-news-calafiori-tavernier-benched-wirtz-starts",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-30T18:45:00+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "The team news from Wednesday's seven Premier League team news The post Weds team news: Calafiori, Pedro + Tavernier benched, Wirtz starts appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "FPL notes: Wirtz, Gakpo + Barcola updates, more Isak woe",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/27/fpl-notes-wirtz-gakpo-barcola-updates-more-isak-woe",
@@ -1129,24 +1141,15 @@
      "matched_on": "wirtz",
      "kind": "general",
      "excerpt": "Liverpool’s expensive striker has failed to score in his last seven Premier League games."
-    },
-    {
-     "title": "Wirtz highlights his and Isak's 'good connection' as calls grow for Swede to be dropped",
-     "url": "https://www.flashscore.com/news/wirtz-highlights-his-and-isak-s-good-connection-as-calls-grow-for-swede-to-be-dropped/4EQdJKi2/",
-     "source": "Flashscore",
-     "published": "2026-12-30T13:21:19+01:00",
-     "matched_on": "wirtz",
-     "kind": "general",
-     "excerpt": ""
     }
    ]
   },
   "Thiago": {
    "player": "Thiago",
    "club": "BRE",
-   "evidence_count": 27,
-   "source_count": 11,
-   "latest_evidence": "2026-12-29T01:15:00+00:00",
+   "evidence_count": 28,
+   "source_count": 12,
+   "latest_evidence": "2026-12-30T22:40:54+01:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1284,9 +1287,9 @@
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 91,
+   "evidence_count": 89,
    "source_count": 20,
-   "latest_evidence": "2026-12-30T11:20:07+01:00",
+   "latest_evidence": "2026-12-30T14:45:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1311,6 +1314,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: More Haaland ‘rest’ talk + why Moyes benched Barry",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/30/fpl-notes-more-haaland-rest-talk-why-moyes-benched-barry",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-30T14:45:00+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Plus, what Enzo Maresca said about Man City's goalkeeper situation The post FPL notes: More Haaland ‘rest’ talk + why Moyes benched Barry appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Man City predicted lineup vs. Newcastle: Enzo Maresca's comments raise questions over Erling Haaland's starting berth",
      "url": "https://www.sportsmole.co.uk/football/man-city/predicted-lineups/haaland-decision-how-man-city-could-line-up-against-newcastle_611730.html",
@@ -1409,15 +1421,6 @@
      "matched_on": "haaland",
      "kind": "team news",
      "excerpt": "A look at Brentford 1-1 Man City The post FPL notes: Thiago risk v reward, 1,000 FPL points for Haaland appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "FF247 Site Team News GW14",
-     "url": "https://fantasyfootball247.co.uk/ff247-site-team-news-gw14-2/",
-     "source": "Fantasy Football 247",
-     "published": "2026-12-04T17:50:36+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "FF247 Site Team News GW14 Free Hit? Yes. Template? Not Quite Welcome to FF247 Site Team GW14. Well, GW13 wasn’t too bad in the end. We managed 59 points against an average of 43, giving us a respectable GW rank of 877k. After a couple of disappointing weeks we’ll certainly take that. Haaland did his […] The post FF247 Site Team News GW14 appeared first on Fantasy Football 247 - Premier League Tips"
     }
    ]
   },
@@ -1425,8 +1428,8 @@
    "player": "Dubravka",
    "club": "TOT",
    "evidence_count": 6,
-   "source_count": 3,
-   "latest_evidence": "2026-12-29T21:28:04+00:00",
+   "source_count": 4,
+   "latest_evidence": "2026-12-30T08:59:11+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1449,6 +1452,15 @@
    "priority": "high",
    "researched": true,
    "items": [
+    {
+     "title": "Charlotte Hornets vs. San Antonio Spurs: Player props, injury report and prediction | NBA",
+     "url": "https://www.sportsmole.co.uk/basketball/charlotte-hornets/preview/charlotte-hornets-vs-san-antonio-spurs-player-props-injury-report-and-prediction--nba_612076.html",
+     "source": "Sports Mole",
+     "published": "2026-12-30T08:59:11+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Hornets vs Spurs prediction, player props and injury report as Wembanyama's side visit in-form Charlotte on Thursday."
+    },
     {
      "title": "Tottenham 1-1 Brighton: Marmoush ends goal drought as Spurs squander chances",
      "url": "https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals/",
@@ -1493,15 +1505,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "All the team news and predictions ahead of the Premier League clash between Tottenham and Brighton."
-    },
-    {
-     "title": "Cody Gakpo to Tottenham chances rated as Spurs go all out for Liverpool ace",
-     "url": "https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid",
-     "source": "Football365",
-     "published": "2026-12-29T11:09:03+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "A report has backed Spurs to submit two new offers for the Dutchman, and a journalist has now weighed in on the situation"
     }
    ]
   },
@@ -1602,9 +1605,9 @@
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 44,
+   "evidence_count": 45,
    "source_count": 13,
-   "latest_evidence": "2026-12-29T19:15:00+00:00",
+   "latest_evidence": "2026-12-30T15:30:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1629,6 +1632,24 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Everton predicted lineup vs. Leeds: Jack Grealish, Thierno Barry decisions to be made",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/relegation-battle/predicted-lineups/grealish-barry-decisions-how-everton-could-line-up-vs-leeds_612105.html",
+     "source": "Sports Mole",
+     "published": "2026-12-30T15:30:00+00:00",
+     "matched_on": "barry",
+     "kind": "team news",
+     "excerpt": "Sports Mole looks at how Everton could line up in Friday's Premier League clash with Leeds United."
+    },
+    {
+     "title": "FPL notes: More Haaland ‘rest’ talk + why Moyes benched Barry",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/30/fpl-notes-more-haaland-rest-talk-why-moyes-benched-barry",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-30T14:45:00+00:00",
+     "matched_on": "barry",
+     "kind": "team news",
+     "excerpt": "Plus, what Enzo Maresca said about Man City's goalkeeper situation The post FPL notes: More Haaland ‘rest’ talk + why Moyes benched Barry appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Tues team news: Donnarumma + Barry benched",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/29/tues-team-news-donnarumma-barry-benched",
@@ -1718,24 +1739,6 @@
      "matched_on": "barry",
      "kind": "team news",
      "excerpt": "Plus, another Muniz return The post FPL notes: King injury, KDH haul + Moyes on Barry’s fitness appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Moyes: We Deserved More From Fulham Draw",
-     "url": "https://www.evertonfc.com/news/2026/december/06/moyes--verdict-on-fulham-point/",
-     "source": "Everton",
-     "published": "2026-12-06T16:54:37+00:00",
-     "matched_on": "barry",
-     "kind": "team news",
-     "excerpt": "David Moyes spoke to evertontv after the Blues' 2-2 draw with Fulham at Hill Dickinson Stadium. Thierno Barry put the Toffees ahead before Hugo Larsson levelled almost immediately for the visitors. Kiernan Dewsbury-Hall's close-range strike then looked to have win it, only for substitute Kenny Tete to level with a header late on. Watch Moyes' full interview to hear the Blues boss discuss his side'"
-    },
-    {
-     "title": "Everton Twice Pegged Back In Fulham Draw",
-     "url": "https://www.evertonfc.com/news/2026/december/06/everton-fulham-report/",
-     "source": "Everton",
-     "published": "2026-12-06T15:54:00+00:00",
-     "matched_on": "barry",
-     "kind": "team news",
-     "excerpt": "Everton were left frustrated after twice letting a lead slip in a 2-2 draw with Fulham at Hill Dickinson Stadium. Thierno Barry's close-range effort – his 11th goal of the season – put the Blues in front, before Hugo Larsson levelled almost immediately for the Cottagers. But the hosts dominated proceedings for much of the game and got their reward midway through the second half when Kiernan Dewsbu"
     }
    ]
   },
