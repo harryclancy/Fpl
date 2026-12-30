@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
- "gameweek": 18,
- "ran_at": "2026-12-29T22:43:57+00:00",
- "seconds": 131.6,
+ "gameweek": 19,
+ "ran_at": "2026-12-30T03:33:18+00:00",
+ "seconds": 124.0,
  "sources_attempted": 78,
- "sources_readable": 56,
- "candidates_discovered": 670,
- "substantive_items": 322,
- "duplicates_removed": 25,
- "deeply_analysed": 77,
- "deep_read_failed": 13,
- "corpus_size": 17788,
+ "sources_readable": 57,
+ "candidates_discovered": 516,
+ "substantive_items": 165,
+ "duplicates_removed": 12,
+ "deeply_analysed": 85,
+ "deep_read_failed": 5,
+ "corpus_size": 17822,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "56/78 sources returned 322 articles"
+    "57/78 sources returned 165 articles"
    ]
   },
   "blackout": {
@@ -37,12 +37,11 @@
   }
  },
  "failures": [
-  "Premier League Official Fantasy: HTTP 403 for https://www.premierleague.com/en/sitemap/global.xml",
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
   "Fantasy Football 247: nothing published in the last 10 days",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
+  "FPL Captain: nothing published in the last 10 days",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
-  "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
   "Draft Fantasy: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
   "FPL Strat: nothing published in the last 10 days",
@@ -501,10 +500,10 @@
    "player": "Groß",
    "club": "BHA",
    "evidence_count": 6,
-   "source_count": 2,
-   "latest_evidence": "2026-12-28T19:30:00+00:00",
-   "official_source_found": true,
-   "fpl_source_found": false,
+   "source_count": 3,
+   "latest_evidence": "2026-12-29T21:28:04+00:00",
+   "official_source_found": false,
+   "fpl_source_found": true,
    "team_news_found": true,
    "starting_status_assessed": true,
    "injury_status_assessed": true,
@@ -516,6 +515,7 @@
     "injury",
     "match report",
     "press conference",
+    "set pieces",
     "statistics",
     "tactics",
     "team news",
@@ -525,6 +525,33 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "Tottenham 1-1 Brighton: Marmoush ends goal drought as Spurs squander chances",
+     "url": "https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-12-29T21:28:04+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Catch up with all the action from Tottenham vs Brighton in the Premier League."
+    },
+    {
+     "title": "Tottenham v Brighton: Confirmed team news and line-ups",
+     "url": "https://www.101greatgoals.com/football/premier-league/tottenham-v-brighton-confirmed-team-news-stream-line-ups/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-12-29T18:19:45+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Tottenham host Brighton in the Premier League tonight. Get all the team news here..."
+    },
+    {
+     "title": "Tottenham vs Brighton prediction: Roberto De Zerbi to lose against his former side",
+     "url": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
+     "source": "Football365",
+     "published": "2026-12-29T13:39:05+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Tottenham and Brighton."
+    },
     {
      "title": "Tottenham vs. Brighton injury, suspension list, predicted XIs",
      "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/team-news/tottenham-vs-brighton-injury-suspension-list-predicted-xis_611905.html",
@@ -551,33 +578,6 @@
      "matched_on": "BHA team news",
      "kind": "club team news",
      "excerpt": "Sports Mole looks at how Tottenham Hotspur could line up against Brighton & Hove Albion on Tuesday."
-    },
-    {
-     "title": "Tottenham Hotspur vs Brighton & Hove Albion - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html",
-     "source": "Sports Mole",
-     "published": "2026-12-27T16:24:31+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole previews Tuesday's Premier League clash between Tottenham Hotspur and Brighton & Hove Albion, including predictions, team news and possible lineups."
-    },
-    {
-     "title": "Tottenham injury, suspension list and return dates vs. Brighton: Omar Marmoush chances, Savio latest",
-     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/marmoush-chances-savio-latest-tottenham-injury-suspension-list-vs-brighton_611852.html",
-     "source": "Sports Mole",
-     "published": "2026-12-26T21:00:09+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Tottenham Hotspur could get Omar Marmoush back for their next Premier League fixture against Brighton, but they are still missing several key players. Sports Mole rounds up Spurs' injury and suspension news."
-    },
-    {
-     "title": "Post-Brighton Press Conference",
-     "url": "https://www.fulhamfc.com/news/2026/december/26/post-brighton-press-conference/",
-     "source": "Fulham",
-     "published": "2026-12-26T18:30:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Álvaro Arbeloa expressed his disappointment in his side's performance on Boxing Day. Fulham fell to a 4-0 defeat against Brighton & Hove Albion at Craven Cottage, including two goals early on in each half as the visitors pulled away. \"Our performance is difficult to accept. The way we have played is difficult for me. I have to take my responsibility for that performance. We didn't play in our way "
     }
    ]
   },
@@ -724,7 +724,7 @@
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 64,
+   "evidence_count": 61,
    "source_count": 15,
    "latest_evidence": "2026-12-29T14:12:08-05:00",
    "official_source_found": true,
@@ -1286,7 +1286,7 @@
    "club": "MCI",
    "evidence_count": 91,
    "source_count": 20,
-   "latest_evidence": "2026-12-29T19:18:28+01:00",
+   "latest_evidence": "2026-12-29T23:07:39+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1426,9 +1426,9 @@
    "club": "TOT",
    "evidence_count": 6,
    "source_count": 3,
-   "latest_evidence": "2026-12-29T11:09:03+00:00",
+   "latest_evidence": "2026-12-29T21:28:04+00:00",
    "official_source_found": true,
-   "fpl_source_found": false,
+   "fpl_source_found": true,
    "team_news_found": true,
    "starting_status_assessed": true,
    "injury_status_assessed": true,
@@ -1437,10 +1437,9 @@
    "fixtures_assessed": true,
    "dimensions_covered": [
     "fixtures",
-    "fpl advice",
     "injury",
     "match report",
-    "press conference",
+    "set pieces",
     "statistics",
     "tactics",
     "team news",
@@ -1451,6 +1450,51 @@
    "researched": true,
    "items": [
     {
+     "title": "Tottenham 1-1 Brighton: Marmoush ends goal drought as Spurs squander chances",
+     "url": "https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-12-29T21:28:04+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Catch up with all the action from Tottenham vs Brighton in the Premier League."
+    },
+    {
+     "title": "Spurs 1 Albion 1: Kostoulas scores his tenth of the season",
+     "url": "https://www.brightonandhovealbion.com/media-article/spurs-1-albion-1-premier-league-match-report-december-2026",
+     "source": "Brighton & Hove Albion",
+     "published": "2026-12-29T21:20:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "A battling point to end the year for Fabian Hurzeler's side."
+    },
+    {
+     "title": "Tottenham v Brighton: Confirmed team news and line-ups",
+     "url": "https://www.101greatgoals.com/football/premier-league/tottenham-v-brighton-confirmed-team-news-stream-line-ups/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2026-12-29T18:19:45+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Tottenham host Brighton in the Premier League tonight. Get all the team news here..."
+    },
+    {
+     "title": "Team news: One change against Spurs",
+     "url": "https://www.brightonandhovealbion.com/media-article/team-news-one-change-against-spurs-december-2026",
+     "source": "Brighton & Hove Albion",
+     "published": "2026-12-29T18:15:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Jaouen Hadjam comes in for Olivier Boscagli"
+    },
+    {
+     "title": "Tottenham vs Brighton prediction: Roberto De Zerbi to lose against his former side",
+     "url": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
+     "source": "Football365",
+     "published": "2026-12-29T13:39:05+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Tottenham and Brighton."
+    },
+    {
      "title": "Cody Gakpo to Tottenham chances rated as Spurs go all out for Liverpool ace",
      "url": "https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid",
      "source": "Football365",
@@ -1458,51 +1502,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "A report has backed Spurs to submit two new offers for the Dutchman, and a journalist has now weighed in on the situation"
-    },
-    {
-     "title": "Spurs transfer news: Roberto de Zerbi insists three sidelined Tottenham stars have a future at club despite January window noise",
-     "url": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/de-zerbi-insists-spurs-sidelined-stars-have-a-future-despite-january-noise_611990.html",
-     "source": "Sports Mole",
-     "published": "2026-12-28T20:08:20+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Why keeping everyone happy could prove Roberto De Zerbi’s toughest January balancing act at Tottenham."
-    },
-    {
-     "title": "De Zerbi reveals decision on selling £35m Spurs star to Man Utd as three other January transfers ruled out",
-     "url": "https://www.football365.com/news/man-utd-move-spurs-star-blocked-de-zerbi-three-other-january-transfers-ruled-out",
-     "source": "Football365",
-     "published": "2026-12-28T19:37:58+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Roberto De Zerbi spoke out on the possibility of Conor Gallagher joining Man Utd from Tottenham in January."
-    },
-    {
-     "title": "Tottenham vs. Brighton injury, suspension list, predicted XIs",
-     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/team-news/tottenham-vs-brighton-injury-suspension-list-predicted-xis_611905.html",
-     "source": "Sports Mole",
-     "published": "2026-12-28T19:30:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole rounds up the latest Tottenham Hotspur and Brighton & Hove Albion team news ahead of Tuesday's Premier League clash."
-    },
-    {
-     "title": "Roberto De Zerbi reveals Omar Marmoush selection decision ahead of Tottenham's Premier League clash vs Brighton",
-     "url": "https://www.sportsmole.co.uk/football/spurs/news/de-zerbi-reveals-marmoush-selection-decision-ahead-of-brighton-clash_611980.html",
-     "source": "Sports Mole",
-     "published": "2026-12-28T18:11:01+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Roberto De Zerbi confirms Omar Marmoush will be the squad for Tottenham Hotspur's Premier League clash against Brighton & Hove Albion."
-    },
-    {
-     "title": "Every word from Fabian Hurzeler's pre-Spurs press conference",
-     "url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-spurs-press-conference",
-     "source": "Brighton & Hove Albion",
-     "published": "2026-12-28T13:00:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "The head coach spoke to the media ahead of Tuesday's trip to Spurs."
     }
    ]
   },
@@ -1603,7 +1602,7 @@
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 45,
+   "evidence_count": 44,
    "source_count": 13,
    "latest_evidence": "2026-12-29T19:15:00+00:00",
    "official_source_found": true,
@@ -1743,7 +1742,7 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 17,
+   "evidence_count": 16,
    "source_count": 4,
    "latest_evidence": "2026-12-27T18:40:00+00:00",
    "official_source_found": false,

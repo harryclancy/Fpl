@@ -1,8 +1,8 @@
 {
  "note": "Homepage prose, composed from data/research/corpus.json. Every claim is a sentence quoted from a retrieved article and attributed to its outlet; `evidence_used` holds the URLs behind each write-up. No language model and no paid API is involved — see analysis/writeup.py.",
- "generated": "2026-12-29T22:43:57+00:00",
- "gameweek": 18,
- "corpus_size": 17788,
+ "generated": "2026-12-30T03:33:18+00:00",
+ "gameweek": 19,
+ "corpus_size": 17822,
  "players": {
   "Raya": {
    "player": "Raya",
@@ -389,7 +389,7 @@
    "player": "Groß",
    "club": "BHA",
    "status": "6 article(s) reference Groß, but none carries a sentence specifically about him — they are club-level pieces where his name appears in passing. Treat the assessment below as club context, not as reporting on him.",
-   "why_here": "Groß is in the starting eleven this week at £6.4m as a MID. The selection rests on 6 retrieved item(s) from 2 source(s).",
+   "why_here": "Groß is in the starting eleven this week at £6.4m as a MID. The selection rests on 6 retrieved item(s) from 3 source(s).",
    "case_for": "",
    "case_against": "",
    "expected_minutes": "No retrieved article addresses his selection or fitness. Minutes are unassessed rather than secure — the difference matters, and the old system used to report the second when it meant the first.",
@@ -398,15 +398,16 @@
    "confidence": "low",
    "evidence_count": 6,
    "evidence_used": [
+    "https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals/",
+    "https://www.101greatgoals.com/football/premier-league/tottenham-v-brighton-confirmed-team-news-stream-line-ups/",
+    "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
     "https://www.sportsmole.co.uk/football/spurs/injury-news/team-news/tottenham-vs-brighton-injury-suspension-list-predicted-xis_611905.html",
     "https://www.sportsmole.co.uk/football/spurs/news/de-zerbi-reveals-marmoush-selection-decision-ahead-of-brighton-clash_611980.html",
-    "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html",
-    "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html",
-    "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/marmoush-chances-savio-latest-tottenham-injury-suspension-list-vs-brighton_611852.html",
-    "https://www.fulhamfc.com/news/2026/december/26/post-brighton-press-conference/"
+    "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html"
    ],
    "sources_used": [
-    "Fulham",
+    "101 Great Goals — Fantasy",
+    "Football365",
     "Sports Mole"
    ],
    "quotes": []
@@ -1065,14 +1066,14 @@
    "player": "Gibbs-White",
    "club": "NFO",
    "status": "Latest on Gibbs-White — NBC Sports Rotoworld PL, 18 Dec: “He’s in a good headspace right now.” Gibbs’ ankle injury kept him out of last week’s victory over the Titans.” NBC Sports Rotoworld PL, 16 Dec: “Detroit listed Gibbs as a limited participant on Wednesday’s estimated injury report.”",
-   "why_here": "Gibbs-White is in the starting eleven this week at £7.9m as a MID. The selection rests on 64 retrieved item(s) from 15 source(s), the most recent dated 29 Dec.",
+   "why_here": "Gibbs-White is in the starting eleven this week at £7.9m as a MID. The selection rests on 61 retrieved item(s) from 15 source(s), the most recent dated 29 Dec.",
    "case_for": "What supports keeping him: Nottingham Forest, 29 Dec: “Newcastle will of course be in their traditional black and white stripes, and their starting goalkeeper will be in all yellow.” Nottingham Forest, 27 Dec: “Morgan Gibbs-White captains the Reds alongside Dan Ndoye, with the duo supporting Liam Delap, who leads the Forest frontline.” Football365, 26 Dec: “Morgan Gibbs-White is a boyhood United fan and has a good recent record at Old Trafford, registering a direct goal contribution in each of his last three visits to the stadium.”",
    "case_against": "What argues against him: NBC Sports Rotoworld PL, 29 Dec: “Gibbs left no doubt that he can play on Sunday against the Bears, when the NFC North championship will be on the line.” Fantasy Football Scout, 28 Dec: “From a potential suspension for Bruno Fernandes (£11.7m) to whether it’s time to sell Morgan Gibbs-White (£7.9m), we discuss the key Fantasy Premier League (FPL) talking points in our latest Scout Notes.” Football365, 23 Dec: “This is because Gibbs-White is only under contract until 2028, and several Premier League sides are interested in signing him.”",
    "expected_minutes": "On minutes — NBC Sports Rotoworld PL, 29 Dec: “But it’s kind of wearing off now,” Gibbs told reporters after the game.” DraftKings Network Soccer, 20 Dec: “Gibbs does not carry an injury designation into this matchup, but it remains to be seen if the ankle injury will have any impact on his production.”",
    "developments": "Recent developments — Nottingham Forest, 29 Dec: “As on that day, the Reds will be in our traditional Garibaldi home kit in the final game of 2026; Forest will adorn white shorts and Garibaldi socks to complete the look.” Sports Illustrated FPL, 29 Dec: “Gibbs has a history of performing well against the Giants, as he rushed for a career-high 219 yards and two touchdowns the last time they played the NFC East foe last year.” Sports Illustrated FPL, 29 Dec: “In that game, Gibbs had the game-winning 75-yard touchdown on the first play from scrimmage in overtime, and the defense responded with a stop to clinch the 34-27 win.”",
    "outlook": "On the coming weeks — Sunderland, 12 Dec: “Fixtures Sunderland Vs. Nottingham Forest - Sun, Dec 13 2026, 14:00 The official 'Red & White' matchday programme is available around the ground at the Stadium of Light ahead of Sunderland's Premier League clash with Nottingham Forest, which kicks off at 2:00pm GMT.” FourFourTwo FPL, 10 Dec: “Man United have more to achieve than they can realistically manage in one window, but their reported interest in Nottingham Forest vice-captain Morgan Gibbs-White has the backing of O'Hara.”",
    "confidence": "high",
-   "evidence_count": 64,
+   "evidence_count": 61,
    "evidence_used": [
     "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs",
     "https://www.fantasyfootballscout.co.uk/2026/12/28/fpl-notes-bruno-on-cusp-of-ban-cunha-injury",
@@ -1727,38 +1728,6 @@
      "topics": [
       "fpl advice"
      ]
-    },
-    {
-     "text": "Forest earned themselves a 3-2 home win over Chelsea last time out courtesy of a Morgan Gibbs-White brace and Igor Jesus strike.",
-     "source": "Hull City",
-     "url": "https://www.wearehullcity.co.uk/news/2026/december/01/match-preview-nottingham-forest-h/",
-     "published": "2026-12-01T19:00:00+00:00",
-     "tone": "positive",
-     "topics": []
-    },
-    {
-     "text": "Gibbs-White named in Fan TOTW Midfielder voted for by supporters Forest no. 10 the only Red in the side Morgan Gibbs-White has been voted into the Premier League’s Fan Team of the Week following the England international’s brace against Chelsea last time out.",
-     "source": "Nottingham Forest",
-     "url": "https://www.nottinghamforest.co.uk/news/2026/december/01/mgw-named-in-premier-league-fan-totw/",
-     "published": "2026-12-01T15:31:16+00:00",
-     "tone": "positive",
-     "topics": []
-    },
-    {
-     "text": "Gibbs-White has already been shortlisted for the Premier League Player of the Matchweek accolade, and the midfielder has now been named in the Fan Team of the Week for Matchweek 12.",
-     "source": "Nottingham Forest",
-     "url": "https://www.nottinghamforest.co.uk/news/2026/december/01/mgw-named-in-premier-league-fan-totw/",
-     "published": "2026-12-01T15:31:16+00:00",
-     "tone": "neutral",
-     "topics": []
-    },
-    {
-     "text": "Igor Jesus’ stunning volley and Morgan Gibbs-White’s clever finish against Chelsea, along with Liam Delap’s brace against Manchester City, are shortlisted alongside Fuad Smith’s goal against Newcastle United.",
-     "source": "Nottingham Forest",
-     "url": "https://www.nottinghamforest.co.uk/news/2026/december/01/vote-for-november-s-swizzels-sweetest-strike/",
-     "published": "2026-12-01T14:00:00+00:00",
-     "tone": "positive",
-     "topics": []
     },
     {
      "text": "Gibbs-White has been captained out by 113k managers this week—the most transferred-out midfielder in the GW37 window.",
@@ -2690,10 +2659,10 @@
    "club": "MCI",
    "status": "Latest on Haaland — Fantasy Football Scout, 17 Dec: “Then, it’s Bukayo Saka (£9.4m), Alexander Isak (£9.3m) and Haaland in Gameweek 19, although the Arsenal midfielder has been injured for two months and still mightn’t be back by then.” FourFourTwo FPL, 10 Dec: “\"Erling Haaland has agreed a deal to join FC Barcelona THIS SUMMER 26/27, regardless of what happens with the [potential Man City] ban,\" posted Gallardo .”",
    "why_here": "Haaland is captained this week at £15.9m as a FWD. The selection rests on 91 retrieved item(s) from 20 source(s), the most recent dated 29 Dec.",
-   "case_for": "What supports keeping him: Soccerway, 29 Dec: “Rashford has only scored once in the league this season Flashscore 13:30 CET - Here's an interesting one: Spanish outlet Diario AS has reported that Erling Haaland has a contractual clause allowing him to facilitate his departure from Manchester City before his contract ends in June 2034.” 101 Great Goals — Fantasy, 29 Dec: “He told the World Sports Summit: “Haaland is an incredible striker and wherever he goes he would score goals.” Football365, 29 Dec: “F365 Says Erling Haaland Dave Tickner 26 Dec 2026 The ridiculous stats of Erling Haaland: More Premier League goals than Hasselbaink and Son Heung-min Erling Haaland has now played against 25 different teams in the Premier League for Manchester City, and scored against every one of them.”",
+   "case_for": "What supports keeping him: Football365, 29 Dec: “F365 Says Erling Haaland Dave Tickner 26 Dec 2026 The ridiculous stats of Erling Haaland: More Premier League goals than Hasselbaink and Son Heung-min Erling Haaland has now played against 25 different teams in the Premier League for Manchester City, and scored against every one of them.” Soccerway, 29 Dec: “Rashford has only scored once in the league this season Flashscore 13:30 CET - Here's an interesting one: Spanish outlet Diario AS has reported that Erling Haaland has a contractual clause allowing him to facilitate his departure from Manchester City before his contract ends in June 2034.” 101 Great Goals — Fantasy, 29 Dec: “He told the World Sports Summit: “Haaland is an incredible striker and wherever he goes he would score goals.”",
    "case_against": "What argues against him: Soccerway, 26 Dec: “The hosts regretted that missed opportunity in the 17th minute, when Erling Haaland latched onto Josko Gvardiol ’s through ball and slotted home to score in his seventh successive match, taking his Premier League tally to 16 this season.” Football365, 24 Dec: “The combination of a rare opening-weekend blank and Haaland getting overzealous with the clippers sent Steady off his rocker here.” Manchester City, 23 Dec: “Maresca: Haaland will be rested Manchester City Official App Manchester City FC Ltd Enzo Maresca says Erling Haaland will be given a well-deserved rest – but is not sure when.”",
    "expected_minutes": "Sources disagree on his minutes, which is itself the finding — FISO, 28 Dec: “Haaland continues his remarkable scoring run Erling Haaland (£15.9m) rewarded the millions of managers who retained faith in him for captaincy, scoring and providing an assist in Manchester City’s 2-1 victory at Newcastle.” NBC Sports Rotoworld PL, 26 Dec: “MORE — Premier League all-time assist leaders Haaland’s stats, highlights Then the burden fell to Liverpool’s Mohamed Salah, but he called time on that tenure at the end of the 2025-26 season.”",
-   "developments": "Recent developments — Soccerway, 29 Dec: “LaLiga giants Real Madrid and Barcelona have continually been linked with a move for Haaland, and if he were to opt for a move away from England, it could trigger one heck of a bidding war.” 101 Great Goals — Fantasy, 29 Dec: “Should City be relegated from the Premier League, then it would likely spark an exodus of top players, including Haaland despite the Norway international being under contract until 2034.” Football365, 29 Dec: “The reason he isn’t top is because Erling Haaland is the only global superstar playing in England, and he has also been very good.”",
+   "developments": "Recent developments — Football365, 29 Dec: “City still couldn’t feed Erling Haaland, who was restricted to a couple of half chances by the closest attention imaginable from James Tarkowski and Jarrad Branthwaite.” Soccerway, 29 Dec: “LaLiga giants Real Madrid and Barcelona have continually been linked with a move for Haaland, and if he were to opt for a move away from England, it could trigger one heck of a bidding war.” 101 Great Goals — Fantasy, 29 Dec: “Should City be relegated from the Premier League, then it would likely spark an exodus of top players, including Haaland despite the Norway international being under contract until 2034.”",
    "outlook": "On the coming weeks — Tactical Football Analysis, 29 Dec: “Haaland (£15.9m, 79.1%) has 5 goals from 4.42 xG in his last four.” FISO, 28 Dec: “The Newcastle fixture was considered sufficiently difficult for some managers to look elsewhere for captaincy, but Haaland once again demonstrated why his price and ownership remain so high.”",
    "confidence": "high",
    "evidence_count": 91,
@@ -2734,6 +2703,24 @@
     "The Hard Tackle"
    ],
    "quotes": [
+    {
+     "text": "City still couldn’t feed Erling Haaland, who was restricted to a couple of half chances by the closest attention imaginable from James Tarkowski and Jarrad Branthwaite.",
+     "source": "Football365",
+     "url": "https://www.football365.com/news/everton-0-0-man-city-premier-league-haaland-tarkowski-rulli-donnarumma",
+     "published": "2026-12-29T23:07:39+00:00",
+     "tone": "neutral",
+     "topics": [
+      "transfer"
+     ]
+    },
+    {
+     "text": "F365 Says Erling Haaland Dave Tickner 26 Dec 2026 The ridiculous stats of Erling Haaland: More Premier League goals than Hasselbaink and Son Heung-min Erling Haaland has now played against 25 different teams in the Premier League for Manchester City, and scored against every one of them.",
+     "source": "Football365",
+     "url": "https://www.football365.com/news/everton-0-0-man-city-premier-league-haaland-tarkowski-rulli-donnarumma",
+     "published": "2026-12-29T23:07:39+00:00",
+     "tone": "positive",
+     "topics": []
+    },
     {
      "text": "Rashford has only scored once in the league this season Flashscore 13:30 CET - Here's an interesting one: Spanish outlet Diario AS has reported that Erling Haaland has a contractual clause allowing him to facilitate his departure from Manchester City before his contract ends in June 2034.",
      "source": "Soccerway",
@@ -2778,14 +2765,6 @@
      "url": "https://www.football365.com/news/premier-league-power-rankings-2026-27-haaland",
      "published": "2026-12-29T16:53:41+00:00",
      "tone": "neutral",
-     "topics": []
-    },
-    {
-     "text": "F365 Says Erling Haaland Dave Tickner 26 Dec 2026 The ridiculous stats of Erling Haaland: More Premier League goals than Hasselbaink and Son Heung-min Erling Haaland has now played against 25 different teams in the Premier League for Manchester City, and scored against every one of them.",
-     "source": "Football365",
-     "url": "https://www.football365.com/news/premier-league-power-rankings-2026-27-haaland",
-     "published": "2026-12-29T16:53:41+00:00",
-     "tone": "positive",
      "topics": []
     },
     {
@@ -3771,22 +3750,6 @@
      "topics": []
     },
     {
-     "text": "Manchester City superstar Erling Haaland has reportedly told his agents to ‘close’ a move to FC Barcelona in 2027.",
-     "source": "Football365",
-     "url": "https://www.football365.com/news/erling-haaland-man-city-star-tells-agents-close-2027-transfer-chosen-next-move",
-     "published": "2026-12-01T19:39:39+00:00",
-     "tone": "neutral",
-     "topics": []
-    },
-    {
-     "text": "Haaland is heavily linked with a potential exit from Man City, and he looks increasingly likely to leave in 2027.",
-     "source": "Football365",
-     "url": "https://www.football365.com/news/erling-haaland-man-city-star-tells-agents-close-2027-transfer-chosen-next-move",
-     "published": "2026-12-01T19:39:39+00:00",
-     "tone": "neutral",
-     "topics": []
-    },
-    {
      "text": "The Premier League reported that more than 1.7 million managers activated Triple Captain , with the overwhelming majority backing Erling Haaland at home to Coventry.",
      "source": "OneFPL",
      "url": "https://onefpl.com/blog/haaland-triple-captain-gw3-result-2026-27",
@@ -3893,36 +3856,38 @@
   "Dubravka": {
    "player": "Dubravka",
    "club": "TOT",
-   "status": "Latest on Dubravka — Sports Mole, 28 Dec: “Tottenham will be without both their second- and third-choice goalkeepers, Martin Dubravka and Brandon Austin, leaving De Zerbi reliant on Jacob Knightbridge.”",
-   "why_here": "Dubravka is on the bench this week at £3.8m as a GKP. The selection rests on 6 retrieved item(s) from 3 source(s), the most recent dated 28 Dec.",
-   "case_for": "What supports keeping him: Sports Mole, 28 Dec: “Tottenham will be without both their second- and third-choice goalkeepers, Martin Dubravka and Brandon Austin, leaving De Zerbi reliant on Jacob Knightbridge.”",
-   "case_against": "Nothing retrieved this cycle argues against him. That is the absence of a negative report, which is weaker than a positive clearance — no source was found stating he is fit and starting, only that nobody said otherwise.",
-   "expected_minutes": "No retrieved article addresses his selection or fitness. Minutes are unassessed rather than secure — the difference matters, and the old system used to report the second when it meant the first.",
-   "developments": "Recent developments — Sports Mole, 28 Dec: “Tottenham will be without both their second- and third-choice goalkeepers, Martin Dubravka and Brandon Austin, leaving De Zerbi reliant on Jacob Knightbridge.”",
+   "status": "Latest on Dubravka — Football365, 29 Dec: “Mykhaylo Mudryk and Tosin Adarabioyo are both sidelined with calf injuries, while Savio (hamstring) and Martin Dubravka are also unavailable.”",
+   "why_here": "Dubravka is on the bench this week at £3.8m as a GKP. The selection rests on 6 retrieved item(s) from 3 source(s), the most recent dated 29 Dec.",
+   "case_for": "Nothing retrieved this cycle makes a positive case for him. The evidence found is all cautionary.",
+   "case_against": "What argues against him: Football365, 29 Dec: “Mykhaylo Mudryk and Tosin Adarabioyo are both sidelined with calf injuries, while Savio (hamstring) and Martin Dubravka are also unavailable.”",
+   "expected_minutes": "On minutes — Football365, 29 Dec: “Mykhaylo Mudryk and Tosin Adarabioyo are both sidelined with calf injuries, while Savio (hamstring) and Martin Dubravka are also unavailable.”",
+   "developments": "Recent developments — Football365, 29 Dec: “Mykhaylo Mudryk and Tosin Adarabioyo are both sidelined with calf injuries, while Savio (hamstring) and Martin Dubravka are also unavailable.”",
    "outlook": "No retrieved item discusses his next few gameweeks, so the outlook below rests on the fixture list alone rather than on anyone's analysis.",
    "confidence": "high",
    "evidence_count": 6,
    "evidence_used": [
-    "https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid",
-    "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/de-zerbi-insists-spurs-sidelined-stars-have-a-future-despite-january-noise_611990.html",
-    "https://www.football365.com/news/man-utd-move-spurs-star-blocked-de-zerbi-three-other-january-transfers-ruled-out",
-    "https://www.sportsmole.co.uk/football/spurs/injury-news/team-news/tottenham-vs-brighton-injury-suspension-list-predicted-xis_611905.html",
-    "https://www.sportsmole.co.uk/football/spurs/news/de-zerbi-reveals-marmoush-selection-decision-ahead-of-brighton-clash_611980.html",
-    "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-spurs-press-conference"
+    "https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals/",
+    "https://www.brightonandhovealbion.com/media-article/spurs-1-albion-1-premier-league-match-report-december-2026",
+    "https://www.101greatgoals.com/football/premier-league/tottenham-v-brighton-confirmed-team-news-stream-line-ups/",
+    "https://www.brightonandhovealbion.com/media-article/team-news-one-change-against-spurs-december-2026",
+    "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
+    "https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid"
    ],
    "sources_used": [
+    "101 Great Goals — Fantasy",
     "Brighton & Hove Albion",
-    "Football365",
-    "Sports Mole"
+    "Football365"
    ],
    "quotes": [
     {
-     "text": "Tottenham will be without both their second- and third-choice goalkeepers, Martin Dubravka and Brandon Austin, leaving De Zerbi reliant on Jacob Knightbridge.",
-     "source": "Sports Mole",
-     "url": "https://www.sportsmole.co.uk/football/spurs/news/de-zerbi-reveals-marmoush-selection-decision-ahead-of-brighton-clash_611980.html",
-     "published": "2026-12-28T18:11:01+00:00",
-     "tone": "positive",
-     "topics": []
+     "text": "Mykhaylo Mudryk and Tosin Adarabioyo are both sidelined with calf injuries, while Savio (hamstring) and Martin Dubravka are also unavailable.",
+     "source": "Football365",
+     "url": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
+     "published": "2026-12-29T13:39:05+00:00",
+     "tone": "negative",
+     "topics": [
+      "injury"
+     ]
     }
    ]
   },
@@ -4054,14 +4019,14 @@
    "player": "Barry",
    "club": "EVE",
    "status": "Latest on Barry — Fantasy Football Scout, 14 Dec: “FPL Gameweek 15: Sunday’s goals, assists, bonus + DefCon points BARRY INJURY LATEST Perhaps the most significant bit of Fantasy Premier League (FPL) news to emerge from Sunday’s clash concerned Thierno Barry (£5.7m).”",
-   "why_here": "Barry is on the bench this week at £5.7m as a FWD. The selection rests on 45 retrieved item(s) from 13 source(s), the most recent dated 29 Dec.",
+   "why_here": "Barry is on the bench this week at £5.7m as a FWD. The selection rests on 44 retrieved item(s) from 13 source(s), the most recent dated 29 Dec.",
    "case_for": "What supports keeping him: Everton, 29 Dec: “Charly Alcaraz is handed his first Premier League start of the season and looks set to play on the right wing in place of Tyler Dibling, while Brennan Johnson takes the striker role ahead of Thierno Barry.” Soccerway, 24 Dec: “\"I wanted him to act like ‌a 6ft 4in centre-forward.\" The 24-year-old Barry has been a shining light for Everton this season with seven goals in ‌16 league appearances.” Football365, 23 Dec: “One of them was an unequivocal success, the other was Gary O’Neil Of the two, Barry fits the Kieran McKenna mould far more than O’Neil.”",
    "case_against": "What argues against him: Soccerway, 24 Dec: “Barry, 40, had emerged as the frontrunner to replace Gary O’Neil in the Portman Road dugout following his dismissal following the 4-0 Premier League defeat to Brighton.” Soccerway, 22 Dec: “After a serious injury at the age of 24, Barry did his coaching badges and has since worked under Roberto Martinez with Belgium and Portugal, and at Chelsea, Bayern Munich, and England under Thomas Tuchel.”",
    "expected_minutes": "Sources disagree on his minutes, which is itself the finding — Soccerway, 24 Dec: “Moyes became exasperated during the second half of the 2-1 ‌loss and berated Barry , later telling the ‌BBC: \"I wanted him to stop falling down and stay ‌on his feet.” Everton, 18 Dec: “Keano has played well in a couple of games he's been in, so I had no reason not to give Keano a chance to play.\" When asked about Barry's durability, Moyes said: \"I think he's put himself about.”",
    "developments": "Recent developments — Fantasy Football Scout, 29 Dec: “There’s a bombshell benching from hosts Everton, too, as Thierno Barry makes way.” Soccerway, 24 Dec: “It had been widely reported that Barry was set to take the position, but that’s no longer the case, according to The Athletic.” The Hard Tackle, 24 Dec: “Picture : Mark Pain London England PUBLICATIONxNOTxINxUK Copyright: xMarkxPainx Share on X Share on Facebook Ipswich Town’s talks to appoint Anthony Barry have collapsed, leaving the relegation-threatened club to reassess their managerial options.”",
    "outlook": "On the coming weeks — Flashscore, 24 Dec: “The three-time champion dispatched Ireland's Barry 3-1 in Wednesday's evening session at Alexandra Palace to maintain his march toward a first world title since 2019.” Everton, 17 Dec: “Everton secured their place in the Carabao Cup semi-finals in impressive fashion as goals from James Tarkowski and Tyrique George, plus a Thierno Barry brace earned a 4-0 win over Fleetwood Town.”",
    "confidence": "high",
-   "evidence_count": 45,
+   "evidence_count": 44,
    "evidence_used": [
     "https://www.fantasyfootballscout.co.uk/2026/12/29/tues-team-news-donnarumma-barry-benched",
     "https://www.evertonfc.com/news/2026/december/29/everton-make-five-changes-for-visit-of-city/",
@@ -4496,16 +4461,6 @@
      "topics": [
       "tactics"
      ]
-    },
-    {
-     "text": "Thierno Barry netted the only goal in this fixture last season and has six goals in 12 Premier League games this campaign.",
-     "source": "Football365",
-     "url": "https://www.football365.com/match-preview/aston-villa-vs-everton-prediction-jackson-and-barry-to-score-at-villa-park",
-     "published": "2026-12-01T22:36:09+00:00",
-     "tone": "positive",
-     "topics": [
-      "fixtures"
-     ]
     }
    ]
   },
@@ -4513,14 +4468,14 @@
    "player": "Konsa",
    "club": "ARS",
    "status": "Latest on Konsa — Fantasy Football Scout, 10 Dec: “Konsa was beaten in the box by Kylian Mbappe for the opener, and neither Arsenal centre-back was in view for Real’s second.”",
-   "why_here": "Konsa is on the bench this week at £4.5m as a DEF. The selection rests on 17 retrieved item(s) from 4 source(s), the most recent dated 25 Dec.",
+   "why_here": "Konsa is on the bench this week at £4.5m as a DEF. The selection rests on 16 retrieved item(s) from 4 source(s), the most recent dated 25 Dec.",
    "case_for": "What supports keeping him: Sports Mole, 25 Dec: “William Saliba could return to the starting lineup alongside Gabriel Magalhaes, potentially leaving Ezri Konsa out as Arteta looks to strengthen a backline that has conceded at least a goal in each of their last eight matches across all competitions.” Fantasy Football Scout, 10 Dec: “Those two went on to assist a goal apiece, but Konsa was further humbled in the 19th minute, when the electric Mbappe outpaced and then floored him in a one-on-one fast break before slotting past David Raya (£6.2m).” NBC Sports Rotoworld PL, 09 Dec: “That is something we have to improve immediately.” On removing Konsa at halftime following Mbappe’s brilliant goal: “I don’t want to take anything away from Mbappe.”",
    "case_against": "What argues against him: Fantasy Football Scout, 11 Dec: “Here are the best replacements… December 11 26 comments 11 December 2026 26 comments We knew that the game time of Ezri Konsa (£4.8m) was in doubt now that William Saliba (£5.9m) is back in the picture.” Fantasy Football Scout, 03 Dec: “Early thoughts Q: As a Riccardo Calafiori (£5.8m) and Ezri Konsa (£4.9m) owner, what is the best way to cover Arsenal’s defence going forward? (via shirtless A: Calafiori and Konsa both dropped to the bench for the midweek trip to Brentford.” Sports Mole, 02 Dec: “Mikel Arteta 's side splashed out £55m to sign Konsa from Aston Villa after William Saliba sustained a back injury while representing France at the 2026 World Cup.”",
    "expected_minutes": "Sources disagree on his minutes, which is itself the finding — Fantasy Football Scout, 11 Dec: “However, a few shakier displays, plus a midweek half-time withdrawal, have placed even bigger question marks over Konsa’s status as a reliable Fantasy Premier League (FPL) asset moving forward.” NBC Sports Rotoworld PL, 09 Dec: “The Real Madrid forward made an easy meal out of Arsenal defender Konsa in the 20th minute of a UEFA Champions League match at the Emirates Stadium on Wednesday, a marvelous goal that will live long in the memories of many.”",
    "developments": "Recent developments — NBC Sports Rotoworld PL, 09 Dec: “Valverde sends a long ball for Mbappe, who has 50-60 yards of 1v1 play with Konsa.” Fantasy Football Scout, 07 Dec: “However, Ezri Konsa (£4.8m) was preferred here, with the quick turnaround, plus the fact that Saliba completed the full 90 minutes at Brentford, given as the reason.” Fantasy Football Scout, 07 Dec: ““Obviously playing 90 minutes after five or six months is the reason and Ezri has been brilliant for us.” – Mikel Arteta But Konsa wasn’t at his best at Tottenham, with several uncomfortable moments both defensively and playing out from the back.”",
    "outlook": "No retrieved item discusses his next few gameweeks, so the outlook below rests on the fixture list alone rather than on anyone's analysis.",
    "confidence": "high",
-   "evidence_count": 17,
+   "evidence_count": 16,
    "evidence_used": [
     "https://www.fantasyfootballscout.co.uk/2026/12/27/palace-v-arsenal-team-news-calafiori-dowman-start-konsa-benched",
     "https://www.sportsmole.co.uk/football/arsenal/predicted-lineups/saliba-konsa-decisions-how-arsenal-could-line-up-against-palace_611815.html",
