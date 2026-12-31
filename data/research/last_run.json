@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 19,
- "ran_at": "2026-12-31T03:43:53+00:00",
- "seconds": 146.2,
+ "ran_at": "2026-12-31T13:12:25+00:00",
+ "seconds": 122.2,
  "sources_attempted": 78,
- "sources_readable": 55,
- "candidates_discovered": 486,
- "substantive_items": 169,
- "duplicates_removed": 6,
- "deeply_analysed": 86,
- "deep_read_failed": 4,
- "corpus_size": 18089,
+ "sources_readable": 58,
+ "candidates_discovered": 626,
+ "substantive_items": 258,
+ "duplicates_removed": 21,
+ "deeply_analysed": 81,
+ "deep_read_failed": 9,
+ "corpus_size": 18100,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "55/78 sources returned 169 articles"
+    "58/78 sources returned 258 articles"
    ]
   },
   "blackout": {
@@ -41,13 +41,10 @@
   "Fantasy Football 247: nothing published in the last 10 days",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "FPL Captain: nothing published in the last 10 days",
-  "Chase Your Sport — Fantasy: ConnectionError for https://www.chaseyoursport.com/sitemap.xml",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
   "Draft Fantasy: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
-  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
-  "Draft FC: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
   "FPL Rotation Planner: nothing published in the last 10 days",
   "FPL Stats: nothing published in the last 10 days",
@@ -150,7 +147,7 @@
   "De Cuyper": {
    "player": "De Cuyper",
    "club": "BHA",
-   "evidence_count": 13,
+   "evidence_count": 11,
    "source_count": 7,
    "latest_evidence": "2026-12-30T17:00:00+00:00",
    "official_source_found": true,
@@ -203,15 +200,6 @@
      "matched_on": "de cuyper",
      "kind": "team news",
      "excerpt": "It's four games without a goal for Brighton - but a league-best nine clean sheets The post FPL notes: De Cuyper, Gross + Gibbs-White blank but threaten appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "FPL notes: De Cuyper nears ban + why Tavernier was benched",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-de-cuyper-nears-ban-why-tavernier-was-benched",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-03T01:55:00+00:00",
-     "matched_on": "de cuyper",
-     "kind": "team news",
-     "excerpt": "The two south coast high fliers cancel each other out The post FPL notes: De Cuyper nears ban + why Tavernier was benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
      "title": "De Cuyper on Spurs and set-piece importance",
@@ -268,18 +256,18 @@
      "excerpt": "Nottingham Forest made it three games unbeaten in total and on home soil after picking up a point against Brighton & Hove Albion at the City Ground. The Reds created chances against the Seagulls, with Morgan Gibbs-White and Dan Ndoye having our best chances of the game, only to be faced with a resilient Bart Verbruggen and a battling Brighton backline. At the other end of the pitch, Matz Sels rema"
     },
     {
-     "title": "Post-match | Hurzeler & Verbruggen | AFC Bournemouth v Brighton",
-     "url": "https://www.brightonandhovealbion.com/media-video/post-match-or-hurzeler-and-de-cuyper-or-bournemouth-v-brighton-december-2026",
-     "source": "Brighton & Hove Albion",
-     "published": "2026-12-02T23:00:00+00:00",
-     "matched_on": "de cuyper",
-     "kind": "general",
-     "excerpt": "🎬 Post-match | Hurzeler & Verbruggen | AFC Bournemouth v Brighton"
-    },
-    {
      "title": "Maxim de cuyper fpl 2026 27",
      "url": "https://onefpl.com/blog/maxim-de-cuyper-fpl-2026-27",
      "source": "OneFPL",
+     "published": "",
+     "matched_on": "de cuyper",
+     "kind": "general",
+     "excerpt": ""
+    },
+    {
+     "title": "Fpl gw16 captain picks erling haaland vs hull or maxim de cuyper",
+     "url": "https://fplcaptain.com/news/fpl-gw16-captain-picks-erling-haaland-vs-hull-or-maxim-de-cuyper",
+     "source": "FPL Captain",
      "published": "",
      "matched_on": "de cuyper",
      "kind": "general",
@@ -726,9 +714,9 @@
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 65,
+   "evidence_count": 66,
    "source_count": 15,
-   "latest_evidence": "2026-12-30T23:23:22+00:00",
+   "latest_evidence": "2026-12-31T07:30:07-05:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -753,6 +741,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Jahmyr Gibbs avoids injury report after hurting hip in Week 16",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-avoids-injury-report-after-hurting-hip-in-week-16",
+     "source": "NBC Sports Rotoworld PL",
+     "published": "2026-12-31T07:30:07-05:00",
+     "matched_on": "gibbs",
+     "kind": "team news",
+     "excerpt": ""
+    },
     {
      "title": "NFL Week 17 Injury Report: Updates on Bijan Robinson, Drake London, Davante Adams, Jahmyr Gibbs",
      "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs",
@@ -851,22 +848,13 @@
      "matched_on": "gibbs white",
      "kind": "team news",
      "excerpt": "Forest XI announced One change from Brighton result Listen live on Forest TV The Nottingham Forest side to take on Sunderland has been confirmed, with Oliver Glasner making one change from our draw with Brighton & Hove Albion. Liam Delap returns to the starting XI in place of Igor Jesus, who misses out on the matchday squad after suffering from illness this week. Otherwise, Forest are unchanged as"
-    },
-    {
-     "title": "NFL Week 14 Injury Report: Jahmyr Gibbs, D'Andre Swift, Brock Bowers questionable for Week 14",
-     "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-12-12T18:00:00-05:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
-     "excerpt": ""
     }
    ]
   },
   "Tavernier": {
    "player": "Tavernier",
    "club": "BOU",
-   "evidence_count": 15,
+   "evidence_count": 14,
    "source_count": 5,
    "latest_evidence": "2026-12-31T02:10:00+00:00",
    "official_source_found": true,
@@ -881,8 +869,6 @@
     "fixtures",
     "fpl advice",
     "injury",
-    "match report",
-    "press conference",
     "set pieces",
     "statistics",
     "tactics",
@@ -1006,9 +992,9 @@
   "Wirtz": {
    "player": "Wirtz",
    "club": "LIV",
-   "evidence_count": 27,
+   "evidence_count": 30,
    "source_count": 13,
-   "latest_evidence": "2026-12-30T18:45:00+00:00",
+   "latest_evidence": "2026-12-31T10:45:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1033,6 +1019,24 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Barcola injury, Wirtz haul + Szoboszlai better in defence?",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-notes-barcola-injury-wirtz-haul-szoboszlai-prospers-in-defence",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-31T10:45:00+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "Aston Villa impress despite a heavy defeat The post FPL notes: Barcola injury, Wirtz haul + Szoboszlai better in defence? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "FPL Gameweek 19 Guide 2026/27: Best Transfers, Rotation Risks And Captain Picks",
+     "url": "https://tacticalfootballanalysis.com/fpl-gameweek-19-guide-2026-27-rotation-transfers-and-captaincy/",
+     "source": "Tactical Football Analysis",
+     "published": "2026-12-31T08:35:40+00:00",
+     "matched_on": "wirtz",
+     "kind": "team news",
+     "excerpt": "Should you captain Erling Haaland or back Florian Wirtz at home to Coventry? Theo John Stergianos explains why Dominik Szoboszlai tops his list of four GW19 transfer targets and which teams have the best fixtures through GW24."
+    },
     {
      "title": "Weds team news: Calafiori, Pedro + Tavernier benched, Wirtz starts",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/30/weds-team-news-calafiori-tavernier-benched-wirtz-starts",
@@ -1122,24 +1126,6 @@
      "matched_on": "wirtz",
      "kind": "transfer",
      "excerpt": "There weren’t many bright things about last season for Liverpool, but the performances of Dominik Szoboszlai were one of them. The Hungarian was their Player of the Season, scoring 11 goals in all competitions, many of them stunners that highlighted the midfielder’s shooting ability from long range and set pieces. Only a few months on, Szoboszlai is now fighting to prove he belongs in Liverpool’s "
-    },
-    {
-     "title": "‘Not So Easy’—Florian Wirtz Offers Explanation for Alexander Isak’s Liverpool Struggles",
-     "url": "https://www.si.com/soccer/florian-wirtz-explanation-alexander-isak-liverpool-struggles?utm_source=RSS",
-     "source": "Sports Illustrated FPL",
-     "published": "2026-12-30T12:45:00+00:00",
-     "matched_on": "wirtz",
-     "kind": "general",
-     "excerpt": "Liverpool’s expensive striker has failed to score in his last seven Premier League games."
-    },
-    {
-     "title": "Wirtz highlights his and Isak's 'good connection' as calls grow for Swede to be dropped",
-     "url": "https://www.flashscore.com/news/wirtz-highlights-his-and-isak-s-good-connection-as-calls-grow-for-swede-to-be-dropped/4EQdJKi2/",
-     "source": "Flashscore",
-     "published": "2026-12-30T13:21:19+01:00",
-     "matched_on": "wirtz",
-     "kind": "general",
-     "excerpt": ""
     }
    ]
   },
@@ -1286,9 +1272,9 @@
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 87,
+   "evidence_count": 88,
    "source_count": 20,
-   "latest_evidence": "2026-12-30T14:45:00+00:00",
+   "latest_evidence": "2026-12-31T08:35:40+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1313,6 +1299,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL Gameweek 19 Guide 2026/27: Best Transfers, Rotation Risks And Captain Picks",
+     "url": "https://tacticalfootballanalysis.com/fpl-gameweek-19-guide-2026-27-rotation-transfers-and-captaincy/",
+     "source": "Tactical Football Analysis",
+     "published": "2026-12-31T08:35:40+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "Should you captain Erling Haaland or back Florian Wirtz at home to Coventry? Theo John Stergianos explains why Dominik Szoboszlai tops his list of four GW19 transfer targets and which teams have the best fixtures through GW24."
+    },
     {
      "title": "FPL notes: More Haaland ‘rest’ talk + why Moyes benched Barry",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/30/fpl-notes-more-haaland-rest-talk-why-moyes-benched-barry",
@@ -1411,15 +1406,6 @@
      "matched_on": "haaland",
      "kind": "team news",
      "excerpt": "Champions League notes from Barcelona 2-1 Man City The post FPL notes: Haaland scores again + why Anderson was subbed appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "FPL notes: Thiago risk v reward, 1,000 FPL points for Haaland",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-thiago-risk-v-reward-1000-fpl-points-for-haaland",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-07T16:30:00+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "A look at Brentford 1-1 Man City The post FPL notes: Thiago risk v reward, 1,000 FPL points for Haaland appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
@@ -1604,7 +1590,7 @@
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 43,
+   "evidence_count": 42,
    "source_count": 13,
    "latest_evidence": "2026-12-30T15:30:00+00:00",
    "official_source_found": true,
