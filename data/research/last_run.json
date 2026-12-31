@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 19,
- "ran_at": "2026-12-30T22:47:40+00:00",
- "seconds": 131.4,
+ "ran_at": "2026-12-31T03:43:53+00:00",
+ "seconds": 146.2,
  "sources_attempted": 78,
- "sources_readable": 54,
- "candidates_discovered": 630,
- "substantive_items": 301,
- "duplicates_removed": 19,
- "deeply_analysed": 80,
- "deep_read_failed": 10,
- "corpus_size": 18034,
+ "sources_readable": 55,
+ "candidates_discovered": 486,
+ "substantive_items": 169,
+ "duplicates_removed": 6,
+ "deeply_analysed": 86,
+ "deep_read_failed": 4,
+ "corpus_size": 18089,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "54/78 sources returned 301 articles"
+    "55/78 sources returned 169 articles"
    ]
   },
   "blackout": {
@@ -37,16 +37,15 @@
   }
  },
  "failures": [
-  "Premier League Official Fantasy: HTTP 403 for https://www.premierleague.com/en/sitemap/global.xml",
   "Fantasy Football Hub: HTTP 404 for https://fantasyfootballhub.co.uk/feed.xml",
   "Fantasy Football 247: nothing published in the last 10 days",
   "OneFPL: sitemap at https://onefpl.com/sitemap.xml listed no pages",
   "FPL Captain: nothing published in the last 10 days",
   "Chase Your Sport — Fantasy: ConnectionError for https://www.chaseyoursport.com/sitemap.xml",
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
-  "Full90 FPL: HTTP 202 for https://full90fpl.com/feed/",
   "Draft Fantasy: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
+  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "Draft FC: nothing published in the last 10 days",
   "FPL Ranker: nothing published in the last 10 days",
@@ -362,7 +361,7 @@
   "Muharemović": {
    "player": "Muharemović",
    "club": "LEE",
-   "evidence_count": 25,
+   "evidence_count": 24,
    "source_count": 4,
    "latest_evidence": "2026-12-29T16:53:41+00:00",
    "official_source_found": true,
@@ -406,15 +405,6 @@
      "matched_on": "muharemovic",
      "kind": "team news",
      "excerpt": "Could the Swiss centre-half save FPL managers some money? The post Is Elvedi a viable cheaper alternative to Muharemovic in FPL? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "How to watch Manchester City vs Leeds United: Live streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-manchester-city-vs-leeds-united-premier-league-2026-27",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-02T16:30:00+00:00",
-     "matched_on": "muharemovic",
-     "kind": "team news",
-     "excerpt": "Watch Manchester City vs Leeds United from anywhere as Enzo Maresca's side attempt to end their five-match winless run in the Premier League against Daniel Farke's in-form Whites. City were fuming after their 2-2 draw at title rivals Arsenal on Sunday, when a late handball by Viktor Gyokeres in the penalty area went unpunished. They will need to stay cool against a Leeds side who would go above th"
     },
     {
      "title": "Muharemovic captains bosnia and herzegovina to comeback victory over romania",
@@ -496,6 +486,15 @@
      "matched_on": "muharemovic",
      "kind": "general",
      "excerpt": ""
+    },
+    {
+     "title": "Muharemovic wins hisense player of the match with 34 of vote",
+     "url": "https://www.leedsunited.com/en/news/muharemovic-wins-hisense-player-of-the-match-with-34-of-vote",
+     "source": "Leeds United",
+     "published": "",
+     "matched_on": "muharemovic",
+     "kind": "general",
+     "excerpt": ""
     }
    ]
   },
@@ -504,7 +503,7 @@
    "club": "BHA",
    "evidence_count": 6,
    "source_count": 3,
-   "latest_evidence": "2026-12-29T21:28:04+00:00",
+   "latest_evidence": "2026-12-30T21:44:00+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -528,6 +527,15 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "Man United beat Sunderland but lose important midfielder for Brighton contest at the Amex",
+     "url": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/news/not-all-good-news-man-utd-suffer-huge-blow-as-important-midfielder-is-ruled-out-of-brighton-contest_612129.html",
+     "source": "Sports Mole",
+     "published": "2026-12-30T21:44:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Manchester United will be without the services of Andrey Santos for Saturday's Premier League contest with Brighton & Hove Albion through suspension."
+    },
     {
      "title": "Tottenham 1-1 Brighton: Marmoush ends goal drought as Spurs squander chances",
      "url": "https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals/",
@@ -572,22 +580,13 @@
      "matched_on": "BHA team news",
      "kind": "club team news",
      "excerpt": "Roberto De Zerbi confirms Omar Marmoush will be the squad for Tottenham Hotspur's Premier League clash against Brighton & Hove Albion."
-    },
-    {
-     "title": "Spurs predicted lineup vs. Brighton: James Maddison decision, Lucas Bergvall to return?",
-     "url": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html",
-     "source": "Sports Mole",
-     "published": "2026-12-27T16:41:11+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole looks at how Tottenham Hotspur could line up against Brighton & Hove Albion on Tuesday."
     }
    ]
   },
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 45,
+   "evidence_count": 44,
    "source_count": 12,
    "latest_evidence": "2026-12-27T16:15:08+00:00",
    "official_source_found": true,
@@ -729,7 +728,7 @@
    "club": "NFO",
    "evidence_count": 65,
    "source_count": 15,
-   "latest_evidence": "2026-12-30T21:25:00+00:00",
+   "latest_evidence": "2026-12-30T23:23:22+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -755,6 +754,15 @@
    "researched": true,
    "items": [
     {
+     "title": "NFL Week 17 Injury Report: Updates on Bijan Robinson, Drake London, Davante Adams, Jahmyr Gibbs",
+     "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs",
+     "source": "NBC Sports Rotoworld PL",
+     "published": "2026-12-30T20:15:00-05:00",
+     "matched_on": "gibbs",
+     "kind": "team news",
+     "excerpt": ""
+    },
+    {
      "title": "TEAM NEWS | GLASNER MAKES THREE CHANGES AT ST. JAMES' PARK",
      "url": "https://www.nottinghamforest.co.uk/news/2026/december/30/team-news---glasner-makes-three-changes-at-st--james--park/",
      "source": "Nottingham Forest",
@@ -762,15 +770,6 @@
      "matched_on": "gibbs white",
      "kind": "team news",
      "excerpt": "Final Forest side of the year announced Three changes from Man Utd clash Neco, McAtee & Milenković start Nottingham Forest’s final XI of the year is in and it shows three changes for the Reds’ Premier League clash with Newcastle United. Neco Williams, James McAtee and Nikola Milenković all come into the side, with McAtee making his first start in just over a month following a hamstring injury. Jai"
-    },
-    {
-     "title": "NFL Week 17 Injury Report: Updates on Bijan Robinson, Drake London, Davante Adams, and Jahmyr Gibbs",
-     "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-12-29T14:12:08-05:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
-     "excerpt": ""
     },
     {
      "title": "FPL notes: Bruno on cusp of ban + Cunha injury",
@@ -869,7 +868,7 @@
    "club": "BOU",
    "evidence_count": 15,
    "source_count": 5,
-   "latest_evidence": "2026-12-30T18:45:00+00:00",
+   "latest_evidence": "2026-12-31T02:10:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -894,6 +893,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "FPL notes: Hill injury boost, Tavernier a sub + Kluivert still on pens",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-notes-hill-injury-boost-tavernier-a-sub-kluivert-still-on-pens",
+     "source": "Fantasy Football Scout",
+     "published": "2026-12-31T02:10:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "Bournemouth end their winless run with a comfortable victory The post FPL notes: Hill injury boost, Tavernier a sub + Kluivert still on pens appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
     {
      "title": "Weds team news: Calafiori, Pedro + Tavernier benched, Wirtz starts",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/30/weds-team-news-calafiori-tavernier-benched-wirtz-starts",
@@ -992,23 +1000,14 @@
      "matched_on": "tavernier",
      "kind": "team news",
      "excerpt": "There were four 3pm matches scheduled today - but one is in doubt The post 3pm team news: Jackson + Tavernier start, Man Utd game delayed appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Team news: Great Scott reports for century duty",
-     "url": "https://www.afcb.co.uk/news/2026/december/05/team-news--great-scott-reports-for-century-duty/",
-     "source": "AFC Bournemouth",
-     "published": "2026-12-05T13:45:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "Alex Scott is set to make his 100th appearance for AFC Bournemouth in today’s Premier League encounter with Hull City at Vitality Stadium (3pm kick-off). Scott has shaken off a dead leg and keeps his place in the Cherries starting line-up as they lock horns with the Tigers for the first time since 2021/22 in the Championship. The Guernsey-born midfielder has been a cornerstone of the Cherries’ suc"
     }
    ]
   },
   "Wirtz": {
    "player": "Wirtz",
    "club": "LIV",
-   "evidence_count": 30,
-   "source_count": 14,
+   "evidence_count": 27,
+   "source_count": 13,
    "latest_evidence": "2026-12-30T18:45:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
@@ -1107,15 +1106,6 @@
      "excerpt": "Notes from Liverpool 2-1 Sunderland The post FPL notes: Another Wirtz haul, Isak defies rotation but leggy appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
-     "title": "Watch Liverpool vs Sunderland for FREE: Live streams",
-     "url": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-sunderland-premier-league-2026-27-free",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-02T16:25:00+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "Watch Liverpool vs Sunderland in the Premier League for free from anywhere, with both teams looking to bounce back from disappointing results last Sunday. The Reds were held 1-1 by Everton in the Merseyside Derby as they missed the chance to move second in the table. Sunderland slumped to a 2-0 home defeat against Tottenham Hotspur, which kept them in the relegation zone ahead of the trip to Anfie"
-    },
-    {
      "title": "Brajan Gruda keen on joining Liverpool, wants to play alongside Florian Wirtz",
      "url": "https://thehardtackle.com/transfer-news/2026/12/28/brajan-gruda-keen-on-joining-liverpool-wants-to-play-alongside-florian-wirtz/",
      "source": "The Hard Tackle",
@@ -1141,6 +1131,15 @@
      "matched_on": "wirtz",
      "kind": "general",
      "excerpt": "Liverpool’s expensive striker has failed to score in his last seven Premier League games."
+    },
+    {
+     "title": "Wirtz highlights his and Isak's 'good connection' as calls grow for Swede to be dropped",
+     "url": "https://www.flashscore.com/news/wirtz-highlights-his-and-isak-s-good-connection-as-calls-grow-for-swede-to-be-dropped/4EQdJKi2/",
+     "source": "Flashscore",
+     "published": "2026-12-30T13:21:19+01:00",
+     "matched_on": "wirtz",
+     "kind": "general",
+     "excerpt": ""
     }
    ]
   },
@@ -1287,7 +1286,7 @@
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 89,
+   "evidence_count": 87,
    "source_count": 20,
    "latest_evidence": "2026-12-30T14:45:00+00:00",
    "official_source_found": true,
@@ -1605,7 +1604,7 @@
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 45,
+   "evidence_count": 43,
    "source_count": 13,
    "latest_evidence": "2026-12-30T15:30:00+00:00",
    "official_source_found": true,
@@ -1745,7 +1744,7 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 15,
+   "evidence_count": 14,
    "source_count": 4,
    "latest_evidence": "2026-12-27T18:40:00+00:00",
    "official_source_found": false,
