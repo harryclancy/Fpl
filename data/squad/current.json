@@ -1,18 +1,19 @@
 {
  "note": "The manager's actual squad, fetched where the FPL API is reachable and committed so research sessions can read it. `confirmed_for_gameweek` is the gameweek FPL had published picks for — a squad is only current relative to a deadline, and advice built on a stale one is advice for a team nobody owns.",
  "team_id": 5617068,
- "confirmed_for_gameweek": 18,
- "planning_gameweek": 19,
- "fetched_at": "2027-01-01T03:52:05+00:00",
- "bank": 0.0,
- "team_value": 103.6,
- "selling_value_total": 103.6,
+ "confirmed_for_gameweek": 19,
+ "planning_gameweek": 20,
+ "fetched_at": "2027-01-01T21:36:08+00:00",
+ "bank": 0.1,
+ "team_value": 103.5,
+ "selling_value_total": 103.4,
  "selling_value_shortfall": 0.0,
  "selling_value_basis": "exact",
  "free_transfers": 3,
  "chips_used": [
   "3xc",
-  "wildcard"
+  "wildcard",
+  "bboost"
  ],
  "squad": [
   {
@@ -24,7 +25,7 @@
    "team": "ARS",
    "position": "GKP",
    "price": 6.2,
-   "selected_by_percent": 42.8,
+   "selected_by_percent": 42.6,
    "status": "a",
    "is_captain": false,
    "is_vice_captain": false,
@@ -39,7 +40,7 @@
    "team": "BHA",
    "position": "DEF",
    "price": 5.9,
-   "selected_by_percent": 56.8,
+   "selected_by_percent": 57.4,
    "status": "a",
    "is_captain": false,
    "is_vice_captain": false,
@@ -69,7 +70,7 @@
    "team": "LEE",
    "position": "DEF",
    "price": 5.6,
-   "selected_by_percent": 17.6,
+   "selected_by_percent": 18.1,
    "status": "a",
    "is_captain": false,
    "is_vice_captain": false,
@@ -84,7 +85,7 @@
    "team": "BHA",
    "position": "MID",
    "price": 6.4,
-   "selected_by_percent": 49.2,
+   "selected_by_percent": 49.5,
    "status": "a",
    "is_captain": false,
    "is_vice_captain": false,
@@ -99,7 +100,7 @@
    "team": "CHE",
    "position": "MID",
    "price": 9.5,
-   "selected_by_percent": 16.1,
+   "selected_by_percent": 15.7,
    "status": "a",
    "is_captain": false,
    "is_vice_captain": false,
@@ -114,7 +115,7 @@
    "team": "NFO",
    "position": "MID",
    "price": 7.9,
-   "selected_by_percent": 12.9,
+   "selected_by_percent": 12.8,
    "status": "a",
    "is_captain": false,
    "is_vice_captain": false,
@@ -129,7 +130,7 @@
    "team": "BOU",
    "position": "MID",
    "price": 6.6,
-   "selected_by_percent": 23.7,
+   "selected_by_percent": 21.7,
    "status": "a",
    "is_captain": false,
    "is_vice_captain": false,
@@ -144,22 +145,22 @@
    "team": "LIV",
    "position": "MID",
    "price": 8.1,
-   "selected_by_percent": 37.7,
+   "selected_by_percent": 39.2,
    "status": "a",
    "is_captain": false,
    "is_vice_captain": false,
    "on_bench": false
   },
   {
-   "id": 106,
-   "selling_price": 8.0,
+   "id": 165,
+   "selling_price": 7.8,
    "selling_price_basis": "exact",
    "purchase_price": 0.0,
-   "name": "Thiago",
-   "team": "BRE",
+   "name": "João Pedro",
+   "team": "CHE",
    "position": "FWD",
-   "price": 8.0,
-   "selected_by_percent": 13.5,
+   "price": 7.8,
+   "selected_by_percent": 41.2,
    "status": "a",
    "is_captain": false,
    "is_vice_captain": true,
@@ -189,11 +190,11 @@
    "team": "TOT",
    "position": "GKP",
    "price": 3.8,
-   "selected_by_percent": 12.1,
+   "selected_by_percent": 11.9,
    "status": "i",
    "is_captain": false,
    "is_vice_captain": false,
-   "on_bench": true
+   "on_bench": false
   },
   {
    "id": 112,
@@ -204,11 +205,11 @@
    "team": "TOT",
    "position": "DEF",
    "price": 5.1,
-   "selected_by_percent": 18.7,
+   "selected_by_percent": 18.9,
    "status": "a",
    "is_captain": false,
    "is_vice_captain": false,
-   "on_bench": true
+   "on_bench": false
   },
   {
    "id": 249,
@@ -219,11 +220,11 @@
    "team": "EVE",
    "position": "FWD",
    "price": 5.6,
-   "selected_by_percent": 8.8,
+   "selected_by_percent": 8.4,
    "status": "a",
    "is_captain": false,
    "is_vice_captain": false,
-   "on_bench": true
+   "on_bench": false
   },
   {
    "id": 31,
@@ -234,11 +235,11 @@
    "team": "ARS",
    "position": "DEF",
    "price": 4.4,
-   "selected_by_percent": 13.8,
+   "selected_by_percent": 13.6,
    "status": "a",
    "is_captain": false,
    "is_vice_captain": false,
-   "on_bench": true
+   "on_bench": false
   }
  ]
 }
