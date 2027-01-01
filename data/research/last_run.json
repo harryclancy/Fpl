@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 19,
- "ran_at": "2026-12-31T22:41:27+00:00",
- "seconds": 137.7,
+ "ran_at": "2027-01-01T03:50:13+00:00",
+ "seconds": 109.1,
  "sources_attempted": 78,
  "sources_readable": 58,
- "candidates_discovered": 673,
- "substantive_items": 301,
- "duplicates_removed": 27,
- "deeply_analysed": 79,
- "deep_read_failed": 11,
- "corpus_size": 18203,
+ "candidates_discovered": 518,
+ "substantive_items": 163,
+ "duplicates_removed": 6,
+ "deeply_analysed": 89,
+ "deep_read_failed": 1,
+ "corpus_size": 18217,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "58/78 sources returned 301 articles"
+    "58/78 sources returned 163 articles"
    ]
   },
   "blackout": {
@@ -490,8 +490,8 @@
    "player": "Groß",
    "club": "BHA",
    "evidence_count": 6,
-   "source_count": 3,
-   "latest_evidence": "2026-12-31T09:43:00+00:00",
+   "source_count": 2,
+   "latest_evidence": "2026-12-31T16:44:46+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -502,6 +502,7 @@
    "fixtures_assessed": true,
    "dimensions_covered": [
     "fixtures",
+    "fpl advice",
     "injury",
     "match report",
     "set pieces",
@@ -514,6 +515,33 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "Brighton predicted lineup vs. Man Utd: Olivier Boscagli’s return leaves Fabian Hurzeler with decision to make",
+     "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/predicted-lineups/boscagli-hadjam-decision-brighton-predicted-xi-vs-man-united_612232.html",
+     "source": "Sports Mole",
+     "published": "2026-12-31T16:44:46+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Olivier Boscagli has been declared available for Saturday's Premier League meeting with Manchester United at the Amex Stadium, leaving Brighton & Hove Albion boss Fabian Hurzeler with a decision to make at left-back."
+    },
+    {
+     "title": "Man Utd predicted lineup vs. Brighton: Amad Diallo lifeline after Andrey Santos suspension",
+     "url": "https://www.sportsmole.co.uk/football/man-city/predicted-lineups/amad-diallo-lifeline-man-utd-predicted-xi-vs-brighton_612225.html",
+     "source": "Sports Mole",
+     "published": "2026-12-31T16:22:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "A reshuffle prompted by Andrey Santos's suspension could see Amad Diallo earn a recall when Manchester United face Brighton & Hove Albion in their Premier League meeting at the Amex Stadium on Saturday."
+    },
+    {
+     "title": "Brighton & Hove Albion vs Manchester United - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html",
+     "source": "Sports Mole",
+     "published": "2026-12-31T15:57:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole previews Saturday's Premier League clash between Brighton & Hove Albion and Manchester United, including predictions, team news and possible lineups."
+    },
     {
      "title": "Man United injury, suspension list and return dates vs. Brighton: Matheus Cunha, Mason Mount, Matthijs de Ligt latest",
      "url": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/mount-blow-cunha-latest-man-united-injury-suspension-list-vs-brighton_612088.html",
@@ -540,40 +568,13 @@
      "matched_on": "BHA team news",
      "kind": "club team news",
      "excerpt": "Catch up with all the action from Tottenham vs Brighton in the Premier League."
-    },
-    {
-     "title": "Tottenham v Brighton: Confirmed team news and line-ups",
-     "url": "https://www.101greatgoals.com/football/premier-league/tottenham-v-brighton-confirmed-team-news-stream-line-ups/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-29T18:19:45+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Tottenham host Brighton in the Premier League tonight. Get all the team news here..."
-    },
-    {
-     "title": "Tottenham vs Brighton prediction: Roberto De Zerbi to lose against his former side",
-     "url": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
-     "source": "Football365",
-     "published": "2026-12-29T13:39:05+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "All the team news and predictions ahead of the Premier League clash between Tottenham and Brighton."
-    },
-    {
-     "title": "Tottenham vs. Brighton injury, suspension list, predicted XIs",
-     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/team-news/tottenham-vs-brighton-injury-suspension-list-predicted-xis_611905.html",
-     "source": "Sports Mole",
-     "published": "2026-12-28T19:30:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole rounds up the latest Tottenham Hotspur and Brighton & Hove Albion team news ahead of Tuesday's Premier League clash."
     }
    ]
   },
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 43,
+   "evidence_count": 40,
    "source_count": 12,
    "latest_evidence": "2026-12-31T18:20:00+00:00",
    "official_source_found": true,
@@ -691,22 +692,22 @@
      "excerpt": "Thomas Tuchel sprung an upset or two when he announced his England squad for UEFA Nations League meetings with Croatia and Spain last month. Jobe Bellingham and Josh King were the new faces in the squad, the pair having caught the eye for Borussia Dortmund and Fulham, respectively, this season. Bournemouth’s James Hill was later added to the ranks to deputise for Ezri Konsa. The trio’s inclusions "
     },
     {
-     "title": "FPL notes: Palmer loses bonus + Chelsea paper over cracks",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-palmer-loses-bonus-chelsea-paper-over-cracks",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-03T19:30:00+00:00",
+     "title": "Chelsea bosses make decision on Cole Palmer and Morgan Rogers punishment after late-night hotel drama: report",
+     "url": "https://www.fourfourtwo.com/person/player/chelsea-bosses-make-decision-on-cole-palmer-and-morgan-rogers-punishment-after-late-night-hotel-drama-report",
+     "source": "FourFourTwo FPL",
+     "published": "2026-12-10T15:00:00+00:00",
      "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "Chris Richards also sets a DefCon record for unlucky Palace The post FPL notes: Palmer loses bonus + Chelsea paper over cracks appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+     "kind": "transfer",
+     "excerpt": "Remember when you were at primary school and the teachers dealt with two chatty mates distracting each other by keeping them apart? Chelsea signed Morgan Rogers from Aston Villa for a British record transfer fee in the summer, uniting him with a good friend in the distinctive shape of fellow England international Cole Palmer . The pair have been in the spotlight this week after they were reportedl"
     },
     {
-     "title": "Chelsea boss Xabi Alonso urged to ‘drop’ Cole Palmer vs Liverpool as ‘angry’ claim is made",
-     "url": "https://www.football365.com/news/chelsea-xabi-alonso-urged-drop-cole-palmer-liverpool-angry-claim",
-     "source": "Football365",
-     "published": "2026-12-03T16:27:25+00:00",
+     "title": "Alonso insists Chelsea's Palmer is 'ok' after home invasion",
+     "url": "https://www.soccerway.com/news/soccer-premier-league-alonso-provides-update-on-chelsea-s-palmer-after-burglary/tlFu7KdS/",
+     "source": "Soccerway",
+     "published": "2026-12-23T18:52:40+01:00",
      "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "Gabby Agbonlahor insists Chelsea boss Xabi Alonso should drop Cole Palmer in order to get Estevao into his starting XI."
+     "kind": "general",
+     "excerpt": ""
     }
    ]
   },
@@ -991,7 +992,7 @@
   "Wirtz": {
    "player": "Wirtz",
    "club": "LIV",
-   "evidence_count": 30,
+   "evidence_count": 29,
    "source_count": 13,
    "latest_evidence": "2026-12-31T10:45:00+00:00",
    "official_source_found": true,
@@ -1100,15 +1101,6 @@
      "excerpt": "Watch Chelsea vs Liverpool for free from anywhere, in a meeting of two clubs who left it late to beat Premier League strugglers in midweek. Blues manager Xabi Alonso was staring down the barrel of a fourth successive defeat on Wednesday night, only for Levi Colwill and Estevao to strike deep in stoppage time to snatch a 2-1 victory over rock-bottom Crystal Palace. Will it be a false dawn for the S"
     },
     {
-     "title": "FPL notes: Another Wirtz haul, Isak defies rotation but leggy",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/fpl-notes-another-wirtz-haul-isak-defies-rotation-but-leggy",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-03T19:00:00+00:00",
-     "matched_on": "wirtz",
-     "kind": "team news",
-     "excerpt": "Notes from Liverpool 2-1 Sunderland The post FPL notes: Another Wirtz haul, Isak defies rotation but leggy appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
      "title": "Brajan Gruda keen on joining Liverpool, wants to play alongside Florian Wirtz",
      "url": "https://thehardtackle.com/transfer-news/2026/12/28/brajan-gruda-keen-on-joining-liverpool-wants-to-play-alongside-florian-wirtz/",
      "source": "The Hard Tackle",
@@ -1125,6 +1117,15 @@
      "matched_on": "wirtz",
      "kind": "transfer",
      "excerpt": "There weren’t many bright things about last season for Liverpool, but the performances of Dominik Szoboszlai were one of them. The Hungarian was their Player of the Season, scoring 11 goals in all competitions, many of them stunners that highlighted the midfielder’s shooting ability from long range and set pieces. Only a few months on, Szoboszlai is now fighting to prove he belongs in Liverpool’s "
+    },
+    {
+     "title": "Premier League Team of the Week: Marcus Rashford, Morgan Rogers, Florian Wirtz",
+     "url": "https://www.sportsmole.co.uk/football/man-utd/premier-league-team/feature/rashford-redemption-wonderful-wirtz-premier-league-team-of-the-week_612166.html",
+     "source": "Sports Mole",
+     "published": "2026-12-31T09:56:00+00:00",
+     "matched_on": "wirtz",
+     "kind": "general",
+     "excerpt": "Sports Mole picks its Team of the Week from the latest round of Premier League fixtures, including Marcus Rashford, Morgan Rogers and Florian Wirtz."
     }
    ]
   },
@@ -1589,7 +1590,7 @@
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 42,
+   "evidence_count": 41,
    "source_count": 13,
    "latest_evidence": "2026-12-30T15:30:00+00:00",
    "official_source_found": true,
@@ -1729,7 +1730,7 @@
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 13,
+   "evidence_count": 12,
    "source_count": 4,
    "latest_evidence": "2026-12-27T18:40:00+00:00",
    "official_source_found": false,
@@ -1745,7 +1746,6 @@
     "fpl advice",
     "injury",
     "match report",
-    "press conference",
     "set pieces",
     "statistics",
     "tactics",
@@ -1847,19 +1847,19 @@
      "excerpt": "Thomas Tuchel sprung an upset or two when he announced his England squad for UEFA Nations League meetings with Croatia and Spain last month. Jobe Bellingham and Josh King were the new faces in the squad, the pair having caught the eye for Borussia Dortmund and Fulham, respectively, this season. Bournemouth’s James Hill was later added to the ranks to deputise for Ezri Konsa. The trio’s inclusions "
     },
     {
-     "title": "What to do with Calafiori/Konsa, Jackson’s mins + captaincy: FPL Q&A",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/03/what-to-do-with-calafiori-konsa-jacksons-mins-captaincy-fpl-qa",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-03T21:55:00+00:00",
-     "matched_on": "konsa",
-     "kind": "team news",
-     "excerpt": "Five-time top 1k finisher Tom Freeman answers your questions The post What to do with Calafiori/Konsa, Jackson’s mins + captaincy: FPL Q&A appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
      "title": "Mikel Arteta reaction: What did Arsenal boss say on home loss to Real Madrid, Konsa sub, conceding goals?",
      "url": "https://www.nbcsports.com/soccer/news/mikel-arteta-reaction-what-did-arsenal-boss-say-after-home-loss-to-real-madrid",
      "source": "NBC Sports Rotoworld PL",
      "published": "2026-12-09T18:06:00-05:00",
+     "matched_on": "konsa",
+     "kind": "general",
+     "excerpt": ""
+    },
+    {
+     "title": "Kylian Mbappe toys with Ezri Konsa, scores off world-class dribble in Arsenal vs Real Madrid",
+     "url": "https://www.nbcsports.com/soccer/news/kylian-mbappe-toys-with-ezri-konsa-scores-off-world-class-dribble-in-arsenal-vs-real-madrid",
+     "source": "NBC Sports Rotoworld PL",
+     "published": "2026-12-09T17:44:00-05:00",
      "matched_on": "konsa",
      "kind": "general",
      "excerpt": ""
