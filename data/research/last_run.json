@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
- "gameweek": 19,
- "ran_at": "2027-01-01T13:43:54+00:00",
- "seconds": 131.1,
+ "gameweek": 20,
+ "ran_at": "2027-01-01T22:47:00+00:00",
+ "seconds": 150.5,
  "sources_attempted": 78,
- "sources_readable": 59,
- "candidates_discovered": 603,
- "substantive_items": 244,
- "duplicates_removed": 23,
- "deeply_analysed": 85,
- "deep_read_failed": 5,
- "corpus_size": 18209,
+ "sources_readable": 58,
+ "candidates_discovered": 647,
+ "substantive_items": 293,
+ "duplicates_removed": 36,
+ "deeply_analysed": 80,
+ "deep_read_failed": 10,
+ "corpus_size": 18167,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,14 +18,14 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "59/78 sources returned 244 articles"
+    "58/78 sources returned 293 articles"
    ]
   },
   "blackout": {
    "ok": true,
    "headline": "",
    "reasons": [
-    "2/2 bellwether players evidenced"
+    "3/3 bellwether players evidenced"
    ]
   },
   "coverage": {
@@ -44,6 +44,7 @@
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
   "Draft Fantasy: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
+  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "FPL Ranker: HTTP 402 for https://fplranker.com/sitemap.xml",
   "FPL Rotation Planner: nothing published in the last 10 days",
@@ -61,9 +62,9 @@
   "Raya": {
    "player": "Raya",
    "club": "ARS",
-   "evidence_count": 6,
+   "evidence_count": 7,
    "source_count": 3,
-   "latest_evidence": "2026-12-28T15:35:38+00:00",
+   "latest_evidence": "2027-01-01T15:17:18+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -87,6 +88,15 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "Buy, Hold, Sell - or AVOID: FPL expert reveals New Year transfers cheat sheet",
+     "url": "https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-new-year-transfers-cheat-sheet",
+     "source": "FourFourTwo FPL",
+     "published": "2027-01-01T15:17:18+00:00",
+     "matched_on": "raya",
+     "kind": "team news",
+     "excerpt": "Gameweek 19 brings a short turnaround, leaving little time to react. Here is a summary of the recommended moves on the most discussed players, with a clear verdict on each. David Raya: The most sold goalkeeper of the week. Arsenal have not kept a clean sheet in eight games, so the defence is under scrutiny, but they remain first for Expected Goals Conceded (xGC) and the bookmakers give them a 53% "
+    },
     {
      "title": "Watch Crystal Palace vs Arsenal for Free: Live streams",
      "url": "https://www.fourfourtwo.com/competition/watch-crystal-palace-vs-arsenal-premier-league-2026-27-free",
@@ -573,7 +583,7 @@
   "Palmer": {
    "player": "Palmer",
    "club": "CHE",
-   "evidence_count": 40,
+   "evidence_count": 39,
    "source_count": 12,
    "latest_evidence": "2026-12-31T18:20:00+00:00",
    "official_source_found": true,
@@ -682,15 +692,6 @@
      "excerpt": "Watch Chelsea vs Liverpool for free from anywhere, in a meeting of two clubs who left it late to beat Premier League strugglers in midweek. Blues manager Xabi Alonso was staring down the barrel of a fourth successive defeat on Wednesday night, only for Levi Colwill and Estevao to strike deep in stoppage time to snatch a 2-1 victory over rock-bottom Crystal Palace. Will it be a false dawn for the S"
     },
     {
-     "title": "Eberechi Eze is running out of road at Arsenal with his England residency now on borrowed time",
-     "url": "https://www.fourfourtwo.com/person/player/eberechi-eze-is-running-out-of-road-at-arsenal-with-his-england-residency-now-on-borrowed-time",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-04T07:00:00+00:00",
-     "matched_on": "palmer",
-     "kind": "team news",
-     "excerpt": "Thomas Tuchel sprung an upset or two when he announced his England squad for UEFA Nations League meetings with Croatia and Spain last month. Jobe Bellingham and Josh King were the new faces in the squad, the pair having caught the eye for Borussia Dortmund and Fulham, respectively, this season. Bournemouth’s James Hill was later added to the ranks to deputise for Ezri Konsa. The trio’s inclusions "
-    },
-    {
      "title": "Chelsea bosses make decision on Cole Palmer and Morgan Rogers punishment after late-night hotel drama: report",
      "url": "https://www.fourfourtwo.com/person/player/chelsea-bosses-make-decision-on-cole-palmer-and-morgan-rogers-punishment-after-late-night-hotel-drama-report",
      "source": "FourFourTwo FPL",
@@ -707,6 +708,15 @@
      "matched_on": "palmer",
      "kind": "general",
      "excerpt": ""
+    },
+    {
+     "title": "Jesse Palmer Talks Sam Hartman As ‘The Bachelor’! Plus, Bucky Irving, LeBron Conspiracies and NFL Week 15",
+     "url": "https://www.si.com/nfl/video/jesse-palmer-talks-sam-hartman-as-bachelor-plus-bucky-irving-lebron-conspiracies?utm_source=RSS",
+     "source": "Sports Illustrated FPL",
+     "published": "2026-12-17T21:01:03+00:00",
+     "matched_on": "palmer",
+     "kind": "general",
+     "excerpt": "Broads … we are SO excited for today’s show because Jesse Palmer, former NFL quarterback, college football analyst and host of ABC’s “The Bachelor” is on the pod today!!!!! He joined us to discuss his new collaboration with Barefoot Wine, but you know we"
     }
    ]
   },
@@ -715,7 +725,7 @@
    "club": "NFO",
    "evidence_count": 69,
    "source_count": 15,
-   "latest_evidence": "2026-12-31T17:15:53-05:00",
+   "latest_evidence": "2027-01-01T22:43:18+01:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -853,9 +863,9 @@
   "Tavernier": {
    "player": "Tavernier",
    "club": "BOU",
-   "evidence_count": 14,
+   "evidence_count": 15,
    "source_count": 5,
-   "latest_evidence": "2026-12-31T02:10:00+00:00",
+   "latest_evidence": "2027-01-01T18:00:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -878,6 +888,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Goal of the Month: December 2026 Nominees",
+     "url": "https://www.wearehullcity.co.uk/news/2027/january/01/goal-of-the-month-december-2026-nominees/",
+     "source": "Hull City",
+     "published": "2027-01-01T18:00:00+00:00",
+     "matched_on": "tavernier",
+     "kind": "team news",
+     "excerpt": "It’s time to vote for your Goal of the Month for December! Scoring seven times in the final month of 2026, the Tigers earned an impressive seven points in December, with highlights including defeating high-flying AFC Bournemouth and in-form Tottenham Hotspur, along with earning a point on Boxing Day against Liverpool. Here are your nominations for December Goal of the Month: Lucas Gourna v AFC Bou"
+    },
     {
      "title": "FPL notes: Hill injury boost, Tavernier a sub + Kluivert still on pens",
      "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-notes-hill-injury-boost-tavernier-a-sub-kluivert-still-on-pens",
@@ -976,25 +995,16 @@
      "matched_on": "tavernier",
      "kind": "team news",
      "excerpt": "AFC Bournemouth’s record-breaking 12-match unbeaten run came to an end when they suffered a 2-0 defeat at the hands of Premier League newcomers Hull City on Saturday. The Tigers, promoted after winning the Championship play-off last season, triumphed thanks to goals in either half from Lucas Gourna-Douath and substitute Mohamed Belloumi. Marco Rose’s team were thwarted by a string of fine saves fr"
-    },
-    {
-     "title": "3pm team news: Jackson + Tavernier start, Man Utd game delayed",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/05/3pm-team-news-jackson-starts-man-utd-game-delayed",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-05T14:30:00+00:00",
-     "matched_on": "tavernier",
-     "kind": "team news",
-     "excerpt": "There were four 3pm matches scheduled today - but one is in doubt The post 3pm team news: Jackson + Tavernier start, Man Utd game delayed appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
   "Wirtz": {
    "player": "Wirtz",
    "club": "LIV",
-   "evidence_count": 30,
-   "source_count": 13,
+   "evidence_count": 28,
+   "source_count": 12,
    "latest_evidence": "2027-01-01T11:30:44+00:00",
-   "official_source_found": true,
+   "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
    "starting_status_assessed": true,
@@ -1128,12 +1138,12 @@
     }
    ]
   },
-  "Thiago": {
-   "player": "Thiago",
-   "club": "BRE",
-   "evidence_count": 28,
-   "source_count": 12,
-   "latest_evidence": "2026-12-30T22:40:54+01:00",
+  "João Pedro": {
+   "player": "João Pedro",
+   "club": "CHE",
+   "evidence_count": 85,
+   "source_count": 16,
+   "latest_evidence": "2027-01-01T21:11:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1159,112 +1169,112 @@
    "researched": true,
    "items": [
     {
-     "title": "FPL notes: Ipswich improve, Dango off early + Thiago blank",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/28/fpl-notes-ipswich-improve-dango-off-early-thiago-blanks",
+     "title": "Chelsea predicted lineup vs. Newcastle: Joao Pedro set to start as Estevao Willian's involvement hangs in the balance",
+     "url": "https://www.sportsmole.co.uk/football/chelsea/top-four-race/predicted-lineups/joao-pedro-back-estevao-call-how-chelsea-could-line-up-against-newcastle_612330.html",
+     "source": "Sports Mole",
+     "published": "2027-01-01T21:11:00+00:00",
+     "matched_on": "joao pedro",
+     "kind": "team news",
+     "excerpt": "Joao Pedro is tipped to reclaim his starting berth while Estevao Willian faces an uncertain wait ahead of Chelsea's meeting with Newcastle United - here is how the Blues could line up in Sunday's Premier League fixture."
+    },
+    {
+     "title": "FPL notes: Alonso on Pedro’s fitness, Rogers haul + set-piece joy",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-notes-alonso-on-pedros-fitness-rogers-haul",
      "source": "Fantasy Football Scout",
-     "published": "2026-12-28T04:00:00+00:00",
-     "matched_on": "thiago",
+     "published": "2026-12-31T03:45:00+00:00",
+     "matched_on": "pedro",
      "kind": "team news",
-     "excerpt": "FPL takeaways from Ipswich 0-0 Brentford The post FPL notes: Ipswich improve, Dango off early + Thiago blank appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+     "excerpt": "Chelsea score three set-piece goals as Ipswich are brought back to earth with a bump The post FPL notes: Alonso on Pedro’s fitness, Rogers haul + set-piece joy appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
-     "title": "Jackson + Isak out, Pedro + Thiago in? Ranking the best FPL forwards",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/26/jackson-isak-out-pedro-thiago-in-ranking-the-best-fpl-forwards",
+     "title": "Ipswich Town vs. Chelsea team news: Joao Pedro decision made as Blues teenager handed shock start",
+     "url": "https://www.sportsmole.co.uk/football/chelsea/news/ipswich-chelsea-starting-lineups-confirmed-alonso-hands-shock-start-to-blues-teenager_612125.html",
+     "source": "Sports Mole",
+     "published": "2026-12-30T19:02:00+00:00",
+     "matched_on": "joao pedro",
+     "kind": "team news",
+     "excerpt": "Ipswich Town and Chelsea announce their starting lineups for Wednesday's Premier League fixture at Portman Road."
+    },
+    {
+     "title": "Team news for Liverpool encounter",
+     "url": "https://avfc.co.uk/news/2026/december/29/prematch-team-news-for-liverpool-encounter/",
+     "source": "Aston Villa",
+     "published": "2026-12-29T14:10:00+00:00",
+     "matched_on": "joao",
+     "kind": "team news",
+     "excerpt": "Fixtures Aston Villa Vs. Liverpool - Wed, Dec 30 2026, 20:15 Unai Emery will check on the availability of Alysson and Victor Lindelöf ahead of Aston Villa’s clash against Liverpool. Brazilian winger Alysson missed our Boxing Day victory over Leeds United, while centre-back Lindelöf has been forced to sit out of the club’s last two matches due to injury. João Gomes serves the final game of his two-"
+    },
+    {
+     "title": "Chelsea news: Xabi Alonso hails 'very versatile' Joao Pedro as one of world's best strikers",
+     "url": "https://www.sportsmole.co.uk/football/chelsea/feature/xabi-alonso-hails-very-versatile-joao-pedro-as-one-of-worlds-best-strikers_612003.html",
+     "source": "Sports Mole",
+     "published": "2026-12-29T06:07:04+00:00",
+     "matched_on": "joao pedro",
+     "kind": "team news",
+     "excerpt": "Chelsea manager Xabi Alonso explains why Joao Pedro is so talented after a hat-trick, but a knee problem leaves a fitness doubt."
+    },
+    {
+     "title": "Chelsea predicted lineup vs. Ipswich: Xabi Alonso faces Joao Pedro fitness wait and Levi Colwill decision",
+     "url": "https://www.sportsmole.co.uk/football/chelsea/top-four-race/predicted-lineups/pedro-colwill-calls-how-chelsea-could-line-up-against-ipswich_612000.html",
+     "source": "Sports Mole",
+     "published": "2026-12-29T04:21:09+00:00",
+     "matched_on": "joao pedro",
+     "kind": "team news",
+     "excerpt": "Xabi Alonso faces major selection calls over Joao Pedro and Levi Colwill ahead of Chelsea's trip to Ipswich Town. Here is how the Blues could line up in Wednesday's Premier League clash."
+    },
+    {
+     "title": "Joao Pedro injury latest – and why we won’t get an Alonso update",
+     "url": "https://www.fantasyfootballscout.co.uk/2026/12/29/joao-pedro-injury-latest-and-why-we-wont-get-an-alonso-update",
      "source": "Fantasy Football Scout",
-     "published": "2026-12-26T10:00:00+00:00",
-     "matched_on": "thiago",
+     "published": "2026-12-29T01:00:00+00:00",
+     "matched_on": "joao pedro",
      "kind": "team news",
-     "excerpt": "It's all about forwards in the FPL transfer market this week The post Jackson + Isak out, Pedro + Thiago in? Ranking the best FPL forwards appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+     "excerpt": "Reports suggest the Brazilian striker has \"avoided serious injury\" The post Joao Pedro injury latest – and why we won’t get an Alonso update appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     },
     {
-     "title": "FPL notes: Kelleher ban, Thiago close + more Barnes joy",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/20/fpl-notes-kelleher-ban-thiago-close-more-barnes-joy",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-20T10:30:00+00:00",
-     "matched_on": "thiago",
+     "title": "Chelsea injury news: Joao Pedro 'update' emerges amid fears over knee issue",
+     "url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/chelsea-given-pedro-injury-update-ahead-of-ipswich-game_611991.html",
+     "source": "Sports Mole",
+     "published": "2026-12-28T21:33:43+00:00",
+     "matched_on": "joao pedro",
      "kind": "team news",
-     "excerpt": "Newcastle United’s resurgence continued with a fourth win in five Gameweeks on Saturday. In beating Brentford 4-1 in ... The post FPL notes: Kelleher ban, Thiago close + more Barnes joy appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+     "excerpt": "Chelsea allegedly receive an important update after Joao Pedro suffered a knee issue against Coventry City on Sunday."
     },
     {
-     "title": "Igor Thiago on overcoming setbacks in his early days at Brentford",
-     "url": "https://www.fourfourtwo.com/person/player/i-thought-brentford-was-a-club-outside-london-i-knew-nothing-i-had-knee-problems-in-my-first-season-so-played-a-lot-of-pool-with-keith-andrews-he-got-annoyed-with-me-because-i-beat-him-igor-thiago-on-his-early-days-at-brentford",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-19T17:00:00+00:00",
-     "matched_on": "thiago",
-     "kind": "team news",
-     "excerpt": "Igor Thiago is enjoying a prolific season with Brentford, where he has established himself as one of the Premier League's most exciting attacking talents. But the Brazilian striker's journey to this point was far from straightforward. Thiago arrived in west London with little knowledge of his new home, with an injury disrupting his first season and threatening to derail his adaptation to his new l"
-    },
-    {
-     "title": "FPL notes: Why Ajer missed out, Thiago sitters + lucky Bees?",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/14/fpl-notes-why-ajer-missed-out-thiago-sitters-lucky-bees",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-14T05:00:00+00:00",
-     "matched_on": "thiago",
-     "kind": "team news",
-     "excerpt": "Fantasy notes from Fulham 0-2 Brentford The post FPL notes: Why Ajer missed out, Thiago sitters + lucky Bees? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Jackson to Thiago? Is it time to buy Sunderland players? FPL Q&A",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/10/jackson-to-thiago-is-it-time-to-buy-sunderland-players-fpl-qa",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-10T18:15:00+00:00",
-     "matched_on": "thiago",
-     "kind": "team news",
-     "excerpt": "Five-time top 1k finisher Tom Freeman answers your questions The post Jackson to Thiago? Is it time to buy Sunderland players? FPL Q&A appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Mauricio Pochettino's seven players to ‘save’ Manchester United’s season revealed: report",
-     "url": "https://www.fourfourtwo.com/team/mauricio-pochettinos-seven-players-to-save-manchester-uniteds-season-revealed-report",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-08T13:24:38+00:00",
-     "matched_on": "thiago",
-     "kind": "team news",
-     "excerpt": "Manchester United are reportedly planning to make waves in the January window. New United manager Mauricio Pochettino is aiming to freshen up his relegation-threatened squad with multiple additions that will also contain long-term solutions. The Argentine has set his sights on up to seven signings in the upcoming market which are believed to ‘save’ the 20-time English champions’ increasingly ailin"
-    },
-    {
-     "title": "FPL notes: Thiago risk v reward, 1,000 FPL points for Haaland",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/07/fpl-notes-thiago-risk-v-reward-1000-fpl-points-for-haaland",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-07T16:30:00+00:00",
-     "matched_on": "thiago",
-     "kind": "team news",
-     "excerpt": "A look at Brentford 1-1 Man City The post FPL notes: Thiago risk v reward, 1,000 FPL points for Haaland appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Match reports brentford 3 chelsea 0 premier league jaidon anthony igor thiago fabio carvalho",
-     "url": "https://www.brentfordfc.com/en/news/article/match-reports-brentford-3-chelsea-0-premier-league-jaidon-anthony-igor-thiago-fabio-carvalho",
-     "source": "Brentford",
-     "published": "",
-     "matched_on": "thiago",
+     "title": "Joao Pedro injury news, latest update on Chelsea superstar who came off after scoring hat trick at Coventry",
+     "url": "https://www.nbcsports.com/soccer/news/joao-pedro-injury-news-latest-update-on-chelsea-superstar-who-came-off-after-scoring-hat-trick-at-coventry",
+     "source": "NBC Sports Rotoworld PL",
+     "published": "2026-12-28T07:57:00-05:00",
+     "matched_on": "joao pedro",
      "kind": "team news",
      "excerpt": ""
     },
     {
-     "title": "Real Madrid transfer news: Los Blancos 'approve' Thiago Pitarch loan exit after Jose Mourinho U-turn",
-     "url": "https://www.sportsmole.co.uk/football/real-madrid/transfer-talk/news/real-madrid-approve-pitarch-loan-exit-after-mourinho-u-turn_611997.html",
+     "title": "Chelsea injury news: Joao Pedro's treble sparks joy before a troubling knee scare",
+     "url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/joao-pedro-injury-festive-blow-looms-for-alonso_611930.html",
      "source": "Sports Mole",
-     "published": "2026-12-29T01:15:00+00:00",
-     "matched_on": "thiago",
-     "kind": "transfer",
-     "excerpt": "Real Madrid reportedly approves Thiago Pitarch's loan exit after Los Blancos boss Jose Mourinho makes a U-turn over his January stance."
+     "published": "2026-12-28T00:26:02+00:00",
+     "matched_on": "joao pedro",
+     "kind": "team news",
+     "excerpt": "Xabi Alonso left waiting after Joao Pedro's knee scare in Chelsea's win at Coventry City away from"
     },
     {
-     "title": "Manchester United make approach for Igor Thiago move, price revealed",
-     "url": "https://thehardtackle.com/transfer-news/2026/12/26/manchester-united-make-approach-for-igor-thiago-move-price-revealed/",
-     "source": "The Hard Tackle",
-     "published": "2026-12-26T15:51:43+00:00",
-     "matched_on": "thiago",
-     "kind": "transfer",
-     "excerpt": "Manchester United are considering an approach for Igor Thiago to solve the problematic centre-forward position ahead of January The post Manchester United make approach for Igor Thiago move, price revealed appeared first on TheHardTackle.com ."
+     "title": "Chelsea injury, suspension list and return dates vs. Ipswich: Joao Pedro, Reece James latest",
+     "url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html",
+     "source": "Sports Mole",
+     "published": "2026-12-27T22:52:45+00:00",
+     "matched_on": "joao pedro",
+     "kind": "team news",
+     "excerpt": "Joao Pedro is a major doubt for Wednesday's trip to Ipswich Town after his hat-trick heroics against Coventry City, while Reece James remains out. Sports Mole rounds up Chelsea's injury and suspension news."
     },
     {
-     "title": "Man Utd want 30-goal Premier League striker as first Pochettino signing in January",
-     "url": "https://www.football365.com/news/man-utd-thiago-brentford-transfer-first-pochettino-signing",
-     "source": "Football365",
-     "published": "2026-12-21T14:17:14+00:00",
-     "matched_on": "thiago",
-     "kind": "transfer",
-     "excerpt": "Man Utd have made an enquiry to sign Brentford striker Igor Thiago ahead of the January transfer window, according to reports."
+     "title": "Coventry City 1-3 Chelsea",
+     "url": "https://www.ccfc.co.uk/news/2026/december/27/coventry-city-1-3-chelsea-/",
+     "source": "Coventry City",
+     "published": "2026-12-27T17:19:50+00:00",
+     "matched_on": "joao pedro",
+     "kind": "team news",
+     "excerpt": "Coventry’s penultimate home game of 2026 saw Chelsea take all three points away from the Coventry Building Society Arena. TEAM NEWS Head Coach Frank Lampard was up against his old side as a manager for the first time since his stint as Everton boss in 2022. He made three changes to the team that faced Bournemouth last week. Tatsuhiro Sakamoto, Yann Gboho, and Sidiki Cherif were elevated to the sta"
     }
    ]
   },
@@ -1273,7 +1283,7 @@
    "club": "MCI",
    "evidence_count": 89,
    "source_count": 21,
-   "latest_evidence": "2027-01-01T13:30:00+00:00",
+   "latest_evidence": "2027-01-01T15:29:42+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1298,6 +1308,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "From Erling Haaland to Jadon Sancho: Where are football's wonderkids of 2017 now?",
+     "url": "https://www.sportsmole.co.uk/football/real-madrid/feature/haaland-sancho-and-footballs-2017-wonderkids-where-are-they-now_612309.html",
+     "source": "Sports Mole",
+     "published": "2027-01-01T15:29:42+00:00",
+     "matched_on": "haaland",
+     "kind": "team news",
+     "excerpt": "From Erling Haaland to Jadon Sancho, Sports Mole revisits The Guardian's Next Generation 2017 selection and discovers where its brightest talents are now."
+    },
     {
      "title": "FPL Gameweek 19 Guide 2026/27: Best Transfers, Rotation Risks And Captain Picks",
      "url": "https://tacticalfootballanalysis.com/fpl-gameweek-19-guide-2026-27-rotation-transfers-and-captaincy/",
@@ -1396,15 +1415,6 @@
      "matched_on": "haaland",
      "kind": "team news",
      "excerpt": "Manchester City are eager to exude confidence with regards to their imminent appeal against 114 Premier League charges, but there's no denying they face an uncertain immediate future. Man City could be slapped with a range of possible sanctions if the guilty verdicts are upheld on appeal, with many potential outcomes likely to come with the knock-on effect of losing key players. Erling Haaland is "
-    },
-    {
-     "title": "FPL notes: Haaland scores again + why Anderson was subbed",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/09/fpl-notes-haaland-scores-again-why-anderson-was-subbed",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-09T16:40:00+00:00",
-     "matched_on": "haaland",
-     "kind": "team news",
-     "excerpt": "Champions League notes from Barcelona 2-1 Man City The post FPL notes: Haaland scores again + why Anderson was subbed appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
@@ -1412,10 +1422,10 @@
    "player": "Dubravka",
    "club": "TOT",
    "evidence_count": 6,
-   "source_count": 3,
-   "latest_evidence": "2026-12-31T08:04:09+00:00",
-   "official_source_found": true,
-   "fpl_source_found": true,
+   "source_count": 1,
+   "latest_evidence": "2027-01-01T10:31:25+00:00",
+   "official_source_found": false,
+   "fpl_source_found": false,
    "team_news_found": true,
    "starting_status_assessed": true,
    "injury_status_assessed": true,
@@ -1426,7 +1436,6 @@
     "fixtures",
     "injury",
     "match report",
-    "set pieces",
     "statistics",
     "tactics",
     "team news",
@@ -1436,6 +1445,42 @@
    "priority": "high",
    "researched": true,
    "items": [
+    {
+     "title": "Tottenham predicted lineup vs. Man City: No Omar Marmoush, Williams-Barnett returns",
+     "url": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/no-marmoush-predicted-spurs-xi-vs-man-city_612288.html",
+     "source": "Sports Mole",
+     "published": "2027-01-01T10:31:25+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Tottenham Hotspur will be without Omar Marmoush against Manchester City this weekend - how could Spurs line up without him?"
+    },
+    {
+     "title": "Man City predicted lineup vs. Tottenham: Gianluigi Donnarumma, Geronimo Rulli call made",
+     "url": "https://www.sportsmole.co.uk/football/man-city/predicted-lineups/rulli-or-donnarumma-man-city-predicted-xi-vs-spurs_612286.html",
+     "source": "Sports Mole",
+     "published": "2027-01-01T10:20:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Geronimo Rulli is expected to start over Gianluigi Donnarumma when Manchester City play Tottenham Hotspur - here is Sports Mole's complete predicted XI for Enzo Maresca's side."
+    },
+    {
+     "title": "Manchester City vs Tottenham Hotspur - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/man-city/preview/man-city-vs-spurs-prediction-team-news-lineups_612253.html",
+     "source": "Sports Mole",
+     "published": "2027-01-01T10:10:00+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole previews Sunday's Premier League clash between Manchester City and Tottenham Hotspur, including predictions, team news and possible lineups."
+    },
+    {
+     "title": "San Antonio Spurs vs. Washington Wizards: Player props, injury report and prediction | NBA",
+     "url": "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/preview/san-antonio-spurs-vs-washington-wizards-player-props-injury-report-and-prediction--nba_612285.html",
+     "source": "Sports Mole",
+     "published": "2027-01-01T10:09:55+00:00",
+     "matched_on": "TOT team news",
+     "kind": "club team news",
+     "excerpt": "San Antonio Spurs vs Washington Wizards prediction, player props, injury report and team news as Victor Wembanyama takes his historic scoring run to Washington."
+    },
     {
      "title": "Liverpool, Tottenham 'approach' Juventus over Gleison Bremer as January stance emerges",
      "url": "https://www.sportsmole.co.uk/football/liverpool/transfer-talk/news/liverpool-make-enquiries-about-juventus-defender_612157.html",
@@ -1453,42 +1498,6 @@
      "matched_on": "TOT team news",
      "kind": "club team news",
      "excerpt": "Hornets vs Spurs prediction, player props and injury report as Wembanyama's side visit in-form Charlotte on Thursday."
-    },
-    {
-     "title": "Tottenham 1-1 Brighton: Marmoush ends goal drought as Spurs squander chances",
-     "url": "https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-29T21:28:04+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Catch up with all the action from Tottenham vs Brighton in the Premier League."
-    },
-    {
-     "title": "Spurs 1 Albion 1: Kostoulas scores his tenth of the season",
-     "url": "https://www.brightonandhovealbion.com/media-article/spurs-1-albion-1-premier-league-match-report-december-2026",
-     "source": "Brighton & Hove Albion",
-     "published": "2026-12-29T21:20:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "A battling point to end the year for Fabian Hurzeler's side."
-    },
-    {
-     "title": "Tottenham v Brighton: Confirmed team news and line-ups",
-     "url": "https://www.101greatgoals.com/football/premier-league/tottenham-v-brighton-confirmed-team-news-stream-line-ups/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-29T18:19:45+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Tottenham host Brighton in the Premier League tonight. Get all the team news here..."
-    },
-    {
-     "title": "Team news: One change against Spurs",
-     "url": "https://www.brightonandhovealbion.com/media-article/team-news-one-change-against-spurs-december-2026",
-     "source": "Brighton & Hove Albion",
-     "published": "2026-12-29T18:15:00+00:00",
-     "matched_on": "TOT team news",
-     "kind": "club team news",
-     "excerpt": "Jaouen Hadjam comes in for Olivier Boscagli"
     }
    ]
   },
@@ -1589,9 +1598,9 @@
   "Barry": {
    "player": "Barry",
    "club": "EVE",
-   "evidence_count": 41,
+   "evidence_count": 43,
    "source_count": 13,
-   "latest_evidence": "2026-12-30T15:30:00+00:00",
+   "latest_evidence": "2027-01-01T19:40:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1616,6 +1625,24 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Leeds v Everton team news: Barry benched again",
+     "url": "https://www.fantasyfootballscout.co.uk/2027/01/01/leeds-v-everton-team-news-barry-benched-again",
+     "source": "Fantasy Football Scout",
+     "published": "2027-01-01T19:40:00+00:00",
+     "matched_on": "barry",
+     "kind": "team news",
+     "excerpt": "It's one change apiece at Elland Road this evening The post Leeds v Everton team news: Barry benched again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
+    },
+    {
+     "title": "Moyes Makes One Change For Leeds Clash",
+     "url": "https://www.evertonfc.com/news/2027/january/01/everton-team-news-for-leeds-clash/",
+     "source": "Everton",
+     "published": "2027-01-01T18:45:00+00:00",
+     "matched_on": "barry",
+     "kind": "team news",
+     "excerpt": "Merlin Röhl returns to Everton's starting line-up for the New Year's Day clash with Leeds United at Elland Road. That is David Moyes' only change from the side that began the goalless draw with Manchester City three days ago, with Tyrique George dropping to the bench. Jordan Pickford continues in goal, shielded by a back four of Jake O'Brien, James Tarkowski, Jarrad Branthwaite and Vitalii Mykolen"
+    },
     {
      "title": "Everton predicted lineup vs. Leeds: Jack Grealish, Thierno Barry decisions to be made",
      "url": "https://www.sportsmole.co.uk/football/leeds-united/relegation-battle/predicted-lineups/grealish-barry-decisions-how-everton-could-line-up-vs-leeds_612105.html",
@@ -1705,31 +1732,13 @@
      "matched_on": "barry",
      "kind": "team news",
      "excerpt": "What we learned from the Amex as Brighton end the December hoodoo The post FPL notes: Barry injury, Gross strikes + Vuskovic ends DefCon drought appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Everton Team News Confirmed For Brighton Clash",
-     "url": "https://www.evertonfc.com/news/2026/december/13/everton-team-news-confirmed-for-brighton-clash/",
-     "source": "Everton",
-     "published": "2026-12-13T12:45:00+00:00",
-     "matched_on": "barry",
-     "kind": "team news",
-     "excerpt": "James Tarkowski returns to Everton's starting line-up for Sunday's clash with Brighton & Hove Albion at the American Express Stadium (2pm GMT kick-off). Blues captain Tarkowski replaces Michael Keane in defence, as boss David Moyes names an otherwise unchanged side from the one that started the 2-2 draw with Fulham last weekend. Jarrad Branthwaite partners Tarkowski in central defence, while Merli"
-    },
-    {
-     "title": "FPL notes: King injury, KDH haul + Moyes on Barry’s fitness",
-     "url": "https://www.fantasyfootballscout.co.uk/2026/12/06/fpl-notes-king-injury-kdh-haul-moyes-on-barrys-fitness",
-     "source": "Fantasy Football Scout",
-     "published": "2026-12-06T21:30:00+00:00",
-     "matched_on": "barry",
-     "kind": "team news",
-     "excerpt": "Plus, another Muniz return The post FPL notes: King injury, KDH haul + Moyes on Barry’s fitness appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
     }
    ]
   },
   "Konsa": {
    "player": "Konsa",
    "club": "ARS",
-   "evidence_count": 12,
+   "evidence_count": 11,
    "source_count": 4,
    "latest_evidence": "2026-12-27T18:40:00+00:00",
    "official_source_found": false,
@@ -1835,15 +1844,6 @@
      "matched_on": "konsa",
      "kind": "team news",
      "excerpt": "The north London derby gets underway at 4.30pm GMT The post Spurs v Arsenal team news: Konsa, Calafiori + Rice start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout ."
-    },
-    {
-     "title": "Eberechi Eze is running out of road at Arsenal with his England residency now on borrowed time",
-     "url": "https://www.fourfourtwo.com/person/player/eberechi-eze-is-running-out-of-road-at-arsenal-with-his-england-residency-now-on-borrowed-time",
-     "source": "FourFourTwo FPL",
-     "published": "2026-12-04T07:00:00+00:00",
-     "matched_on": "konsa",
-     "kind": "team news",
-     "excerpt": "Thomas Tuchel sprung an upset or two when he announced his England squad for UEFA Nations League meetings with Croatia and Spain last month. Jobe Bellingham and Josh King were the new faces in the squad, the pair having caught the eye for Borussia Dortmund and Fulham, respectively, this season. Bournemouth’s James Hill was later added to the ranks to deputise for Ezri Konsa. The trio’s inclusions "
     },
     {
      "title": "Mikel Arteta reaction: What did Arsenal boss say on home loss to Real Madrid, Konsa sub, conceding goals?",
