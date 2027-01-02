@@ -1,16 +1,16 @@
 {
  "mode": "incremental",
  "gameweek": 20,
- "ran_at": "2027-01-01T22:47:00+00:00",
- "seconds": 150.5,
+ "ran_at": "2027-01-02T03:31:31+00:00",
+ "seconds": 116.6,
  "sources_attempted": 78,
- "sources_readable": 58,
- "candidates_discovered": 647,
- "substantive_items": 293,
- "duplicates_removed": 36,
- "deeply_analysed": 80,
- "deep_read_failed": 10,
- "corpus_size": 18167,
+ "sources_readable": 59,
+ "candidates_discovered": 504,
+ "substantive_items": 155,
+ "duplicates_removed": 4,
+ "deeply_analysed": 82,
+ "deep_read_failed": 8,
+ "corpus_size": 18179,
  "players_researched": 15,
  "players_total": 15,
  "verdicts": {
@@ -18,7 +18,7 @@
    "ok": true,
    "headline": "",
    "reasons": [
-    "58/78 sources returned 293 articles"
+    "59/78 sources returned 155 articles"
    ]
   },
   "blackout": {
@@ -44,7 +44,6 @@
   "Statz.ai FPL: HTTP 403 for https://statz.ai/blog/feed/",
   "Draft Fantasy: nothing published in the last 10 days",
   "Fantasy Football Pundit: HTTP 403 for https://fantasyfootballpundit.com/feed/",
-  "The Fantasy Tool: timed out after 12s for https://thefantasytool.com/sitemap.xml",
   "FPL Strat: nothing published in the last 10 days",
   "FPL Ranker: HTTP 402 for https://fplranker.com/sitemap.xml",
   "FPL Rotation Planner: nothing published in the last 10 days",
@@ -499,8 +498,8 @@
    "player": "Groß",
    "club": "BHA",
    "evidence_count": 6,
-   "source_count": 2,
-   "latest_evidence": "2026-12-31T16:44:46+00:00",
+   "source_count": 3,
+   "latest_evidence": "2027-01-01T23:00:00+00:00",
    "official_source_found": false,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -514,7 +513,7 @@
     "fpl advice",
     "injury",
     "match report",
-    "set pieces",
+    "press conference",
     "statistics",
     "tactics",
     "team news",
@@ -524,6 +523,42 @@
    "priority": "normal",
    "researched": true,
    "items": [
+    {
+     "title": "Brighton vs Manchester United: Preview, expected line-ups, stats and where to watch",
+     "url": "https://www.101greatgoals.com/match-previews/premier-league-matches/brighton-vs-manchester-united-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction/",
+     "source": "101 Great Goals — Fantasy",
+     "published": "2027-01-01T23:00:00+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "The lowdown as Brighton host a Man United side seeking a third straight win"
+    },
+    {
+     "title": "Brighton & Hove Albion vs. Man United injury, suspension list, predicted XIs",
+     "url": "https://www.sportsmole.co.uk/football/man-utd/injury-news/team-news/brighton-vs-man-united-injury-suspension-list-predicted-xis_612238.html",
+     "source": "Sports Mole",
+     "published": "2027-01-01T20:36:32+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Sports Mole rounds up all of the latest injury and suspension news ahead of Saturday's Premier League match between Brigton & Hove Albion and Manchester United."
+    },
+    {
+     "title": "Man United injury news: Red Devils head coach Mauricio Pochettino issues Matheus Cunha fitness update ahead of Brighton battle",
+     "url": "https://www.sportsmole.co.uk/football/man-utd/injury-news/news/poch-issues-cunha-fitness-update-ahead-of-brighton-showdown_612318.html",
+     "source": "Sports Mole",
+     "published": "2027-01-01T18:13:16+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "Manchester United are again set to be without the services of Matheus Cunha for Saturday's Premier League clash with Brighton & Hove Albion."
+    },
+    {
+     "title": "Brighton vs Man Utd prediction: The Seagulls to give Pochettino’s side a reality check",
+     "url": "https://www.football365.com/match-preview/brighton-vs-man-utd-prediction-the-seagulls-to-give-pochettinos-side-a-reality-check",
+     "source": "Football365",
+     "published": "2027-01-01T14:10:17+00:00",
+     "matched_on": "BHA team news",
+     "kind": "club team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Brighton and Man Utd."
+    },
     {
      "title": "Brighton predicted lineup vs. Man Utd: Olivier Boscagli’s return leaves Fabian Hurzeler with decision to make",
      "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/predicted-lineups/boscagli-hadjam-decision-brighton-predicted-xi-vs-man-united_612232.html",
@@ -541,42 +576,6 @@
      "matched_on": "BHA team news",
      "kind": "club team news",
      "excerpt": "A reshuffle prompted by Andrey Santos's suspension could see Amad Diallo earn a recall when Manchester United face Brighton & Hove Albion in their Premier League meeting at the Amex Stadium on Saturday."
-    },
-    {
-     "title": "Brighton & Hove Albion vs Manchester United - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html",
-     "source": "Sports Mole",
-     "published": "2026-12-31T15:57:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Sports Mole previews Saturday's Premier League clash between Brighton & Hove Albion and Manchester United, including predictions, team news and possible lineups."
-    },
-    {
-     "title": "Man United injury, suspension list and return dates vs. Brighton: Matheus Cunha, Mason Mount, Matthijs de Ligt latest",
-     "url": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/mount-blow-cunha-latest-man-united-injury-suspension-list-vs-brighton_612088.html",
-     "source": "Sports Mole",
-     "published": "2026-12-31T09:43:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Manchester United have suffered a blow concerning Mason Mount ahead of facing Brighton & Hove Albion. Sports Mole rounds up the Red Devils' injury and suspension news ahead of Saturday's Premier League fixture at the Amex Stadium."
-    },
-    {
-     "title": "Man United beat Sunderland but lose important midfielder for Brighton contest at the Amex",
-     "url": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/news/not-all-good-news-man-utd-suffer-huge-blow-as-important-midfielder-is-ruled-out-of-brighton-contest_612129.html",
-     "source": "Sports Mole",
-     "published": "2026-12-30T21:44:00+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Manchester United will be without the services of Andrey Santos for Saturday's Premier League contest with Brighton & Hove Albion through suspension."
-    },
-    {
-     "title": "Tottenham 1-1 Brighton: Marmoush ends goal drought as Spurs squander chances",
-     "url": "https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals/",
-     "source": "101 Great Goals — Fantasy",
-     "published": "2026-12-29T21:28:04+00:00",
-     "matched_on": "BHA team news",
-     "kind": "club team news",
-     "excerpt": "Catch up with all the action from Tottenham vs Brighton in the Premier League."
     }
    ]
   },
@@ -723,9 +722,9 @@
   "Gibbs-White": {
    "player": "Gibbs-White",
    "club": "NFO",
-   "evidence_count": 69,
+   "evidence_count": 68,
    "source_count": 15,
-   "latest_evidence": "2027-01-01T22:43:18+01:00",
+   "latest_evidence": "2027-01-02T00:15:00+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -750,6 +749,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "NFL Injury Report Friday Updates: Gibbs Confident, Lamb Doubtful, Jacobs Uncertain",
+     "url": "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-gibbs-says-hes-ok-lamb-doubtful-155431",
+     "source": "RotoWire Soccer",
+     "published": "2027-01-02T00:15:00+00:00",
+     "matched_on": "gibbs",
+     "kind": "team news",
+     "excerpt": ""
+    },
     {
      "title": "Jahmyr Gibbs did not practice on Thursday due to ankle injury",
      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-did-not-practice-on-thursday-due-to-ankle-injury",
@@ -845,15 +853,6 @@
      "url": "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-gibbs-returns-bucky-officially-out-152389",
      "source": "RotoWire Soccer",
      "published": "2026-12-19T22:56:00+00:00",
-     "matched_on": "gibbs",
-     "kind": "team news",
-     "excerpt": ""
-    },
-    {
-     "title": "Jahmyr Gibbs listed as limited on Wednesday injury report",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-listed-as-limited-on-wednesday-injury-report",
-     "source": "NBC Sports Rotoworld PL",
-     "published": "2026-12-16T16:33:04-05:00",
      "matched_on": "gibbs",
      "kind": "team news",
      "excerpt": ""
@@ -1141,9 +1140,9 @@
   "João Pedro": {
    "player": "João Pedro",
    "club": "CHE",
-   "evidence_count": 85,
+   "evidence_count": 84,
    "source_count": 16,
-   "latest_evidence": "2027-01-01T21:11:00+00:00",
+   "latest_evidence": "2027-01-01T23:44:10+00:00",
    "official_source_found": true,
    "fpl_source_found": true,
    "team_news_found": true,
@@ -1168,6 +1167,15 @@
    "priority": "low",
    "researched": true,
    "items": [
+    {
+     "title": "Chelsea vs Newcastle prediction: Joao Pedro and Barnes to score at Stamford Bridge",
+     "url": "https://www.football365.com/match-preview/chelsea-vs-newcastle-prediction-joao-pedro-and-barnes-to-score-at-stamford-bridge",
+     "source": "Football365",
+     "published": "2027-01-01T23:44:10+00:00",
+     "matched_on": "joao pedro",
+     "kind": "team news",
+     "excerpt": "All the team news and predictions ahead of the Premier League clash between Chelsea and Newcastle."
+    },
     {
      "title": "Chelsea predicted lineup vs. Newcastle: Joao Pedro set to start as Estevao Willian's involvement hangs in the balance",
      "url": "https://www.sportsmole.co.uk/football/chelsea/top-four-race/predicted-lineups/joao-pedro-back-estevao-call-how-chelsea-could-line-up-against-newcastle_612330.html",
@@ -1266,23 +1274,14 @@
      "matched_on": "joao pedro",
      "kind": "team news",
      "excerpt": "Joao Pedro is a major doubt for Wednesday's trip to Ipswich Town after his hat-trick heroics against Coventry City, while Reece James remains out. Sports Mole rounds up Chelsea's injury and suspension news."
-    },
-    {
-     "title": "Coventry City 1-3 Chelsea",
-     "url": "https://www.ccfc.co.uk/news/2026/december/27/coventry-city-1-3-chelsea-/",
-     "source": "Coventry City",
-     "published": "2026-12-27T17:19:50+00:00",
-     "matched_on": "joao pedro",
-     "kind": "team news",
-     "excerpt": "Coventry’s penultimate home game of 2026 saw Chelsea take all three points away from the Coventry Building Society Arena. TEAM NEWS Head Coach Frank Lampard was up against his old side as a manager for the first time since his stint as Everton boss in 2022. He made three changes to the team that faced Bournemouth last week. Tatsuhiro Sakamoto, Yann Gboho, and Sidiki Cherif were elevated to the sta"
     }
    ]
   },
   "Haaland": {
    "player": "Haaland",
    "club": "MCI",
-   "evidence_count": 89,
-   "source_count": 21,
+   "evidence_count": 87,
+   "source_count": 20,
    "latest_evidence": "2027-01-01T15:29:42+00:00",
    "official_source_found": true,
    "fpl_source_found": true,

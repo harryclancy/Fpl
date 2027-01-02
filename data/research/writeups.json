@@ -1,8 +1,8 @@
 {
  "note": "Homepage prose, composed from data/research/corpus.json. Every claim is a sentence quoted from a retrieved article and attributed to its outlet; `evidence_used` holds the URLs behind each write-up. No language model and no paid API is involved — see analysis/writeup.py.",
- "generated": "2027-01-01T22:47:00+00:00",
+ "generated": "2027-01-02T03:31:31+00:00",
  "gameweek": 20,
- "corpus_size": 18167,
+ "corpus_size": 18179,
  "players": {
   "Raya": {
    "player": "Raya",
@@ -387,7 +387,7 @@
    "player": "Groß",
    "club": "BHA",
    "status": "6 article(s) reference Groß, but none carries a sentence specifically about him — they are club-level pieces where his name appears in passing. Treat the assessment below as club context, not as reporting on him.",
-   "why_here": "Groß is in the starting eleven this week at £6.4m as a MID. The selection rests on 6 retrieved item(s) from 2 source(s).",
+   "why_here": "Groß is in the starting eleven this week at £6.4m as a MID. The selection rests on 6 retrieved item(s) from 3 source(s).",
    "case_for": "",
    "case_against": "",
    "expected_minutes": "No retrieved article addresses his selection or fitness. Minutes are unassessed rather than secure — the difference matters, and the old system used to report the second when it meant the first.",
@@ -396,15 +396,16 @@
    "confidence": "low",
    "evidence_count": 6,
    "evidence_used": [
+    "https://www.101greatgoals.com/match-previews/premier-league-matches/brighton-vs-manchester-united-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction/",
+    "https://www.sportsmole.co.uk/football/man-utd/injury-news/team-news/brighton-vs-man-united-injury-suspension-list-predicted-xis_612238.html",
+    "https://www.sportsmole.co.uk/football/man-utd/injury-news/news/poch-issues-cunha-fitness-update-ahead-of-brighton-showdown_612318.html",
+    "https://www.football365.com/match-preview/brighton-vs-man-utd-prediction-the-seagulls-to-give-pochettinos-side-a-reality-check",
     "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/predicted-lineups/boscagli-hadjam-decision-brighton-predicted-xi-vs-man-united_612232.html",
-    "https://www.sportsmole.co.uk/football/man-city/predicted-lineups/amad-diallo-lifeline-man-utd-predicted-xi-vs-brighton_612225.html",
-    "https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html",
-    "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/mount-blow-cunha-latest-man-united-injury-suspension-list-vs-brighton_612088.html",
-    "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/news/not-all-good-news-man-utd-suffer-huge-blow-as-important-midfielder-is-ruled-out-of-brighton-contest_612129.html",
-    "https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals/"
+    "https://www.sportsmole.co.uk/football/man-city/predicted-lineups/amad-diallo-lifeline-man-utd-predicted-xi-vs-brighton_612225.html"
    ],
    "sources_used": [
     "101 Great Goals — Fantasy",
+    "Football365",
     "Sports Mole"
    ],
    "quotes": []
@@ -971,15 +972,16 @@
    "player": "Gibbs-White",
    "club": "NFO",
    "status": "Latest on Gibbs-White — NBC Sports Rotoworld PL, 29 Dec: “But it’s kind of wearing off now,” Gibbs told reporters after the game.” NBC Sports Rotoworld PL, 29 Dec: “Gibbs left no doubt that he can play on Sunday against the Bears, when the NFC North championship will be on the line.”",
-   "why_here": "Gibbs-White is in the starting eleven this week at £7.9m as a MID. The selection rests on 69 retrieved item(s) from 15 source(s), the most recent dated 01 Jan.",
+   "why_here": "Gibbs-White is in the starting eleven this week at £7.9m as a MID. The selection rests on 68 retrieved item(s) from 15 source(s), the most recent dated 01 Jan.",
    "case_for": "What supports keeping him: Flashscore, 01 Jan: “Delap and Gibbs-White both scored in that game, and Glasner believes they have what it takes to lead Forest out of this recent slump.” Flashscore, 01 Jan: “Fixtures Results Standings Latest Premier League news The Austrian also said he wants more end product from Gibbs-White, adding: \"He should have more, to be honest, because he should have two to three goals more this season with the opportunities he had.” Nottingham Forest, 31 Dec: “The Reds ended the year with a point away at Newcastle United, with goals from Liam Delap and Morgan Gibbs-White in the second period.”",
    "case_against": "What argues against him: NBC Sports Rotoworld PL, 01 Jan: “Gibbs is officially listed as questionable for the game due to an ankle injury.” NBC Sports Rotoworld PL, 31 Dec: “The Lions listed Gibbs as a non-participant due to an ankle injury on the club’s injury report.” NBC Sports Rotoworld PL, 31 Dec: “According to Ian Rapoport of NFL Network, the belief is that Gibbs is day-to-day with the injury and it’s not any worse than that.”",
    "expected_minutes": "On minutes — NBC Sports Rotoworld PL, 31 Dec: “Detroit’s injury report will shed some more light on Gibbs’ absence when it’s released later on Thursday.” NBC Sports Rotoworld PL, 31 Dec: “Gibbs said the injury was nothing that would interfere with his availability for this Sunday’s game against the Bears and it’s not even something the team thought was worth mentioning on their first injury report of the week.”",
    "developments": "Recent developments — NBC Sports Rotoworld PL, 01 Jan: “Gibbs is joined in the questionable category by offensive tackle Larry Borom (ankle), linebacker Malcolm Rodriguez (ankle), running back Sione Vaki (ribs), and defensive end DJ Wonnum (back).” NBC Sports Rotoworld PL, 31 Dec: “Gibbs does not appear on that report, which means he is all systems go for a game that will decide who wins the NFC North.” Nottingham Forest, 30 Dec: “The Reds were two goals down at the break, but second-half goals from Liam Delap and Morgan Gibbs-White brought the Reds level on the hour mark.”",
    "outlook": "On the coming weeks — Nottingham Forest, 30 Dec: “First half After a bright Newcastle start in which Nico González tested Matz Sels from range, Forest settled well into the game with Morgan Gibbs-White seeing an effort held by Lukáš Horníček after a period of sustained pressure in the home side’s half of the pitch.” Nottingham Forest, 30 Dec: “Morgan Gibbs-White is the Forest captain, starting alongside Dan Ndoye in support of Liam Delap in attack.”",
    "confidence": "high",
-   "evidence_count": 69,
+   "evidence_count": 68,
    "evidence_used": [
+    "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-gibbs-says-hes-ok-lamb-doubtful-155431",
     "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-did-not-practice-on-thursday-due-to-ankle-injury",
     "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-avoids-injury-report-after-hurting-hip-in-week-16",
     "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs",
@@ -990,8 +992,7 @@
     "https://www.football365.com/match-preview/man-utd-vs-nottingham-forest-prediction-fernandes-and-gibbs-white-to-star-at-old-trafford",
     "https://www.safc.com/news/2026/december/22/what-kit-will-sunderland-be-wearing-against-everton-/",
     "https://www.nottinghamforest.co.uk/news/2026/december/20/team-news---netz--sangar----milenkovi--start-against-toffees/",
-    "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-gibbs-returns-bucky-officially-out-152389",
-    "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-listed-as-limited-on-wednesday-injury-report"
+    "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-gibbs-returns-bucky-officially-out-152389"
    ],
    "sources_used": [
     "CBS Sports Soccer",
@@ -1727,32 +1728,6 @@
      "topics": []
     },
     {
-     "text": "Gibbs and Robinson are both premium running backs in a game attracting significant attention, while Jared Goff, Amon-Ra St. Brown and Drake London offer ways to build through the air.",
-     "source": "DraftKings Network Soccer",
-     "url": "https://dknetwork.draftkings.com/2026/12/04/week-13-nfl-dfs-chalk-plays-picks-stacks-values/",
-     "published": "2026-12-04T21:02:31+00:00",
-     "tone": "neutral",
-     "topics": []
-    },
-    {
-     "text": "The savings help lineups reach Gibbs or Robinson, although Arizona’s offensive outlook remains a concern.",
-     "source": "DraftKings Network Soccer",
-     "url": "https://dknetwork.draftkings.com/2026/12/04/week-13-nfl-dfs-chalk-plays-picks-stacks-values/",
-     "published": "2026-12-04T21:02:31+00:00",
-     "tone": "negative",
-     "topics": [
-      "team news"
-     ]
-    },
-    {
-     "text": "Best of the Reds Forest’s Gameweek 13 goal came from a superb long-distance effort from Ryan Yates (£4.3m), ably assisted by Morgan Gibbs-White (£7.9m).",
-     "source": "Nottingham Forest",
-     "url": "https://www.nottinghamforest.co.uk/news/2026/december/04/could-week-14-be-the-time-to-bring-in-yates-/",
-     "published": "2026-12-04T15:01:37+00:00",
-     "tone": "positive",
-     "topics": []
-    },
-    {
      "text": "Gibbs-White has been captained out by 113k managers this week—the most transferred-out midfielder in the GW37 window.",
      "source": "FPL360",
      "url": "https://fpl360.com/2026/05/13/fpl-captain-picks-gw37-haaland-vs-gibbs-white/",
@@ -2296,15 +2271,16 @@
    "player": "João Pedro",
    "club": "CHE",
    "status": "Latest on João Pedro — RotoWire Soccer, 29 Dec: “Pedro scored a hat trick against Coventry in his first league start following a lengthy injury absence, taking him to eight Premier League goals in eight appearances this season.” Sports Mole, 29 Dec: “Joao Pedro was the main man in leading the London side's recovery, in his first start since October.”",
-   "why_here": "João Pedro is in the starting eleven this week at £7.8m as a FWD. The selection rests on 85 retrieved item(s) from 16 source(s), the most recent dated 31 Dec.",
-   "case_for": "What supports keeping him: Fantasy Football Scout, 31 Dec: “ALONSO ON PEDRO’S FITNESS AFTER GOALSCORING CAMEO Even being reduced to a 10-minute cameo wasn’t enough to stop Joao Pedro (£7.8m) from scoring.” Football365, 30 Dec: “Joao Pedro and Estevao the victims of Xabi Alonso's puzzling Chelsea decisions Joao Pedro celebrates goal for Chelsea.” FourFourTwo FPL, 30 Dec: “Chelsea returned to winning ways with a 3-1 triumph at Coventry City three days ago, as Joao Pedro struck a hat-trick on his first start since October.”",
-   "case_against": "What argues against him: Fantasy Football Scout, 29 Dec: “Joao Pedro has avoided serious injury after being forced off with a knee problem at Coventry.” Soccerway, 28 Dec: “The thigh problem that had kept Pedro out for eight games had not only curtailed his excellence, but had arguably stopped the West Londoners from progressing how they would've liked.” FISO, 28 Dec: “Chelsea’s João Pedro was the highest-scoring FPL player of GW17 following his hat-trick against Coventry despite only being cleared to play that morning, although another injury concern has emerged ahead of GW18.”",
+   "why_here": "João Pedro is in the starting eleven this week at £7.8m as a FWD. The selection rests on 84 retrieved item(s) from 16 source(s), the most recent dated 01 Jan.",
+   "case_for": "What supports keeping him: Football365, 01 Jan: “Xabi Alonso turned to 18-year-old debutant Chizarama Ezenwata to lead the line, but Pedro came off the bench to score the fourth goal at Portman Road.” Fantasy Football Scout, 31 Dec: “ALONSO ON PEDRO’S FITNESS AFTER GOALSCORING CAMEO Even being reduced to a 10-minute cameo wasn’t enough to stop Joao Pedro (£7.8m) from scoring.” Football365, 30 Dec: “Joao Pedro and Estevao the victims of Xabi Alonso's puzzling Chelsea decisions Joao Pedro celebrates goal for Chelsea.”",
+   "case_against": "What argues against him: Football365, 01 Jan: “Chelsea team news Joao Pedro was named on the bench against Ipswich following his recent return from injury, and Danny Welbeck missed the game due to a minor issue.” Fantasy Football Scout, 29 Dec: “Joao Pedro has avoided serious injury after being forced off with a knee problem at Coventry.” Soccerway, 28 Dec: “The thigh problem that had kept Pedro out for eight games had not only curtailed his excellence, but had arguably stopped the West Londoners from progressing how they would've liked.”",
    "expected_minutes": "Sources disagree on his minutes, which is itself the finding — FourFourTwo FPL, 30 Dec: “SEE ALSO How to watch Premier League 2026/27: TV Guide for Matchweek 18 Chelsea had some positive injury news against Coventry City on Sunday as Joao Pedro made his first start since suffering a quad injury in October — and the striker duly showed what the Blues had been missing by scoring a hat-trick in a 3-1 win.” RotoWire Soccer, 29 Dec: “FPL GW18 Transfer Tips: Should You Buy Joao Pedro Bruno Fernandes Joao Pedro is the most transferred-in player ahead of FPL Gameweek 18 after his hat-trick against Coventry, but a knee injury could complicate those plans.”",
-   "developments": "Recent developments — Fantasy Football Scout, 31 Dec: “I think that it was the right decision.” – Xabi Alonso on Joao Pedro There was a further positive-sounding quote recorded by Football London “I was not sure whether to play him but I said yes.” Football365, 30 Dec: “Caicedo got the ball rolling with a deflected header before smashing Rogers’ cross in from the edge of the box, and Rogers then put the game beyond Ipswich with his delightful and typical effort, before Joao Pedro put an entirely unnecessary and risk-ridden cherry on top.” Tactical Football Analysis, 29 Dec: “In this tactical analysis , we look at Xabi Alonso 's defensive errors and explore their attacking strengths, especially their key attacking transitions and assist-making solutions that led to João Pedro 's game-winning hat-trick.”",
-   "outlook": "On the coming weeks — Sports Mole, 29 Dec: “Xabi Alonso highlights Joao Pedro's versatility © Iconsport / PA Images Beyond the goals, Alonso valued the Brazilian's ability to contribute at different moments of the game.” Flashscore, 28 Dec: “After more than two months out injured due to a thigh injury, Joao Pedro returned for the Blues on Sunday with an impressive hat-trick in a 3-1 win that lifted the West London side into eighth place.”",
+   "developments": "Recent developments — Fantasy Football Scout, 31 Dec: “I think that it was the right decision.” – Xabi Alonso on Joao Pedro There was a further positive-sounding quote recorded by Football London “I was not sure whether to play him but I said yes.” Football365, 30 Dec: “Caicedo got the ball rolling with a deflected header before smashing Rogers’ cross in from the edge of the box, and Rogers then put the game beyond Ipswich with his delightful and typical effort, before Joao Pedro put an entirely unnecessary and risk-ridden cherry on top.” FourFourTwo FPL, 30 Dec: “Chelsea returned to winning ways with a 3-1 triumph at Coventry City three days ago, as Joao Pedro struck a hat-trick on his first start since October.”",
+   "outlook": "On the coming weeks — Tactical Football Analysis, 29 Dec: “In this tactical analysis , we look at Xabi Alonso 's defensive errors and explore their attacking strengths, especially their key attacking transitions and assist-making solutions that led to João Pedro 's game-winning hat-trick.” Sports Mole, 29 Dec: “Xabi Alonso highlights Joao Pedro's versatility © Iconsport / PA Images Beyond the goals, Alonso valued the Brazilian's ability to contribute at different moments of the game.”",
    "confidence": "high",
-   "evidence_count": 85,
+   "evidence_count": 84,
    "evidence_used": [
+    "https://www.football365.com/match-preview/chelsea-vs-newcastle-prediction-joao-pedro-and-barnes-to-score-at-stamford-bridge",
     "https://www.sportsmole.co.uk/football/chelsea/top-four-race/predicted-lineups/joao-pedro-back-estevao-call-how-chelsea-could-line-up-against-newcastle_612330.html",
     "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-notes-alonso-on-pedros-fitness-rogers-haul",
     "https://www.sportsmole.co.uk/football/chelsea/news/ipswich-chelsea-starting-lineups-confirmed-alonso-hands-shock-start-to-blues-teenager_612125.html",
@@ -2315,8 +2291,7 @@
     "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/chelsea-given-pedro-injury-update-ahead-of-ipswich-game_611991.html",
     "https://www.nbcsports.com/soccer/news/joao-pedro-injury-news-latest-update-on-chelsea-superstar-who-came-off-after-scoring-hat-trick-at-coventry",
     "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/joao-pedro-injury-festive-blow-looms-for-alonso_611930.html",
-    "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html",
-    "https://www.ccfc.co.uk/news/2026/december/27/coventry-city-1-3-chelsea-/"
+    "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html"
    ],
    "sources_used": [
     "101 Great Goals — Fantasy",
@@ -2337,6 +2312,27 @@
     "Tactical Football Analysis"
    ],
    "quotes": [
+    {
+     "text": "Chelsea team news Joao Pedro was named on the bench against Ipswich following his recent return from injury, and Danny Welbeck missed the game due to a minor issue.",
+     "source": "Football365",
+     "url": "https://www.football365.com/match-preview/chelsea-vs-newcastle-prediction-joao-pedro-and-barnes-to-score-at-stamford-bridge",
+     "published": "2027-01-01T23:44:10+00:00",
+     "tone": "negative",
+     "topics": [
+      "team news",
+      "injury"
+     ]
+    },
+    {
+     "text": "Xabi Alonso turned to 18-year-old debutant Chizarama Ezenwata to lead the line, but Pedro came off the bench to score the fourth goal at Portman Road.",
+     "source": "Football365",
+     "url": "https://www.football365.com/match-preview/chelsea-vs-newcastle-prediction-joao-pedro-and-barnes-to-score-at-stamford-bridge",
+     "published": "2027-01-01T23:44:10+00:00",
+     "tone": "positive",
+     "topics": [
+      "statistics"
+     ]
+    },
     {
      "text": "ALONSO ON PEDRO’S FITNESS AFTER GOALSCORING CAMEO Even being reduced to a 10-minute cameo wasn’t enough to stop Joao Pedro (£7.8m) from scoring.",
      "source": "Fantasy Football Scout",
@@ -3195,14 +3191,14 @@
    "player": "Haaland",
    "club": "MCI",
    "status": "Latest on Haaland — Fantasy Football Scout, 17 Dec: “Then, it’s Bukayo Saka (£9.4m), Alexander Isak (£9.3m) and Haaland in Gameweek 19, although the Arsenal midfielder has been injured for two months and still mightn’t be back by then.” FourFourTwo FPL, 10 Dec: “\"Erling Haaland has agreed a deal to join FC Barcelona THIS SUMMER 26/27, regardless of what happens with the [potential Man City] ban,\" posted Gallardo .”",
-   "why_here": "Haaland is captained this week at £15.9m as a FWD. The selection rests on 89 retrieved item(s) from 21 source(s), the most recent dated 01 Jan.",
+   "why_here": "Haaland is captained this week at £15.9m as a FWD. The selection rests on 87 retrieved item(s) from 20 source(s), the most recent dated 01 Jan.",
    "case_for": "What supports keeping him: Sports Illustrated FPL, 01 Jan: “While Haaland was pleased to have received a pot of ‘DBee’z Sticky Stuff,’ Beckham’s homemade honey, the Manchester United icon wasn’t entirely impressed with his half of the impromptu Secret Santa. “I gave him a City shirt,” Haaland told his own YouTube channel with an impish smirk. “He wasn’t too happy with it, though.” Fantasy Football Scout, 30 Dec: “Above: Erling Haaland’s xGI tally of 0.18 was also his lowest of 2026/27 so far Haaland being Haaland, he could still have scored.” Football365, 29 Dec: “F365 Says Erling Haaland Dave Tickner 26 Dec 2026 The ridiculous stats of Erling Haaland: More Premier League goals than Hasselbaink and Son Heung-min Erling Haaland has now played against 25 different teams in the Premier League for Manchester City, and scored against every one of them.”",
    "case_against": "What argues against him: Tactical Football Analysis, 31 Dec: “Erling Haaland and Marc Guéhi have played every minute since Gameweek 14, and Rúben Dias and Elliot Anderson have missed only eight minutes each.” Soccerway, 26 Dec: “The hosts regretted that missed opportunity in the 17th minute, when Erling Haaland latched onto Josko Gvardiol ’s through ball and slotted home to score in his seventh successive match, taking his Premier League tally to 16 this season.” Football365, 24 Dec: “The combination of a rare opening-weekend blank and Haaland getting overzealous with the clippers sent Steady off his rocker here.”",
    "expected_minutes": "Sources disagree on his minutes, which is itself the finding — Sports Mole, 01 Jan: “Haaland, Vinicius Junior and Szoboszlai lived up to expectations When Haaland appeared in the 2017 selection, he was playing for Molde under former Manchester United striker Ole Gunnar Solskjaer.” Racing Post Football Tips, 01 Jan: “There are probably only three teams with the clout to attract Haaland, presuming he fancies a new league, and Barca look a much more obvious destination than 6-1 Real Madrid, or 12-1 Paris Saint-Germain.”",
    "developments": "Recent developments — Sports Mole, 01 Jan: “27 begins, Haaland remains one of the most prolific strikers in world football, while Sancho has been without a club since the summer of 2026.” Sports Illustrated FPL, 01 Jan: “Even two decades on from leaving the club under a cloud following a public falling out with manager Sir Alex Ferguson, Beckham’s loyalties to United remain as embedded as ever, despite Haaland’s best efforts.” Racing Post Football Tips, 01 Jan: “And so my best bet for 2027 is that Erling Haaland departs City and signs for Barcelona by the end of the summer transfer window at odds of 7-2.”",
    "outlook": "On the coming weeks — Tactical Football Analysis, 29 Dec: “Haaland (£15.9m, 79.1%) has 5 goals from 4.42 xG in his last four.” FISO, 28 Dec: “Haaland continues his remarkable scoring run Erling Haaland (£15.9m) rewarded the millions of managers who retained faith in him for captaincy, scoring and providing an assist in Manchester City’s 2-1 victory at Newcastle.”",
    "confidence": "high",
-   "evidence_count": 89,
+   "evidence_count": 87,
    "evidence_used": [
     "https://www.sportsmole.co.uk/football/real-madrid/feature/haaland-sancho-and-footballs-2017-wonderkids-where-are-they-now_612309.html",
     "https://tacticalfootballanalysis.com/fpl-gameweek-19-guide-2026-27-rotation-transfers-and-captaincy/",
@@ -3222,7 +3218,6 @@
     "FISO",
     "FPL Captain",
     "FPL360",
-    "Fantasy Football 247",
     "Fantasy Football Scout",
     "Flashscore",
     "Football365",
@@ -4223,45 +4218,6 @@
      "source": "101 Great Goals — Fantasy",
      "url": "https://www.101greatgoals.com/football/premier-league/watch-haaland-penalty-puts-man-city-on-course-to-narrow-arsenal-lead-to-a-point/",
      "published": "2026-12-05T21:04:55+00:00",
-     "tone": "neutral",
-     "topics": []
-    },
-    {
-     "text": "Haaland did his usual thing, returning 16 points as captain, while Wirtz and Kadioglu both chipped in with 10 apiece.",
-     "source": "Fantasy Football 247",
-     "url": "https://fantasyfootball247.co.uk/ff247-site-team-news-gw14-2/",
-     "published": "2026-12-04T17:50:36+00:00",
-     "tone": "positive",
-     "topics": [
-      "fpl advice"
-     ]
-    },
-    {
-     "text": "With Haaland absent from our Free Hit squad, we’ve decided to put our faith in the Leeds striker instead.",
-     "source": "Fantasy Football 247",
-     "url": "https://fantasyfootball247.co.uk/ff247-site-team-news-gw14-2/",
-     "published": "2026-12-04T17:50:36+00:00",
-     "tone": "neutral",
-     "topics": [
-      "fpl advice"
-     ]
-    },
-    {
-     "text": "The fixture promises to feature two of the league's most in-form strikers, with Oli McBurnie and Erling Haaland both enjoying impressive campaigns in front of goal.",
-     "source": "Hull City",
-     "url": "https://www.wearehullcity.co.uk/news/2026/december/04/city-sell-out-Manchester-city-allocation/",
-     "published": "2026-12-04T14:31:46+00:00",
-     "tone": "positive",
-     "topics": [
-      "tactics",
-      "fixtures"
-     ]
-    },
-    {
-     "text": "McBurnie's performances have recently earned him a nomination for the Premier League Player of the Month award, with Haaland himself backing the Tigers forward to win the accolade, saying he \"100%\" deserves it.",
-     "source": "Hull City",
-     "url": "https://www.wearehullcity.co.uk/news/2026/december/04/city-sell-out-Manchester-city-allocation/",
-     "published": "2026-12-04T14:31:46+00:00",
      "tone": "neutral",
      "topics": []
     },
